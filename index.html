@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Her Gün 1 Proje — Tüm projeler tek yerde</title>
+<meta name="description" content="Her gün yeni bir proje yapıyorum. İhtiyacın olanı bul, hemen kullan: hepsi ücretsiz, reklamsız ve üyeliksiz.">
+<meta name="theme-color" content="#0D0A1F">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Her Gün 1 Proje — Tüm projeler tek yerde">
+<meta property="og:description" content="Her gün yeni bir proje. İhtiyacın olanı bul, hemen kullan: ücretsiz, reklamsız, üyeliksiz.">
+<meta property="og:url" content="https://tassamet47.github.io/">
+<meta property="og:image" content="https://tassamet47.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tassamet47.github.io/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0D0A1F; --bg-2:#151030; --card:#17122F; --line:#2C2556;
+  --ink:#F6F1E7; --muted:#A49BC9; --gold:#FFC53D; --gold-2:#FFE08A; --rocket:#FF5A36; --violet:#7B5CFF;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Space Grotesk",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{
+  font-family:var(--body);color:var(--ink);line-height:1.5;min-height:100vh;overflow-x:hidden;
+  background:
+    radial-gradient(900px 520px at 50% -160px,rgba(123,92,255,.38),transparent 70%),
+    radial-gradient(600px 400px at 110% 40%,rgba(255,90,54,.10),transparent 70%),
+    var(--bg);
+}
+/* yıldızlar */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.7;
+  background-image:
+    radial-gradient(1.4px 1.4px at 12% 18%,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 78% 9%,#fff 50%,transparent 51%),
+    radial-gradient(1.6px 1.6px at 88% 32%,var(--gold-2) 50%,transparent 51%),
+    radial-gradient(1px 1px at 30% 44%,#fff 50%,transparent 51%),
+    radial-gradient(1.2px 1.2px at 6% 70%,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 64% 62%,#fff 50%,transparent 51%),
+    radial-gradient(1.4px 1.4px at 94% 84%,#fff 50%,transparent 51%),
+    radial-gradient(1px 1px at 42% 92%,var(--gold-2) 50%,transparent 51%);
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.wrap{position:relative;z-index:1;max-width:600px;margin:0 auto;padding:36px 18px calc(48px + env(safe-area-inset-bottom))}
+.mono{font-family:var(--mono)}
+
+/* ---------- Kahraman ---------- */
+.hero{text-align:center}
+.logo{
+  width:136px;height:136px;margin:0 auto;border-radius:50%;display:block;
+  box-shadow:0 0 0 3px var(--gold),0 0 40px 4px rgba(255,197,61,.45),0 0 120px 10px rgba(123,92,255,.35);
+  animation:float 6s ease-in-out infinite;
+}
+@keyframes float{50%{transform:translateY(-6px)}}
+.hero h1{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;letter-spacing:-.03em;margin-top:22px}
+.hero h1 .one{color:var(--gold);text-shadow:0 0 24px rgba(255,197,61,.55)}
+.handle{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:8px}
+.bio{font-size:16.5px;max-width:440px;margin:14px auto 0;color:#DCD5EE}
+.bio strong{color:var(--ink)}
+
+.log{
+  display:flex;justify-content:center;margin:20px auto 0;width:max-content;max-width:100%;
+  border:1px solid var(--line);border-radius:12px;background:rgba(23,18,47,.7);overflow:hidden;
+  font-family:var(--mono);font-size:11.5px;
+}
+.log div{padding:8px 14px;text-align:left;border-right:1px solid var(--line)}
+.log div:last-child{border-right:0}
+.log span{display:block;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:10px}
+.log b{font-size:16px;color:var(--gold)}
+
+.ctas{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;font-weight:700;font-size:15px;
+  transition:transform .15s, box-shadow .15s, background .15s, border-color .15s;
+}
+.btn svg{width:18px;height:18px}
+.btn-gold{background:var(--gold);color:#1A1430;box-shadow:0 5px 0 #B9861A,0 10px 30px -6px rgba(255,197,61,.5)}
+.btn-gold:hover{transform:translateY(-1px);box-shadow:0 6px 0 #B9861A,0 14px 34px -6px rgba(255,197,61,.6)}
+.btn-gold:active{transform:translateY(4px);box-shadow:0 1px 0 #B9861A}
+.btn-line{border:1.5px solid var(--line);background:rgba(23,18,47,.6)}
+.btn-line:hover{border-color:var(--muted)}
+
+/* ---------- Kayan şerit ---------- */
+.ticker{
+  margin:36px -18px 0;border-block:1px solid var(--line);background:rgba(21,16,48,.8);overflow:hidden;
+  font-family:var(--mono);font-weight:700;font-size:12.5px;letter-spacing:.12em;white-space:nowrap;
+}
+.ticker .track{display:inline-flex;padding:10px 0;animation:tick 26s linear infinite}
+.ticker span{padding:0 14px;color:var(--muted)}
+.ticker span.ok{color:var(--ink)}
+.ticker span.ok::after{content:" ✓";color:#7CE38B}
+.ticker span.star{color:var(--gold)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- Bulucu ---------- */
+.finder{margin-top:34px}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.finder h2{font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
+.search{position:relative;margin-top:14px}
+.search input{
+  width:100%;font:inherit;font-size:16px;font-weight:500;color:var(--ink);
+  background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:15px 44px 15px 48px;outline:none;
+  transition:border-color .15s, box-shadow .15s;
+}
+.search input::placeholder{color:#7D74A6}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(255,197,61,.15)}
+.search input::-webkit-search-cancel-button{display:none}
+.search .ico{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:var(--muted)}
+.search .clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:9px;color:var(--muted);font-size:22px;display:none}
+.search.has .clear{display:block}
+.quick{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.quick button{font-family:var(--mono);font-size:12px;color:var(--muted);padding:5px 10px;border-radius:8px;background:var(--bg-2);border:1px solid var(--line)}
+.quick button::before{content:"/ ";color:var(--violet)}
+.quick button:hover{color:var(--ink);border-color:var(--violet)}
+
+.cats{
+  display:flex;gap:8px;overflow-x:auto;margin:18px -18px 0;padding:2px 18px 8px;scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent);
+          mask-image:linear-gradient(90deg,transparent 0,#000 18px,#000 calc(100% - 18px),transparent);
+}
+.cats::-webkit-scrollbar{display:none}
+.cat{
+  flex:0 0 auto;display:flex;align-items:center;gap:7px;padding:9px 14px;border-radius:10px;white-space:nowrap;
+  border:1.5px solid var(--line);font-weight:700;font-size:14px;color:#D6CFEA;transition:.15s;
+}
+.cat:hover{border-color:var(--muted)}
+.cat .n{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.cat .soon{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,90,54,.18);color:#FF8F75;padding:2px 6px;border-radius:5px}
+.cat[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#1A1430}
+.cat[aria-pressed="true"] .n{color:#5B4A1A}
+.cat[aria-pressed="true"] .soon{background:#1A1430;color:var(--gold)}
+
+/* ---------- Takvim yaprağı kartları ---------- */
+.list{display:grid;gap:16px;margin-top:16px}
+.sheet{
+  --c:var(--gold);
+  display:grid;grid-template-columns:92px 1fr;background:var(--card);border:1px solid var(--line);border-radius:18px;
+  overflow:hidden;position:relative;animation:in .4s ease both;transition:transform .2s, box-shadow .2s, border-color .2s;
+}
+.sheet:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 60%,var(--line));box-shadow:0 18px 40px -18px var(--c)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.day{
+  position:relative;background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:26px 6px 16px;text-align:center;
+  background-image:linear-gradient(180deg,rgba(255,255,255,.14),rgba(0,0,0,.18));
+}
+/* spiral delikleri */
+.day::before{
+  content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:46px;height:8px;
+  background:radial-gradient(circle at 4px 4px,var(--bg) 3.2px,transparent 3.6px) 0 0/19px 8px repeat-x;
+}
+.day small{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.2em;opacity:.85}
+.day strong{font-family:var(--display);font-size:46px;font-weight:800;line-height:.95;letter-spacing:-.04em}
+.day .tp{margin-top:8px;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.25);padding:2px 6px;border-radius:5px}
+/* koparma çizgisi */
+.sheet::after{content:"";position:absolute;left:91px;top:12px;bottom:12px;border-left:2px dashed var(--bg)}
+
+.body{padding:16px 16px 16px 18px;min-width:0}
+.head{display:flex;gap:10px;align-items:center}
+.ic{width:38px;height:38px;border-radius:10px;flex:0 0 auto;background:var(--c);object-fit:cover}
+.hook{font-size:13px;font-weight:700;color:color-mix(in srgb,var(--c) 45%,#fff);line-height:1.3}
+.name{font-family:var(--display);font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.new{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;background:var(--rocket);color:#fff;padding:2px 7px;border-radius:5px;vertical-align:4px;margin-left:6px}
+.desc{font-size:14.8px;color:#D7D0EA;margin-top:10px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.facts .t{color:var(--ink)}
+.go{
+  margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;
+  border:1.5px solid var(--c);color:var(--ink);font-weight:700;font-size:15px;padding:11px 14px;border-radius:12px;
+  background:color-mix(in srgb,var(--c) 22%,transparent);transition:background .15s;
+}
+.go:hover{background:var(--c)}
+.go svg{width:18px;height:18px;transition:transform .15s}
+.go:hover svg{transform:translateX(3px) rotate(-45deg)}
+
+.empty{text-align:center;padding:36px 20px;border:1.5px dashed var(--line);border-radius:18px;background:rgba(23,18,47,.6)}
+.empty .big{font-size:42px}
+.empty h3{font-family:var(--display);font-size:21px;margin:8px 0 4px}
+.empty p{color:var(--muted);font-size:14.5px;max-width:360px;margin:0 auto}
+.empty .btn{margin-top:16px}
+
+/* ---------- Kahve fişi ---------- */
+.receipt{
+  margin-top:44px;background:var(--ink);color:#1A1430;border-radius:4px 4px 0 0;padding:22px 22px 30px;
+  transform:rotate(-1deg);
+  -webkit-mask:radial-gradient(7px at 50% 100%,#0000 98%,#000) 50% 100%/18px 100% repeat-x;
+          mask:radial-gradient(7px at 50% 100%,#0000 98%,#000) 50% 100%/18px 100% repeat-x;
+}
+.receipt .mono{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6C6488}
+.receipt h2{font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.02em;margin-top:6px}
+.receipt p{font-size:14.5px;margin-top:6px;color:#3A3352}
+.receipt .rows{border-top:1.5px dashed #BDB5D3;margin-top:14px;padding-top:10px}
+.receipt .row{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12.5px;color:#3A3352}
+.receipt a{
+  display:flex;justify-content:center;align-items:center;gap:8px;margin-top:16px;background:#1A1430;color:var(--gold);
+  font-weight:700;padding:13px;border-radius:10px;
+}
+.receipt a:hover{background:#2A2150}
+
+.idea{margin-top:30px;text-align:center;color:var(--muted);font-size:14.5px}
+.idea a{color:var(--gold);font-weight:700;border-bottom:1px dashed}
+footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;margin-top:24px;letter-spacing:.06em}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:#1A1430;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px;transition:.25s;pointer-events:none;z-index:5}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:380px){
+  .sheet{grid-template-columns:76px 1fr}
+  .sheet::after{left:75px}
+  .day strong{font-size:38px}
+  .hero h1{font-size:34px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hero">
+    <img class="logo" src="logo.webp" alt="Her Gün 1 Proje logosu" width="136" height="136">
+    <h1>Her Gün <span class="one">1</span> Proje</h1>
+    <div class="handle">@hergun1site</div>
+    <p class="bio">Her gün sıfırdan yeni bir proje yapıp yayınlıyorum. Hepsi <strong>ücretsiz</strong>, <strong>reklamsız</strong> ve <strong>üyeliksiz</strong>. Aşağıdan ihtiyacın olanı bul, hemen kullan.</p>
+
+    <div class="log" aria-label="Proje günlüğü">
+      <div><span>Proje</span><b id="stCount">00</b></div>
+      <div><span>Son</span><b id="stLast">Gün 00</b></div>
+      <div><span>Sıradaki</span><b>Yarın</b></div>
+    </div>
+
+    <div class="ctas">
+      <a class="btn btn-gold" href="https://www.instagram.com/hergun1site" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        Instagram'da takip et
+      </a>
+      <button class="btn btn-line" id="shareBtn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12M7 8l5-5 5 5"/></svg>
+        Paylaş
+      </button>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+
+  <section class="finder" aria-label="Proje bul">
+    <div class="eyebrow">// proje bulucu</div>
+    <h2>Neye ihtiyacın var?</h2>
+    <div class="search" id="searchBox">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Örn: spor, İngilizce, telefon…" autocomplete="off" enterkeyhint="search" aria-label="Proje ara">
+      <button class="clear" id="clearQ" aria-label="Aramayı temizle">×</button>
+    </div>
+    <div class="quick" id="quick"></div>
+
+    <nav class="cats" id="cats" aria-label="Kategoriler"></nav>
+    <div class="list" id="list" aria-live="polite"></div>
+  </section>
+
+  <section class="receipt">
+    <div class="mono">Fiş no · 0001</div>
+    <h2>☕ Bir kahve ısmarla</h2>
+    <p>Projeler işine yaradıysa, her gün yenisini üretmeye devam etmem için küçük bir destek olabilirsin.</p>
+    <div class="rows">
+      <div class="row"><span>1 × Kahve</span><span>Sen belirle</span></div>
+      <div class="row"><span>Yarınki proje</span><span>Ücretsiz ✓</span></div>
+    </div>
+    <a href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Destek ol →</a>
+  </section>
+
+  <p class="idea">Bir fikrin mi var? <a href="https://ig.me/m/hergun1site" target="_blank" rel="noopener">Instagram'dan yaz</a>, belki yarının projesi o olur.</p>
+  <footer>KODLA · GELİŞTİR · PAYLAŞ — <span id="yr"></span></footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="projects.js"></script>
+<script>
+(function(){
+  const P = window.PROJECTS.slice().sort((a,b)=>b.day-a.day);
+  const C = window.CATEGORIES;
+  const $ = id => document.getElementById(id);
+  const low = s => (s||"").toLocaleLowerCase("tr");
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const pad = n => String(n).padStart(2,"0");
+  const latest = P.length ? P[0].day : 0;
+  const QUICK = ["Spor","İngilizce","Özgüven","Telefon","Odak"];
+  const TYPE = {site:"Site", oyun:"Oyun", arac:"Araç"};
+
+  const hashCat = location.hash.slice(1);
+  let cat = C.some(c=>c.id===hashCat) ? hashCat : "hepsi";
+  let q = "";
+
+  $("stCount").textContent = pad(P.length);
+  $("stLast").textContent = "Gün " + pad(latest);
+  $("yr").textContent = new Date().getFullYear();
+
+  const tick = ['<span class="ok">KODLA</span>','<span class="ok">GELİŞTİR</span>','<span class="ok">PAYLAŞ</span>',
+                '<span class="star">★</span>','<span>ÜCRETSİZ</span>','<span class="star">★</span>','<span>REKLAMSIZ</span>',
+                '<span class="star">★</span>','<span>ÜYELİKSİZ</span>','<span class="star">★</span>'].join("");
+  $("ticker").innerHTML = tick + tick;
+
+  const inCat = (p,id) => id==="hepsi" || p.cat===id || (id==="oyun" && p.type==="oyun");
+  const count = id => P.filter(p=>inCat(p,id)).length;
+
+  function renderCats(){
+    $("cats").innerHTML = C.map(c => {
+      const n = count(c.id);
+      const extra = n ? '<span class="n">'+pad(n)+'</span>' : '<span class="soon">Yakında</span>';
+      return '<button class="cat" data-id="'+c.id+'" aria-pressed="'+(c.id===cat)+'"><span>'+c.icon+'</span>'+esc(c.name)+extra+'</button>';
+    }).join("");
+  }
+
+  function match(p){
+    if (!inCat(p,cat)) return false;
+    if (!q) return true;
+    const hay = low([p.name,p.hook,p.desc,p.tags.join(" "),p.keywords,(C.find(c=>c.id===p.cat)||{}).name].join(" "));
+    return low(q).split(/\s+/).filter(Boolean).every(w => hay.includes(w));
+  }
+
+  const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+  function sheet(p,i){
+    return '<article class="sheet" style="--c:'+p.color+';animation-delay:'+(i*60)+'ms">'
+      + '<div class="day"><small>GÜN</small><strong>'+pad(p.day)+'</strong><span class="tp">'+(TYPE[p.type]||"Site")+'</span></div>'
+      + '<div class="body">'
+      +   '<div class="head">'
+      +     '<img class="ic" src="'+esc(p.icon)+'" alt="" width="38" height="38" loading="lazy">'
+      +     '<div><div class="hook">'+esc(p.hook)+'</div>'
+      +     '<div class="name">'+esc(p.name)+(p.day===latest?'<span class="new">YENİ</span>':'')+'</div></div>'
+      +   '</div>'
+      +   '<p class="desc">'+esc(p.desc)+'</p>'
+      +   '<div class="facts"><span class="t">⏱ '+esc(p.time)+'</span>'+'<span>'+p.tags.map(esc).join(" · ")+'</span>'+'</div>'
+      +   '<a class="go" href="'+esc(p.url)+'" target="_blank" rel="noopener"><span>'+(p.type==="oyun"?"Hemen oyna":"Hemen kullan")+'</span>'+arrow+'</a>'
+      + '</div>'
+      + '</article>';
+  }
+
+  function render(){
+    const items = P.filter(match);
+    let html;
+    if (items.length) html = items.map(sheet).join("");
+    else if (!q && cat==="oyun") html = '<div class="empty"><div class="big">🎮</div><h3>Oyunlar yolda!</h3><p>İlk oyun projeleri çok yakında burada. Kaçırmamak için Instagram\'dan takipte kal.</p><a class="btn btn-gold" href="https://www.instagram.com/hergun1site" target="_blank" rel="noopener">Takip et</a></div>';
+    else if (!q) html = '<div class="empty"><div class="big">🚀</div><h3>Bu kategori yakında dolacak</h3><p>Her gün yeni bir proje fırlatılıyor, takipte kal.</p></div>';
+    else html = '<div class="empty"><div class="big">🔭</div><h3>Henüz bunun için bir proje yok</h3><p>“'+esc(q)+'” için bir şey bulamadım. Fikrini yaz, belki yarının projesi bu olur!</p><a class="btn btn-line" href="https://ig.me/m/hergun1site" target="_blank" rel="noopener">Fikir gönder</a></div>';
+    $("list").innerHTML = html;
+  }
+
+  $("quick").innerHTML = QUICK.map(t=>'<button data-q="'+esc(t)+'">'+esc(t)+'</button>').join("");
+  $("quick").addEventListener("click", e => {
+    const b = e.target.closest("button"); if(!b) return;
+    $("q").value = b.dataset.q; onInput();
+  });
+
+  $("cats").addEventListener("click", e => {
+    const b = e.target.closest(".cat"); if(!b) return;
+    cat = b.dataset.id;
+    history.replaceState(null,"", cat==="hepsi" ? location.pathname : "#"+cat);
+    renderCats(); render();
+  });
+
+  function onInput(){
+    q = $("q").value.trim();
+    $("searchBox").classList.toggle("has", !!q);
+    render();
+  }
+  $("q").addEventListener("input", onInput);
+  $("clearQ").addEventListener("click", () => { $("q").value=""; onInput(); $("q").focus(); });
+
+  function toast(msg){
+    const t=$("toast"); t.textContent=msg; t.classList.add("show");
+    clearTimeout(toast.h); toast.h=setTimeout(()=>t.classList.remove("show"),2000);
+  }
+  $("shareBtn").addEventListener("click", async () => {
+    const url = location.origin + location.pathname;
+    try{
+      if (navigator.share) await navigator.share({title:"Her Gün 1 Proje", text:"Her gün yeni bir ücretsiz proje! İhtiyacın olanı bul:", url});
+      else { await navigator.clipboard.writeText(url); toast("Bağlantı kopyalandı"); }
+    }catch(_){}
+  });
+
+  renderCats(); render();
+  const act = document.querySelector('.cat[aria-pressed="true"]');
+  if (act && cat!=="hepsi") act.scrollIntoView({inline:"center",block:"nearest"});
+})();
+</script>
+</body>
+</html>
