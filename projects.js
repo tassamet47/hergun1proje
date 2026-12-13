@@ -15,6 +15,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 6,
+    name: "Zaman Algısı Oyunu",
+    type: "site",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/zaman-algisi-oyunu/",
+    icon: "https://tassamet47.github.io/zaman-algisi-oyunu/icon-192.png",
+    color: "#FF3366",
+    hook: "Kronometreye bakmadan **tam 30 saniye** say. Çoğu **24'te** patlıyor.",
+    desc: "Ekranda sadece 'BAŞLA' butonu var. Kullanıcı zihinsel sayım yapıp 'ŞİMDİ' der. Hata marjı milisaniyeye kadar hesaplanır. Seviye atladıkça görsel gürültü (renkli parçacıklar, titreşim) eklenir.",
+    time: "2 dk",
+    tags: ["zaman","algı","oyun","odak"],
+    keywords: "zaman algı oyun odak"
+  },
+  {
     day: 4,
     name: "Formda",
     type: "site",
