@@ -15,6 +15,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 10,
+    name: "Görev Kulesi",
+    type: "site",
+    cat: "gelisim",
+    url: "https://tassamet47.github.io/gorev-kulesi/",
+    icon: "https://tassamet47.github.io/gorev-kulesi/icon-192.png",
+    color: "#2980B9",
+    hook: "Pomodoro sıkıcı. Göreve 'renk' ver, bitir. Gün sonunda ne inşa ettiğini gör — kod=mavi, mail=turuncu, spor=yeşil tuğlalarla kendi kuleni çiz.",
+    desc: "Zamanlayıcı değil, 'Görsel İlerleme Kulesi' inşa edicisi. Görev yazılır, renk seçilir (Kod=Mavi, Mail=Turuncu, Spor=Yeşil). Süre kullanıcı biter (Stopwatch mantığı). Bittiğinde o renkte bir 'tuğla' kuleye eklenir. Gün sonu: Renkli bir kule skyline'ı.",
+    time: "Çeşitli",
+    tags: ["odaklanma","görselleştirme","verimlilik"],
+    keywords: "odaklanma görselleştirme verimlilik"
+  },
+  {
     day: 9,
     name: "Tek Çizgi Kelime",
     type: "site",
