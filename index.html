@@ -12,13 +12,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Her Gün 1 Proje — Tüm projeler tek yerde">
 <meta property="og:description" content="Her gün yeni bir proje. İhtiyacın olanı bul, hemen kullan: ücretsiz, reklamsız, üyeliksiz.">
-<meta property="og:url" content="https://tassamet47.github.io/">
-<meta property="og:image" content="https://tassamet47.github.io/og-image.png">
+<meta property="og:url" content="https://tassamet47.github.io/hergun1proje/">
+<meta property="og:image" content="https://tassamet47.github.io/hergun1proje/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://tassamet47.github.io/og-image.png">
+<meta name="twitter:image" content="https://tassamet47.github.io/hergun1proje/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -104,6 +104,26 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .ticker span.ok::after{content:" ✓";color:#7CE38B}
 .ticker span.star{color:var(--gold)}
 @keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- Öne çıkanlar ---------- */
+.featured{margin-top:34px}
+.featured h2{font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
+.podium{list-style:none;display:grid;gap:10px;margin-top:14px}
+.pod{
+  --c:var(--gold);
+  display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--card);
+  border:1px solid var(--line);animation:in .4s ease both;transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.pod:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--c) 60%,var(--line));box-shadow:0 14px 32px -16px var(--c)}
+.pod .rk{font-family:var(--display);font-weight:800;font-size:26px;width:30px;text-align:center;color:var(--muted);flex:0 0 auto}
+.pod:first-child{border-color:rgba(255,197,61,.55);background:linear-gradient(90deg,rgba(255,197,61,.12),var(--card) 60%)}
+.pod:first-child .rk{color:var(--gold);text-shadow:0 0 18px rgba(255,197,61,.6)}
+.pod .ic{width:42px;height:42px}
+.pod .tx{min-width:0;flex:1}
+.pod .nm{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.01em;line-height:1.2}
+.pod .hk{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pod .vc{font-family:var(--mono);font-size:11px;color:var(--gold);white-space:nowrap;flex:0 0 auto;text-align:right}
+.pod .vc b{display:block;font-size:16px;color:var(--ink)}
 
 /* ---------- Bulucu ---------- */
 .finder{margin-top:34px}
@@ -233,7 +253,7 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
   <header class="hero">
     <img class="logo" src="logo.webp" alt="Her Gün 1 Proje logosu" width="136" height="136">
     <h1>Her Gün <span class="one">1</span> Proje</h1>
-    <div class="handle">@hergun1site</div>
+    <div class="handle">@1hergunproje</div>
     <p class="bio">Her gün sıfırdan yeni bir proje yapıp yayınlıyorum. Hepsi <strong>ücretsiz</strong>, <strong>reklamsız</strong> ve <strong>üyeliksiz</strong>. Aşağıdan ihtiyacın olanı bul, hemen kullan.</p>
 
     <div class="log" aria-label="Proje günlüğü">
@@ -243,7 +263,7 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     </div>
 
     <div class="ctas">
-      <a class="btn btn-gold" href="https://www.instagram.com/hergun1site" target="_blank" rel="noopener">
+      <a class="btn btn-gold" href="https://www.instagram.com/1hergunproje" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
         Instagram'da takip et
       </a>
@@ -255,6 +275,12 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
   </header>
 
   <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+
+  <section class="featured" id="featured" aria-label="Öne çıkanlar" hidden>
+    <div class="eyebrow">// öne çıkanlar</div>
+    <h2>🔥 En çok ziyaret edilenler</h2>
+    <ol class="podium" id="podium"></ol>
+  </section>
 
   <section class="finder" aria-label="Proje bul">
     <div class="eyebrow">// proje bulucu</div>
@@ -281,7 +307,7 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     <a href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Destek ol →</a>
   </section>
 
-  <p class="idea">Bir fikrin mi var? <a href="https://ig.me/m/hergun1site" target="_blank" rel="noopener">Instagram'dan yaz</a>, belki yarının projesi o olur.</p>
+  <p class="idea">Bir fikrin mi var? <a href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Instagram'dan yaz</a>, belki yarının projesi o olur.</p>
   <footer>KODLA · GELİŞTİR · PAYLAŞ — <span id="yr"></span></footer>
 </main>
 <div class="toast" id="toast" role="status"></div>
@@ -343,7 +369,7 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
       +   '</div>'
       +   '<p class="desc">'+esc(p.desc)+'</p>'
       +   '<div class="facts"><span class="t">⏱ '+esc(p.time)+'</span>'+'<span>'+p.tags.map(esc).join(" · ")+'</span>'+'</div>'
-      +   '<a class="go" href="'+esc(p.url)+'" target="_blank" rel="noopener"><span>'+(p.type==="oyun"?"Hemen oyna":"Hemen kullan")+'</span>'+arrow+'</a>'
+      +   '<a class="go" href="'+esc(p.url)+'" data-k="'+keyOf(p)+'" target="_blank" rel="noopener"><span>'+(p.type==="oyun"?"Hemen oyna":"Hemen kullan")+'</span>'+arrow+'</a>'
       + '</div>'
       + '</article>';
   }
@@ -352,9 +378,9 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     const items = P.filter(match);
     let html;
     if (items.length) html = items.map(sheet).join("");
-    else if (!q && cat==="oyun") html = '<div class="empty"><div class="big">🎮</div><h3>Oyunlar yolda!</h3><p>İlk oyun projeleri çok yakında burada. Kaçırmamak için Instagram\'dan takipte kal.</p><a class="btn btn-gold" href="https://www.instagram.com/hergun1site" target="_blank" rel="noopener">Takip et</a></div>';
+    else if (!q && cat==="oyun") html = '<div class="empty"><div class="big">🎮</div><h3>Oyunlar yolda!</h3><p>İlk oyun projeleri çok yakında burada. Kaçırmamak için Instagram\'dan takipte kal.</p><a class="btn btn-gold" href="https://www.instagram.com/1hergunproje" target="_blank" rel="noopener">Takip et</a></div>';
     else if (!q) html = '<div class="empty"><div class="big">🚀</div><h3>Bu kategori yakında dolacak</h3><p>Her gün yeni bir proje fırlatılıyor, takipte kal.</p></div>';
-    else html = '<div class="empty"><div class="big">🔭</div><h3>Henüz bunun için bir proje yok</h3><p>“'+esc(q)+'” için bir şey bulamadım. Fikrini yaz, belki yarının projesi bu olur!</p><a class="btn btn-line" href="https://ig.me/m/hergun1site" target="_blank" rel="noopener">Fikir gönder</a></div>';
+    else html = '<div class="empty"><div class="big">🔭</div><h3>Henüz bunun için bir proje yok</h3><p>“'+esc(q)+'” için bir şey bulamadım. Fikrini yaz, belki yarının projesi bu olur!</p><a class="btn btn-line" href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Fikir gönder</a></div>';
     $("list").innerHTML = html;
   }
 
@@ -391,7 +417,56 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     }catch(_){}
   });
 
-  renderCats(); render();
+  /* ---------- Ziyaret sayacı + öne çıkanlar ----------
+     "Hemen kullan" tıklamaları ücretsiz Abacus sayaç servisinde tutulur
+     (abacus.jasoncameron.dev). Aynı kişi aynı projeyi günde 1 kez sayılır. */
+  const API = "https://abacus.jasoncameron.dev", NS = "hergun1proje";
+  function keyOf(p){
+    if (p.id) return p.id;
+    try { return new URL(p.url).pathname.split("/").filter(Boolean).pop() || "p"+p.day; }
+    catch(_){ return "p"+p.day; }
+  }
+  function hit(k){
+    const today = new Date().toISOString().slice(0,10), mark = "hit:"+k;
+    try { if (localStorage.getItem(mark) === today) return; localStorage.setItem(mark, today); } catch(_){}
+    try { sessionStorage.removeItem("featured"); } catch(_){}
+    fetch(API+"/hit/"+NS+"/"+encodeURIComponent(k), {keepalive:true}).catch(()=>{});
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest("a[data-k]"); if (a) hit(a.dataset.k);
+  });
+
+  async function loadCounts(){
+    try { const c = JSON.parse(sessionStorage.getItem("featured")||"null"); if (c && Date.now()-c.t < 6e5) return c.v; } catch(_){}
+    const v = {};
+    await Promise.all(P.map(async p => {
+      const k = keyOf(p);
+      try {
+        const r = await fetch(API+"/get/"+NS+"/"+encodeURIComponent(k));
+        v[k] = r.ok ? ((await r.json()).value|0) : 0;
+      } catch(_){ v[k] = 0; }
+    }));
+    try { sessionStorage.setItem("featured", JSON.stringify({t:Date.now(), v})); } catch(_){}
+    return v;
+  }
+  async function renderFeatured(){
+    const v = await loadCounts();
+    const top = P.map(p=>({p, n:v[keyOf(p)]||0})).filter(x=>x.n>0)
+                 .sort((a,b)=>b.n-a.n || b.p.day-a.p.day).slice(0,3);
+    if (!top.length) return;
+    $("podium").innerHTML = top.map((x,i)=>{
+      const p = x.p;
+      return '<li><a class="pod" href="'+esc(p.url)+'" data-k="'+keyOf(p)+'" target="_blank" rel="noopener" style="--c:'+p.color+';animation-delay:'+(i*70)+'ms">'
+        + '<span class="rk">'+(i+1)+'</span>'
+        + '<img class="ic" src="'+esc(p.icon)+'" alt="" width="42" height="42" loading="lazy">'
+        + '<span class="tx"><span class="nm" style="display:block">'+esc(p.name)+'</span><span class="hk" style="display:block">'+esc(p.hook)+'</span></span>'
+        + '<span class="vc"><b>'+x.n.toLocaleString("tr")+'</b>ziyaret</span>'
+        + '</a></li>';
+    }).join("");
+    $("featured").hidden = false;
+  }
+
+  renderCats(); render(); renderFeatured();
   const act = document.querySelector('.cat[aria-pressed="true"]');
   if (act && cat!=="hepsi") act.scrollIntoView({inline:"center",block:"nearest"});
 })();
