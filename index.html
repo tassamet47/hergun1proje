@@ -300,11 +300,37 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:#1A1430;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px;transition:.25s;pointer-events:none;z-index:5}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+.podium>li{min-width:0}
+html,body{overflow-x:hidden}
+
+/* ---------- Mobil ---------- */
+@media (max-width:520px){
+  .featured h2,.picks h2,.finder h2{font-size:24px}
+  .picks .top{position:relative;display:block}
+  .reroll{position:absolute;right:0;top:-6px;padding:5px 9px;font-size:11.5px}
+  .pod{gap:10px;padding:11px 12px}
+  .pod .nm{font-size:16.5px}
+  .pod .rk{font-size:22px;width:22px}
+  .pod .ic{width:38px;height:38px}
+  /* takvim yaprağı: gün bilgisi üstte yatay şerit, içerik tam genişlik */
+  .list>.sheet{flex-basis:88%}
+  .sheet{grid-template-columns:1fr}
+  .sheet::after{display:none}
+  .day{flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;padding:10px 14px;border-bottom:2px dashed var(--bg)}
+  .day::before{left:auto;right:14px;top:50%;transform:translateY(-50%);width:46px}
+  .day small{font-size:10px}
+  .day strong{font-size:30px;line-height:1}
+  .day .tp{margin-top:0}
+  .body{padding:14px 14px 14px}
+  .name{font-size:20px}
+  .desc{font-size:14.5px}
+  .go{padding:11px 13px}
+}
 @media (max-width:380px){
-  .sheet{grid-template-columns:76px 1fr}
-  .sheet::after{left:75px}
-  .day strong{font-size:38px}
   .hero h1{font-size:34px}
+  .bio{font-size:15.5px}
+  .log div{padding:8px 10px}
+  .btn{padding:11px 14px;font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#intro{display:none}}
 </style>
