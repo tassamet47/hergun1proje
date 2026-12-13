@@ -164,7 +164,34 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .cat[aria-pressed="true"] .soon{background:#1A1430;color:var(--gold)}
 
 /* ---------- Takvim yaprağı kartları ---------- */
-.list{display:grid;gap:16px;margin-top:16px}
+/* yatay kaydırmalı şerit */
+.list{display:flex;gap:14px;margin:16px -18px 0;padding:6px 18px 16px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.list::-webkit-scrollbar{display:none}
+.list>.sheet{flex:0 0 min(86%,470px);scroll-snap-align:start}
+.list>.empty{flex:1 0 100%}
+.body{display:flex;flex-direction:column}
+.body .go{margin-top:auto}
+.body .facts{margin-bottom:14px}
+.lnav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px}
+.lnav[hidden]{display:none}
+.lnav button{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line);background:rgba(23,18,47,.7);display:grid;place-items:center;transition:border-color .15s,opacity .15s}
+.lnav button:hover{border-color:var(--gold)}
+.lnav button:disabled{opacity:.3;cursor:default}
+.lnav svg{width:18px;height:18px}
+.dots{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;max-width:220px}
+.dots i{width:7px;height:7px;border-radius:4px;background:var(--line);transition:width .25s,background .25s}
+.dots i.on{width:20px;background:var(--gold)}
+.swipe{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:center;margin-top:8px;letter-spacing:.06em}
+
+/* önerilen siteler */
+.picks{margin-top:34px}
+.picks .top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.picks h2{font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
+.reroll{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--gold);border:1.5px dashed rgba(255,197,61,.5);padding:7px 10px;border-radius:10px;flex:0 0 auto}
+.reroll:hover{border-style:solid}
+.reroll.spin span{display:inline-block;animation:spin .5s ease}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pod .go-ic{width:20px;height:20px;color:var(--muted);flex:0 0 auto;margin-left:auto}
 .sheet{
   --c:var(--gold);
   display:grid;grid-template-columns:92px 1fr;background:var(--card);border:1px solid var(--line);border-radius:18px;
@@ -207,6 +234,41 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .go svg{width:18px;height:18px;transition:transform .15s}
 .go:hover svg{transform:translateX(3px) rotate(-45deg)}
 
+/* Gün 5: bu sitenin kendisi */
+.sheet.self{border-style:dashed;border-color:rgba(255,197,61,.55);background:linear-gradient(120deg,rgba(255,197,61,.08),var(--card) 55%)}
+.sheet.self .day{color:#1A1430}
+.pin{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;background:var(--gold);color:#1A1430;padding:2px 7px;border-radius:5px;vertical-align:4px;margin-left:6px;display:inline-block;animation:pin 1.6s ease-in-out infinite}
+@keyframes pin{50%{transform:translateY(-3px)}}
+.go.here{border-style:dashed;cursor:help;background:transparent;color:var(--gold)}
+.go.here:hover{background:rgba(255,197,61,.12)}
+.go.here:hover svg{transform:none}
+.sheet.wob{animation:wob .45s ease}
+@keyframes wob{20%{transform:translateX(-6px) rotate(-1deg)}40%{transform:translateX(6px) rotate(1deg)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+
+/* ---------- Açılış: takvim sayar, roket kalkar ---------- */
+#intro{position:fixed;inset:0;z-index:50;background:radial-gradient(700px 500px at 50% 60%,#1E1645,var(--bg) 70%);display:grid;place-items:center;overflow:hidden;cursor:pointer;transition:clip-path .7s cubic-bezier(.7,0,.3,1);clip-path:circle(150% at 50% 50%)}
+#intro.out{clip-path:circle(0% at 50% 8%)}
+#intro .st{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:0;animation:tw 1.6s ease-in-out infinite}
+@keyframes tw{50%{opacity:.9}}
+.i-cal{position:relative;width:150px;text-align:center;border-radius:18px;background:var(--gold);color:#1A1430;padding:24px 0 14px;box-shadow:0 0 60px rgba(255,197,61,.35);animation:calIn .5s cubic-bezier(.2,1.4,.4,1) both}
+.i-cal::before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:66px;height:8px;background:radial-gradient(circle at 4px 4px,#1E1645 3.2px,transparent 3.6px) 0 0/19px 8px repeat-x}
+.i-cal small{font-family:var(--mono);font-weight:700;letter-spacing:.25em;font-size:12px}
+.i-cal b{display:block;font-family:var(--display);font-size:72px;line-height:1;letter-spacing:-.04em}
+.i-cal.flip b{animation:flip .09s linear}
+@keyframes flip{50%{transform:scaleY(.2)}}
+.i-cal.away{animation:calGo .6s cubic-bezier(.6,-.3,.7,0) forwards}
+@keyframes calGo{to{transform:translateY(-14px) scale(.9);opacity:0}}
+@keyframes calIn{from{transform:scale(.4) rotate(-8deg);opacity:0}}
+.i-rk{position:absolute;left:50%;bottom:-120px;width:64px;margin-left:-32px;opacity:0}
+.i-rk.fly{opacity:1;animation:fly 1s cubic-bezier(.5,0,.8,.3) forwards}
+@keyframes fly{0%{transform:translateY(0)}20%{transform:translateY(-34vh) rotate(-2deg)}100%{transform:translateY(-130vh)}}
+.i-trail{position:absolute;left:50%;bottom:0;width:10px;margin-left:-5px;height:0;border-radius:6px;background:linear-gradient(to top,transparent,var(--rocket),var(--gold));filter:blur(1px)}
+.i-trail.fly{animation:trail 1s cubic-bezier(.5,0,.8,.3) forwards}
+@keyframes trail{60%{height:90vh;opacity:1}100%{height:120vh;opacity:0}}
+.i-tt{position:absolute;bottom:18%;left:0;right:0;text-align:center;font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:-.02em;opacity:0;transition:.4s}
+.i-tt span{color:var(--gold)}
+.i-tt.on{opacity:1;transform:translateY(-6px)}
+
 .empty{text-align:center;padding:36px 20px;border:1.5px dashed var(--line);border-radius:18px;background:rgba(23,18,47,.6)}
 .empty .big{font-size:42px}
 .empty h3{font-family:var(--display);font-size:21px;margin:8px 0 4px}
@@ -244,10 +306,16 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
   .day strong{font-size:38px}
   .hero h1{font-size:34px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#intro{display:none}}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+  <div class="i-cal" id="iCal"><small>GÜN</small><b id="iNum">01</b></div>
+  <div class="i-trail" id="iTrail"></div>
+  <svg class="i-rk" id="iRk" viewBox="0 0 64 110"><path d="M32 2C48 18 52 44 48 74H16C12 44 16 18 32 2Z" fill="#F6F1E7"/><circle cx="32" cy="38" r="9" fill="#7B5CFF" stroke="#1A1430" stroke-width="3"/><path d="M16 56 2 80l15-4zM48 56l14 24-15-4z" fill="#FF5A36"/><path d="M22 74h20l-4 12h-12z" fill="#FFC53D"/><path d="M24 86c2 10 6 18 8 22 2-4 6-12 8-22z" fill="#FF5A36"/></svg>
+  <div class="i-tt" id="iTt">Her Gün <span>1</span> Proje</div>
+</div>
 <main class="wrap">
 
   <header class="hero">
@@ -282,6 +350,14 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     <ol class="podium" id="podium"></ol>
   </section>
 
+  <section class="picks" aria-label="Önerilen siteler">
+    <div class="top">
+      <div><div class="eyebrow">// bugün şansına</div><h2>🎲 Önerilen siteler</h2></div>
+      <button class="reroll" id="reroll"><span>↻</span> Başka öner</button>
+    </div>
+    <ol class="podium" id="picks"></ol>
+  </section>
+
   <section class="finder" aria-label="Proje bul">
     <div class="eyebrow">// proje bulucu</div>
     <h2>Neye ihtiyacın var?</h2>
@@ -293,7 +369,13 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     <div class="quick" id="quick"></div>
 
     <nav class="cats" id="cats" aria-label="Kategoriler"></nav>
-    <div class="list" id="list" aria-live="polite"></div>
+    <div class="list" id="list" aria-live="polite" tabindex="0" aria-label="Projeler, yana kaydır"></div>
+    <div class="lnav" id="lnav">
+      <button id="prevB" aria-label="Önceki proje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+      <button id="nextB" aria-label="Sonraki proje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <p class="swipe" id="swipe">← sağa sola kaydır →</p>
   </section>
 
   <section class="receipt">
@@ -312,7 +394,7 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
 </main>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="projects.js?v=1797126013"></script>
+<script src="projects.js?v=1797200000"></script>
 <script>
 (function(){
   const P = window.PROJECTS.slice().sort((a,b)=>b.day-a.day);
@@ -359,6 +441,19 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
   const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
   function sheet(p,i){
+    if (p.self) return '<article class="sheet self" id="selfCard" style="--c:'+p.color+';animation-delay:'+(i*60)+'ms">'
+      + '<div class="day"><small>GÜN</small><strong>'+pad(p.day)+'</strong><span class="tp">Bu site</span></div>'
+      + '<div class="body">'
+      +   '<div class="head">'
+      +     '<img class="ic" src="'+esc(p.icon)+'" alt="" width="38" height="38" loading="lazy">'
+      +     '<div><div class="hook">'+esc(p.hook)+'</div>'
+      +     '<div class="name">'+esc(p.name)+'<span class="pin">📍 BURADASIN</span></div></div>'
+      +   '</div>'
+      +   '<p class="desc">'+esc(p.desc)+'</p>'
+      +   '<div class="facts"><span class="t">⏱ '+esc(p.time)+'</span>'+'<span>'+p.tags.map(esc).join(" · ")+'</span>'+'</div>'
+      +   '<button class="go here" type="button" id="selfBtn"><span>Zaten buradasın</span><span aria-hidden="true">📍</span></button>'
+      + '</div>'
+      + '</article>';
     return '<article class="sheet" style="--c:'+p.color+';animation-delay:'+(i*60)+'ms">'
       + '<div class="day"><small>GÜN</small><strong>'+pad(p.day)+'</strong><span class="tp">'+(TYPE[p.type]||"Site")+'</span></div>'
       + '<div class="body">'
@@ -382,7 +477,59 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     else if (!q) html = '<div class="empty"><div class="big">🚀</div><h3>Bu kategori yakında dolacak</h3><p>Her gün yeni bir proje fırlatılıyor, takipte kal.</p></div>';
     else html = '<div class="empty"><div class="big">🔭</div><h3>Henüz bunun için bir proje yok</h3><p>“'+esc(q)+'” için bir şey bulamadım. Fikrini yaz, belki yarının projesi bu olur!</p><a class="btn btn-line" href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Fikir gönder</a></div>';
     $("list").innerHTML = html;
+    $("list").scrollLeft = 0;
+    $("dots").innerHTML = items.length > 1 ? items.map((_,i)=>'<i'+(i?'':' class="on"')+'></i>').join("") : "";
+    $("lnav").hidden = $("swipe").hidden = items.length < 2;
+    updNav();
   }
+
+  /* ---------- kaydırmalı şerit ---------- */
+  const list = $("list");
+  function step(){ const c = list.querySelector(".sheet"); return c ? c.offsetWidth + 14 : list.clientWidth; }
+  function updNav(){
+    const n = list.querySelectorAll(".sheet").length, i = Math.round(list.scrollLeft / step());
+    const end = list.scrollLeft + list.clientWidth >= list.scrollWidth - 4;
+    $("dots").querySelectorAll("i").forEach((d,k)=>d.classList.toggle("on", end ? k===n-1 : k===i));
+    $("prevB").disabled = list.scrollLeft < 4; $("nextB").disabled = end;
+  }
+  let navRaf = 0;
+  list.addEventListener("scroll", () => { cancelAnimationFrame(navRaf); navRaf = requestAnimationFrame(updNav); }, {passive:true});
+  $("prevB").addEventListener("click", () => list.scrollBy({left:-step(), behavior:"smooth"}));
+  $("nextB").addEventListener("click", () => list.scrollBy({left: step(), behavior:"smooth"}));
+  list.addEventListener("keydown", e => {
+    if (e.key==="ArrowRight"){ e.preventDefault(); list.scrollBy({left: step(), behavior:"smooth"}); }
+    if (e.key==="ArrowLeft"){ e.preventDefault(); list.scrollBy({left:-step(), behavior:"smooth"}); }
+  });
+  /* masaüstünde fare tekerleği ile yatay kaydırma */
+  list.addEventListener("wheel", e => {
+    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+    const atStart = list.scrollLeft <= 0 && e.deltaY < 0, atEnd = list.scrollLeft + list.clientWidth >= list.scrollWidth - 1 && e.deltaY > 0;
+    if (atStart || atEnd) return;
+    e.preventDefault(); list.scrollBy({left: e.deltaY});
+  }, {passive:false});
+
+  const JOKES = ["Zaten buradasın 😄","Daha fazla burada olamazsın.","Inception'a girmeyelim şimdi 🌀","Tamam tamam, seni en başa ışınlıyorum 🚀"];
+  let jk = 0;
+  $("list").addEventListener("click", e => {
+    if (!e.target.closest("#selfBtn")) return;
+    const card = $("selfCard"); card.classList.remove("wob"); void card.offsetWidth; card.classList.add("wob");
+    toast(JOKES[jk % JOKES.length]);
+    if (jk % JOKES.length === JOKES.length-1) setTimeout(()=>scrollTo({top:0,behavior:"smooth"}),700);
+    jk++;
+  });
+
+  /* ---------- önerilen siteler: her açılışta rastgele 3 ---------- */
+  function renderPicks(){
+    const pool = P.filter(p=>!p.self);
+    for (let i=pool.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [pool[i],pool[j]]=[pool[j],pool[i]]; }
+    $("picks").innerHTML = pool.slice(0,3).map((p,i)=>
+      '<li><a class="pod" href="'+esc(p.url)+'" target="_blank" rel="noopener" style="--c:'+p.color+';animation-delay:'+(i*70)+'ms">'
+      + '<img class="ic" src="'+esc(p.icon)+'" alt="" width="42" height="42" loading="lazy">'
+      + '<span class="tx"><span class="nm" style="display:block">'+esc(p.name)+'</span><span class="hk" style="display:block">'+esc(p.hook)+'</span></span>'
+      + '<svg class="go-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+      + '</a></li>').join("");
+  }
+  $("reroll").addEventListener("click", () => { const b=$("reroll"); b.classList.remove("spin"); void b.offsetWidth; b.classList.add("spin"); renderPicks(); });
 
   $("quick").innerHTML = QUICK.map(t=>'<button data-q="'+esc(t)+'">'+esc(t)+'</button>').join("");
   $("quick").addEventListener("click", e => {
@@ -417,29 +564,22 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     }catch(_){}
   });
 
-  /* ---------- Ziyaret sayacı + öne çıkanlar ----------
-     "Hemen kullan" tıklamaları ücretsiz Abacus sayaç servisinde tutulur
-     (abacus.jasoncameron.dev). Aynı kişi aynı projeyi günde 1 kez sayılır. */
+  /* ---------- Öne çıkanlar ----------
+     Her site açıldığında kendi ziyaretini ücretsiz Abacus sayaç servisine bildirir
+     (abacus.jasoncameron.dev, namespace "hergun1proje", anahtar = sitenin adres klasörü).
+     Bu sayede buradan gelmeyen, siteye doğrudan giren ziyaretçiler de sayılır.
+     Aynı cihaz aynı siteyi günde 1 kez sayılır. */
   const API = "https://abacus.jasoncameron.dev", NS = "hergun1proje";
   function keyOf(p){
     if (p.id) return p.id;
     try { return new URL(p.url).pathname.split("/").filter(Boolean).pop() || "p"+p.day; }
     catch(_){ return "p"+p.day; }
   }
-  function hit(k){
-    const today = new Date().toISOString().slice(0,10), mark = "hit:"+k;
-    try { if (localStorage.getItem(mark) === today) return; localStorage.setItem(mark, today); } catch(_){}
-    try { sessionStorage.removeItem("featured"); } catch(_){}
-    fetch(API+"/hit/"+NS+"/"+encodeURIComponent(k), {keepalive:true}).catch(()=>{});
-  }
-  document.addEventListener("click", e => {
-    const a = e.target.closest("a[data-k]"); if (a) hit(a.dataset.k);
-  });
 
   async function loadCounts(){
     try { const c = JSON.parse(sessionStorage.getItem("featured")||"null"); if (c && Date.now()-c.t < 6e5) return c.v; } catch(_){}
     const v = {};
-    await Promise.all(P.map(async p => {
+    await Promise.all(P.filter(p=>!p.self).map(async p => {
       const k = keyOf(p);
       try {
         const r = await fetch(API+"/get/"+NS+"/"+encodeURIComponent(k));
@@ -451,7 +591,7 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
   }
   async function renderFeatured(){
     const v = await loadCounts();
-    const top = P.map(p=>({p, n:v[keyOf(p)]||0})).filter(x=>x.n>0)
+    const top = P.filter(p=>!p.self).map(p=>({p, n:v[keyOf(p)]||0})).filter(x=>x.n>0)
                  .sort((a,b)=>b.n-a.n || b.p.day-a.p.day).slice(0,3);
     if (!top.length) return;
     $("podium").innerHTML = top.map((x,i)=>{
@@ -466,7 +606,32 @@ footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;
     $("featured").hidden = false;
   }
 
-  renderCats(); render(); renderFeatured();
+  renderCats(); render(); renderPicks(); renderFeatured();
+
+  /* ---------- açılış animasyonu ---------- */
+  (function intro(){
+    const el = $("intro");
+    if (!el) return;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.remove(); return; }
+    const timers = [];
+    const later = (f,ms) => timers.push(setTimeout(f,ms));
+    let done = false;
+    function end(){
+      if (done) return; done = true; timers.forEach(clearTimeout);
+      el.classList.add("out"); setTimeout(()=>el.remove(),750);
+    }
+    el.addEventListener("click", end);
+    for (let i=0;i<40;i++){
+      const s=document.createElement("i"); s.className="st";
+      s.style.cssText="left:"+Math.random()*100+"%;top:"+Math.random()*100+"%;animation-delay:"+(Math.random()*1.6)+"s";
+      el.appendChild(s);
+    }
+    const num=$("iNum"), cal=$("iCal"), steps=latest||1;
+    for (let d=1; d<=steps; d++) later(()=>{ num.textContent=pad(d); cal.classList.remove("flip"); void cal.offsetWidth; cal.classList.add("flip"); }, 350 + (d-1)*(900/steps));
+    later(()=>{ cal.classList.add("away"); $("iRk").classList.add("fly"); $("iTrail").classList.add("fly"); }, 1450);
+    later(()=>$("iTt").classList.add("on"), 1650);
+    later(end, 2700);
+  })();
   const act = document.querySelector('.cat[aria-pressed="true"]');
   if (act && cat!=="hepsi") act.scrollIntoView({inline:"center",block:"nearest"});
 })();

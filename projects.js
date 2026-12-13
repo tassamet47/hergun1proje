@@ -22,29 +22,29 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/gorev-kulesi/",
     icon: "https://tassamet47.github.io/gorev-kulesi/icon-192.png",
     color: "#2980B9",
-    hook: "Pomodoro sıkıcı. Göreve 'renk' ver, bitir. Gün sonunda ne inşa ettiğini gör — kod=mavi, mail=turuncu, spor=yeşil tuğlalarla kendi kuleni çiz.",
-    desc: "Zamanlayıcı değil, 'Görsel İlerleme Kulesi' inşa edicisi. Görev yazılır, renk seçilir (Kod=Mavi, Mail=Turuncu, Spor=Yeşil). Süre kullanıcı biter (Stopwatch mantığı). Bittiğinde o renkte bir 'tuğla' kuleye eklenir. Gün sonu: Renkli bir kule skyline'ı.",
-    time: "Çeşitli",
-    tags: ["odaklanma","görselleştirme","verimlilik"],
-    keywords: "odaklanma görselleştirme verimlilik"
+    hook: "Gün bitince 'bugün ne yaptım ki?' mi diyorsun?",
+    desc: "Göreve bir isim ve renk ver, kronometreyi başlat, bitirince tuğlan kuleye düşsün. Uzun süren iş kalın tuğla olur. Gün sonunda rengarenk kuleni gör ve story'de paylaş.",
+    time: "Görev başına",
+    tags: ["Odak", "Verimlilik", "Görev takibi"],
+    keywords: "odak odaklanma verimlilik görev yapılacaklar todo kronometre pomodoro çalışma ders iş erteleme motivasyon"
   },
   {
     day: 9,
     name: "Tek Çizgi Kelime",
     type: "site",
-    cat: "dijital",
+    cat: "oyun",
     url: "https://tassamet47.github.io/tek-cizgi-kelime/",
     icon: "https://tassamet47.github.io/tek-cizgi-kelime/icon-192.png",
     color: "#1ABC9C",
-    hook: "30 saniye, 1 kelime, kalemin kağıdan kalkmaması. Çiz, kaydet, kartını paylaş.",
-    desc: "Kullanıcıya rastgele bir kelime verilir; sadece 30 saniye içinde tek bir çizgi (tek parça) ile o kelimeyi tasvir etmeye çalışır. Çizim otomatik olarak kaydedilir.",
+    hook: "Bir kelimeyi kalemini hiç kaldırmadan çizebilir misin?",
+    desc: "Rastgele bir kelime al, 30 saniyede tek bir çizgiyle anlat. Kalemi kaldırdığın an çizim biter. Çizgilerin galerine kaydolur, en iyilerini kart olarak paylaş.",
     time: "30 sn",
-    tags: ["çizim","challenge","yaratıcılık"],
-    keywords: "çizim challenge yaratıcılık"
+    tags: ["Çizim", "Yaratıcılık", "Challenge"],
+    keywords: "çizim çiz resim sanat yaratıcılık challenge oyun eğlence kelime tek çizgi karalama"
   },
   {
     day: 8,
-    name: "Kofein Optimizatör",
+    name: "Kafein Optimizatör",
     type: "site",
     cat: "saglik",
     url: "https://tassamet47.github.io/kofein-optimizator/",
@@ -83,6 +83,22 @@ window.PROJECTS = [
     time: "2 dk",
     tags: ["zaman","algı","oyun","odak"],
     keywords: "zaman algı oyun odak"
+  },
+  {
+    day: 5,
+    id: "hergun1proje",
+    self: true,
+    name: "Her Gün 1 Proje",
+    type: "site",
+    cat: "hepsi",
+    url: "https://tassamet47.github.io/hergun1proje/",
+    icon: "logo.webp",
+    color: "#FFC53D",
+    hook: "Şu an bu projenin tam içindesin. Evet, bu sayfa.",
+    desc: "Gün 5'te bütün projeleri tek yerde toplayan bu sayfayı yaptım. Arama, kategoriler, en çok ziyaret edilenler… Her şeyi açabilirsin, bu kartı hariç: zaten açık.",
+    time: "Şu an",
+    tags: ["Link hub", "Inception", "Sen buradasın"],
+    keywords: "her gün 1 proje ana sayfa link hub inception burası"
   },
   {
     day: 4,
