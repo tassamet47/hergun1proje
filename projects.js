@@ -1,3 +1,9 @@
+/* DESTEKÇİLER — yeni destekçi = bir satır ekle.
+   { name: "Ad Soyad" }  veya  { ig: "instagramadi" }  veya ikisi birden.
+   Liste boşsa "ne yazık ki destek çıkan olmadı" yazısı kayar. */
+window.SUPPORTERS = [
+];
+
 /* =========================================================
    PROJELER — yeni proje eklemek için listeye bir nesne ekle.
    type: "site" | "oyun" | "arac"

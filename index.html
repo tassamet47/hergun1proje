@@ -93,17 +93,39 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .btn-line{border:1.5px solid var(--line);background:rgba(23,18,47,.6)}
 .btn-line:hover{border-color:var(--muted)}
 
-/* ---------- Kayan şerit ---------- */
-.ticker{
-  margin:36px -18px 0;border-block:1px solid var(--line);background:rgba(21,16,48,.8);overflow:hidden;
-  font-family:var(--mono);font-weight:700;font-size:12.5px;letter-spacing:.12em;white-space:nowrap;
+/* ---------- Destekçiler ---------- */
+.fans{
+  position:relative;margin:34px -6px 0;border-radius:20px;padding:18px 0 16px;overflow:hidden;
+  background:linear-gradient(180deg,rgba(255,197,61,.16),rgba(23,18,47,.92) 55%);
+  border:1.5px solid rgba(255,197,61,.6);
+  animation:fanGlow 2.8s ease-in-out infinite;
 }
-.ticker .track{display:inline-flex;padding:10px 0;animation:tick 26s linear infinite}
-.ticker span{padding:0 14px;color:var(--muted)}
-.ticker span.ok{color:var(--ink)}
-.ticker span.ok::after{content:" ✓";color:#7CE38B}
+@keyframes fanGlow{
+  0%,100%{box-shadow:0 0 0 0 rgba(255,197,61,.0),0 18px 50px -20px rgba(255,197,61,.5)}
+  50%{box-shadow:0 0 0 6px rgba(255,197,61,.12),0 18px 60px -14px rgba(255,197,61,.75)}
+}
+.fans-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px}
+.fans-hd h2{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.02em;line-height:1.1}
+.fans-hd h2 .hrt{display:inline-block;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+.fans-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;flex:0 0 auto}
+.fans-n b{display:block;font-size:20px;color:var(--gold);letter-spacing:0}
+.fans-sub{padding:4px 18px 0;font-size:14px;color:#DCD5EE}
+.ticker{
+  margin-top:14px;border-block:1px dashed rgba(255,197,61,.45);background:rgba(13,10,31,.75);overflow:hidden;
+  font-family:var(--mono);font-weight:700;font-size:13.5px;letter-spacing:.06em;white-space:nowrap;
+  -webkit-mask:linear-gradient(90deg,#0000,#000 8%,#000 92%,#0000);mask:linear-gradient(90deg,#0000,#000 8%,#000 92%,#0000);
+}
+.ticker .track{display:inline-flex;padding:12px 0;animation:tick var(--dur,30s) linear infinite}
+.ticker span{padding:0 14px;color:var(--ink)}
+.ticker span.sad{color:#DCD5EE}
 .ticker span.star{color:var(--gold)}
+.ticker span.fan{color:var(--gold-2)}
+.ticker span.fan i{font-style:normal;color:var(--gold)}
 @keyframes tick{to{transform:translateX(-50%)}}
+.fans-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 18px 0;flex-wrap:wrap}
+.fans-cta .btn{flex:1 1 auto;justify-content:center}
+.fans-cta small{width:100%;text-align:center;color:var(--muted);font-size:12.5px}
 
 /* ---------- Öne çıkanlar ---------- */
 .featured{margin-top:34px}
@@ -368,7 +390,18 @@ html,body{overflow-x:hidden}
     </div>
   </header>
 
-  <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+  <section class="fans" aria-labelledby="fansT">
+    <div class="fans-hd">
+      <h2 id="fansT"><span class="hrt">💛</span> Destekçilerimiz</h2>
+      <div class="fans-n"><b id="fanCount">00</b>destekçi</div>
+    </div>
+    <p class="fans-sub" id="fanSub"></p>
+    <div class="ticker"><div class="track" id="ticker" aria-hidden="true"></div><span class="sr" id="fanList" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></span></div>
+    <div class="fans-cta">
+      <a class="btn btn-gold" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener" id="fanBtn">☕ Destek ol, adın burada kaysın</a>
+      <small>Destek olurken Instagram adını ya da ismini yaz, buraya eklensin.</small>
+    </div>
+  </section>
 
   <section class="featured" id="featured" aria-label="Öne çıkanlar" hidden>
     <div class="eyebrow">// öne çıkanlar</div>
@@ -420,7 +453,7 @@ html,body{overflow-x:hidden}
 </main>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="projects.js?v=1797300000"></script>
+<script src="projects.js?v=1797400000"></script>
 <script>
 (function(){
   const P = window.PROJECTS.slice().sort((a,b)=>b.day-a.day);
@@ -441,10 +474,26 @@ html,body{overflow-x:hidden}
   $("stLast").textContent = "Gün " + pad(latest);
   $("yr").textContent = new Date().getFullYear();
 
-  const tick = ['<span class="ok">KODLA</span>','<span class="ok">GELİŞTİR</span>','<span class="ok">PAYLAŞ</span>',
-                '<span class="star">★</span>','<span>ÜCRETSİZ</span>','<span class="star">★</span>','<span>REKLAMSIZ</span>',
-                '<span class="star">★</span>','<span>ÜYELİKSİZ</span>','<span class="star">★</span>'].join("");
-  $("ticker").innerHTML = tick + tick;
+  const F = (window.SUPPORTERS||[]).filter(f=>f && (f.name||f.ig));
+  const fanLabel = f => f.ig ? "@"+String(f.ig).replace(/^@/,"") : f.name;
+  $("fanCount").textContent = pad(F.length);
+  let seq;
+  if (F.length){
+    $("fanSub").textContent = "Her gün yeni bir proje çıkıyorsa, onların sayesinde. Teşekkürler! 🙏";
+    $("fanBtn").textContent = "☕ Sen de destek ol, adın burada kaysın";
+    seq = F.map(f=>'<span class="fan"><i>♥</i> '+esc(fanLabel(f))+(f.ig&&f.name?' · '+esc(f.name):'')+'</span><span class="star">★</span>').join("");
+    $("fanList").textContent = "Destekçiler: " + F.map(f=>fanLabel(f)+(f.ig&&f.name?" ("+f.name+")":"")).join(", ");
+  } else {
+    $("fanSub").textContent = "Bu liste şimdilik bomboş… İlk destekçi sen olursan adın en üstte, herkesin göreceği yerde kayar.";
+    seq = ['<span class="sad">😔 Ne yazık ki şu an destek çıkan olmadı</span>','<span class="star">★</span>',
+           '<span class="sad">Buradaki ilk isim senin olabilir</span>','<span class="star">★</span>',
+           '<span class="sad">Bir kahve = yarınki proje ☕</span>','<span class="star">★</span>'].join("");
+    $("fanList").textContent = "Henüz destekçi yok.";
+  }
+  const reps = Math.max(1, Math.ceil(6 / Math.max(1, F.length || 3)));
+  const half = seq.repeat(reps);
+  $("ticker").innerHTML = half + half;
+  $("ticker").style.setProperty("--dur", Math.max(22, Math.round(half.replace(/<[^>]+>/g,"").length / 4)) + "s");
 
   const inCat = (p,id) => id==="hepsi" || p.cat===id || (id==="oyun" && p.type==="oyun");
   const count = id => P.filter(p=>inCat(p,id)).length;
