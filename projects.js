@@ -22,8 +22,8 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/kofein-optimizator/",
     icon: "https://tassamet47.github.io/kofein-optimizator/icon-192.png",
     color: "#795548",
-    hook: "Uyku borcunu kahveyle ödemeyi bırak: Biyolojik saatinin tam vuruş anını bul.",
-    desc: "Kullanıcı uyku süresi, çalışma saatleri ve toleransını girer; site optimal kahve tüketimini hesaplar ve önerir.",
+    hook: "Kahveni ne zaman içersen gerçekten işe yarar?",
+    desc: "Uyku ve çalışma saatlerini gir, sana özel kahve saatlerini gör. Vücudundaki kafeinin gün boyu nasıl azaldığını grafikte izle; enerjini artırırken uykundan olma.",
     time: "1 dk",
     tags: ["kahve","verimlilik","hesap","sağlık"],
     keywords: "kahve verimlilik hesap sağlık"
@@ -36,8 +36,8 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/kelime-zinciri/",
     icon: "https://tassamet47.github.io/kelime-zinciri/icon-192.png",
     color: "#2E86AB",
-    hook: "KAPI → KULP: 3 hamle optimum. Sen kaç hamlede çözersin? Günlük zincire başla.",
-    desc: "Kullanıcıya başlangıç (örn. \"KAPI\") ve hedef (örn. \"KULP\") kelimesi verilir. Her hamlede sadece 1 harf değiştirerek geçerli Türkçe kelimeler üretmesi gerekir. BFS algoritması ile minimum hamle sayısı arka planda hesaplanır, kullanıcı skorunu optimumla karşılaştırır.",
+    hook: "Her hamlede tek harf değiştir, hedef kelimeye en kısa yoldan ulaş.",
+    desc: "Her gün yeni bir kelime bulmacası. Başlangıç kelimesinden hedefe tek harf değiştirerek ulaş, en az hamleyi yakala. Serini koru, sonucunu arkadaşlarına meydan okuyarak paylaş.",
     time: "3-5 dk",
     tags: ["kelime oyunu","zincir","günlük puzzle"],
     keywords: "kelime oyunu zincir günlük puzzle"
@@ -50,8 +50,8 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/zaman-algisi-oyunu/",
     icon: "https://tassamet47.github.io/zaman-algisi-oyunu/icon-192.png",
     color: "#FF3366",
-    hook: "Kronometreye bakmadan tam 30 saniye say. Çoğu 24'te patlıyor.",
-    desc: "Ekranda sadece 'BAŞLA' butonu var. Kullanıcı zihinsel sayım yapıp 'ŞİMDİ' der. Hata marjı milisaniyeye kadar hesaplanır. Seviye atladıkça görsel gürültü (renkli parçacıklar, titreşim) eklenir.",
+    hook: "Kronometreye bakmadan zamanı ne kadar iyi hissediyorsun?",
+    desc: "BAŞLA'ya bas, istediğin an DUR de ve kaç saniye geçtiğini tahmin et. Tek başına puanını gör ya da 2-6 arkadaşınla yarış; sonucunu paylaş.",
     time: "2 dk",
     tags: ["zaman","algı","oyun","odak"],
     keywords: "zaman algı oyun odak"
