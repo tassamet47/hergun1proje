@@ -15,6 +15,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 7,
+    name: "Kelime Zinciri",
+    type: "site",
+    cat: "egitim",
+    url: "https://tassamet47.github.io/kelime-zinciri/",
+    icon: "https://tassamet47.github.io/kelime-zinciri/icon-192.png",
+    color: "#2E86AB",
+    hook: "KAPI → KULP: 3 hamle optimum. Sen kaç hamlede çözersin? Günlük zincire başla.",
+    desc: "Kullanıcıya başlangıç (örn. \"KAPI\") ve hedef (örn. \"KULP\") kelimesi verilir. Her hamlede sadece 1 harf değiştirerek geçerli Türkçe kelimeler üretmesi gerekir. BFS algoritması ile minimum hamle sayısı arka planda hesaplanır, kullanıcı skorunu optimumla karşılaştırır.",
+    time: "3-5 dk",
+    tags: ["kelime oyunu","zincir","günlük puzzle"],
+    keywords: "kelime oyunu zincir günlük puzzle"
+  },
+  {
     day: 6,
     name: "Zaman Algısı Oyunu",
     type: "site",
