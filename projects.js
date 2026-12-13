@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 12,
+    name: "Bilye Müziği",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/bilye-muzigi/",
+    icon: "https://tassamet47.github.io/bilye-muzigi/icon-192.png?v=1",
+    color: "#8B5CFF",
+    hook: "Bir bilye düşse ve çarptığı her platform bir nota çalsa, hangi şarkı çıkardı?",
+    desc: "Neon platformları grid'e diz, bilyeyi bırak, her çarpmada bir nota çalsın. Şarkı seç, platformlar kendiliğinden dizilsin. Videosunu indir ya da arkadaşına 'şarkıyı tahmin et' diye gönder.",
+    time: "Sınırsız",
+    tags: ["Müzik", "3D", "Video"],
+    keywords: "bilye müzik nota şarkı melodi marble music neon platform ritim beste tahmin oyun eğlence 3d video piyano"
+  },
+  {
     day: 11,
     name: "Slime Atölyesi",
     type: "oyun",
