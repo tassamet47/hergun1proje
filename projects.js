@@ -15,6 +15,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 8,
+    name: "Kofein Optimizatör",
+    type: "site",
+    cat: "saglik",
+    url: "https://tassamet47.github.io/kofein-optimizator/",
+    icon: "https://tassamet47.github.io/kofein-optimizator/icon-192.png",
+    color: "#795548",
+    hook: "Uyku borcunu kahveyle ödemeyi bırak: Biyolojik saatinin tam vuruş anını bul.",
+    desc: "Kullanıcı uyku süresi, çalışma saatleri ve toleransını girer; site optimal kahve tüketimini hesaplar ve önerir.",
+    time: "1 dk",
+    tags: ["kahve","verimlilik","hesap","sağlık"],
+    keywords: "kahve verimlilik hesap sağlık"
+  },
+  {
     day: 7,
     name: "Kelime Zinciri",
     type: "site",
