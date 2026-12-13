@@ -29,9 +29,9 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/slime-atolyesi/icon-192.png?v=1",
     color: "#FF5FA2",
     hook: "Elin kirlenmeden slime yoğurmaya ne dersin?",
-    desc: "Bazını seç, boya damlat ve yoğurdukça renklerin mermer gibi karışmasını izle. Sim, boncuk, göz ekle; bas, çek, ez ve çıtır ASMR seslerini dinle. Slime'ını kavanoza kaydet, kartını paylaş.",
+    desc: "Boşlukta süzülen slime'ını çevir, bir hareket seç: parmağını sok, yoğur, iki elle sık, çekip bırak, tokatla, bıçakla kes. Gerçek ASMR seslerini dinle; boya damlat, sim ve göz yerleştir, kartını paylaş.",
     time: "Sınırsız",
-    tags: ["ASMR", "3D", "Rahatlama"],
+    tags: ["ASMR", "3D", "Holografik"],
     keywords: "slime slaym jöle asmr rahatlama stres oyun eğlence 3d simülatör renk boya sim yoğur oyuncak"
   },
   {
