@@ -15,6 +15,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 9,
+    name: "Tek Çizgi Kelime",
+    type: "site",
+    cat: "dijital",
+    url: "https://tassamet47.github.io/tek-cizgi-kelime/",
+    icon: "https://tassamet47.github.io/tek-cizgi-kelime/icon-192.png",
+    color: "#1ABC9C",
+    hook: "30 saniye, 1 kelime, kalemin kağıdan kalkmaması. Çiz, kaydet, kartını paylaş.",
+    desc: "Kullanıcıya rastgele bir kelime verilir; sadece 30 saniye içinde tek bir çizgi (tek parça) ile o kelimeyi tasvir etmeye çalışır. Çizim otomatik olarak kaydedilir.",
+    time: "30 sn",
+    tags: ["çizim","challenge","yaratıcılık"],
+    keywords: "çizim challenge yaratıcılık"
+  },
+  {
     day: 8,
     name: "Kofein Optimizatör",
     type: "site",
