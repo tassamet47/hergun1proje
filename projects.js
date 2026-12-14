@@ -21,7 +21,7 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
-    day: 12,
+    day: 10,
     name: "Seken Nota",
     type: "oyun",
     cat: "oyun",
@@ -29,13 +29,13 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/seken-nota/icon-192.png?v=1",
     color: "#8B5CFF",
     hook: "Bir bilye düşse ve çarptığı her platform bir nota çalsa, hangi şarkı çıkardı?",
-    desc: "Neon platformları grid'e diz, bilyeyi bırak, her çarpmada bir nota çalsın. Şarkı seç, platformlar kendiliğinden dizilsin. Videosunu indir ya da arkadaşına 'şarkıyı tahmin et' diye gönder.",
+    desc: "Neon platformları grid'e diz, bilyeyi bırak, her çarpmada bir nota çalsın. Şarkı seç, platformlar kendiliğinden dizilsin. Bilyeyi ve arka planı kendi fotoğrafınla değiştir, notaların şeklini seç. Videosunu indir ya da arkadaşına 'şarkıyı tahmin et' diye gönder.",
     time: "Sınırsız",
     tags: ["Müzik", "3D", "Video"],
     keywords: "seken nota bilye müzik nota şarkı melodi marble music neon platform ritim beste tahmin oyun eğlence 3d video piyano"
   },
   {
-    day: 11,
+    day: 9,
     name: "Slime Atölyesi",
     type: "oyun",
     cat: "oyun",
@@ -49,46 +49,18 @@ window.PROJECTS = [
     keywords: "slime slaym jöle asmr rahatlama stres oyun eğlence 3d simülatör renk boya sim yoğur oyuncak"
   },
   {
-    day: 10,
-    name: "Görev Kulesi",
-    type: "site",
-    cat: "gelisim",
-    url: "https://tassamet47.github.io/gorev-kulesi/",
-    icon: "https://tassamet47.github.io/gorev-kulesi/icon-192.png?v=2",
-    color: "#2980B9",
-    hook: "Gün bitince 'bugün ne yaptım ki?' mi diyorsun?",
-    desc: "Göreve bir isim ve renk ver, kronometreyi başlat, bitirince tuğlan kuleye düşsün. Uzun süren iş kalın tuğla olur. Gün sonunda rengarenk kuleni gör ve story'de paylaş.",
-    time: "Görev başına",
-    tags: ["Odak", "Verimlilik", "Görev takibi"],
-    keywords: "odak odaklanma verimlilik görev yapılacaklar todo kronometre pomodoro çalışma ders iş erteleme motivasyon"
-  },
-  {
-    day: 9,
+    day: 8,
     name: "Tek Çizgi Kelime",
     type: "site",
     cat: "oyun",
     url: "https://tassamet47.github.io/tek-cizgi-kelime/",
     icon: "https://tassamet47.github.io/tek-cizgi-kelime/icon-192.png?v=2",
     color: "#1ABC9C",
-    hook: "Bir kelimeyi kalemini hiç kaldırmadan çizebilir misin?",
-    desc: "Rastgele bir kelime al, 30 saniyede tek bir çizgiyle anlat. Kalemi kaldırdığın an çizim biter. Çizgilerin galerine kaydolur, en iyilerini kart olarak paylaş.",
+    hook: "Muzu, evi, kuşu kalemini hiç kaldırmadan çizebilir misin?",
+    desc: "Sana ne çizeceğin söylenir: muz, ev, kuş, araba… Yazma, 30 saniyede tek bir çizgiyle çiz. Kalemi kaldırdığın an çizim biter. Çizgilerin galerine kaydolur, en iyilerini kart olarak paylaş.",
     time: "30 sn",
     tags: ["Çizim", "Yaratıcılık", "Challenge"],
-    keywords: "çizim çiz resim sanat yaratıcılık challenge oyun eğlence kelime tek çizgi karalama"
-  },
-  {
-    day: 8,
-    name: "Kafein Optimizatör",
-    type: "site",
-    cat: "saglik",
-    url: "https://tassamet47.github.io/kofein-optimizator/",
-    icon: "https://tassamet47.github.io/kofein-optimizator/icon-192.png?v=2",
-    color: "#795548",
-    hook: "Kahveni ne zaman içersen gerçekten işe yarar?",
-    desc: "Uyku ve çalışma saatlerini gir, sana özel kahve saatlerini gör. Vücudundaki kafeinin gün boyu nasıl azaldığını grafikte izle; enerjini artırırken uykundan olma.",
-    time: "1 dk",
-    tags: ["kahve","verimlilik","hesap","sağlık"],
-    keywords: "kahve verimlilik hesap sağlık"
+    keywords: "çizim çiz resim sanat yaratıcılık challenge oyun eğlence şekil nesne muz ev kuş araba tek çizgi karalama"
   },
   {
     day: 7,
