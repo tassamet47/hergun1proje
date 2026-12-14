@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 12,
+    name: "Tıkır Tıkır",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/tikir-tikir/",
+    icon: "https://tassamet47.github.io/tikir-tikir/icon-192.png?v=1",
+    color: "#F08A24",
+    hook: "Kendi bilye parkurunu kursan, hangi renk bitişe ilk varırdı?",
+    desc: "Dalga rampası, huni, sarmal, cam boru, metalofon ve çivi tahtasını uç uca ekle, parkurunu kur. Renkleri seç, arkadaşlarının adını ver, kapıyı aç ve kimin kazanacağını izle. Yarışın videosunu indir, parkurunu bağlantıyla gönder.",
+    time: "Sınırsız",
+    tags: ["Yarış", "3D", "Video"],
+    keywords: "tıkır tıkır bilye parkuru marble run yarış race huni rampa sarmal metalofon renk yarışı fizik oyun 3d video asmr parkur kur"
+  },
+  {
     day: 10,
     name: "Seken Nota",
     type: "oyun",
