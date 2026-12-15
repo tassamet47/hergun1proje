@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 13,
+    name: "Tersten Söyle",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/tersten-soyle/",
+    icon: "https://tassamet47.github.io/tersten-soyle/icon-192.png?v=1",
+    color: "#FF5A4E",
+    hook: "Sesinin tersini taklit edebilir misin?",
+    desc: "Bir şey söyle, kaydın tersine dönsün. Tersini dinle, o garip sesi aynen taklit et; taklidin de ters çevrilince ilk söylediğin ortaya çıkıyor mu, dinle ve gör. Arkadaşınla oyna, komik anı video olarak paylaş.",
+    time: "1-3 dk",
+    tags: ["Ses", "Parti oyunu", "Komik"],
+    keywords: "tersten söyle ters ses reverse audio challenge ters konuşma ses kaydı mikrofon taklit oyun arkadaş parti eğlence komik tiktok akım tersine çevir kaset"
+  },
+  {
     day: 12,
     name: "Anda Kal",
     type: "site",
