@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 12,
+    name: "Anda Kal",
+    type: "site",
+    cat: "gelisim",
+    url: "https://tassamet47.github.io/anda-kal/",
+    icon: "https://tassamet47.github.io/anda-kal/icon-192.png?v=1",
+    color: "#E2903B",
+    hook: "Aklın hep dünde ya da yarında mı?",
+    desc: "Geçmişten taşıdığın yükü yaz ve harf harf uçup gidişini izle. Kaygını ya bugünün tek adımına çevir ya da kaygı saatine park et. Nefes al, beş duyunla odaya dön, anlarını biriktir. Çünkü hayat yalnızca şu anda yaşanır.",
+    time: "1-5 dk",
+    tags: ["Farkındalık", "Kaygı", "Nefes"],
+    keywords: "şimdi an anda kalmak farkındalık mindfulness kaygı anksiyete geçmiş pişmanlık keşke gelecek endişe overthinking fazla düşünmek nefes egzersizi meditasyon topraklanma 5-4-3-2-1 huzur stres"
+  },
+  {
     day: 11,
     name: "Tıkır Tıkır",
     type: "oyun",
