@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 14,
+    name: "Küp Küp",
+    type: "arac",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/kup-kup/",
+    icon: "https://tassamet47.github.io/kup-kup/icon-192.png?v=1",
+    color: "#3D8BFF",
+    hook: "1 milyon küpten ne inşa ederdin?",
+    desc: "Renk renk küpleri istediğin gibi yerleştir ya da bir görsel yükle, kaç küpten oluşacağını seç; görselin küp küp inşa edilsin. Tasarımını görsel olarak al ya da küplerin uçarak yerine oturduğu, sayacı akan bir video indir ve paylaş.",
+    time: "2-10 dk",
+    tags: ["3D editör", "Video", "Yaratıcılık"],
+    keywords: "küp küp voxel minecraft küp editör piksel sanat pixel art bayrak türk bayrağı 1 milyon küp görseli küpe çevir video reels tiktok içerik üret sayaç hedef inşa et tasarım 3d"
+  },
+  {
     day: 13,
     name: "Tersten Söyle",
     type: "oyun",
