@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 16,
+    name: "Kafa Hizası",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/kafa-hizasi/",
+    icon: "https://tassamet47.github.io/kafa-hizasi/icon-192.png?v=1",
+    color: "#8CCB1A",
+    hook: "Valorant aimini videoda değil, elinde geliştir.",
+    desc: "Valorant sensinle birebir çalışan aim okulu. Gerilim bırakma flick, kafa takibi, switching, açı tutarken ses ve boşluk, kapı temizleme, panik sprey, dur-vur ve sıra tabanlı düello için 19 ayrı senaryo. Her birinin ne işe yaradığını ve nasıl yapılacağını adım adım anlatan rehberi var. Her gün 8-10 dakikalık antrenman, DPI/eDPI ve cm/360 ayarları, sens karşılaştırma testi.",
+    time: "8-10 dk",
+    tags: ["Valorant", "Aim antrenmanı", "Günlük rutin"],
+    keywords: "valorant aim antrenmanı aim trainer aim lab kovaaks alternatifi flick tracking takip switching crosshair placement nişangah yerleşimi kafa hizası açı tutma pre aim counter strafe dur vur strafe panik sprey ilk mermi reaksiyon süresi dpi edpi hassasiyet sens hesaplama cm 360 sens çevirici cs2 sens valorant sens polygon ısınma rutini dashvlrr"
+  },
+  {
     day: 15,
     name: "Açık Algı",
     type: "site",
