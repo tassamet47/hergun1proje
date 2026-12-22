@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 15,
+    name: "Açık Algı",
+    type: "site",
+    cat: "gelisim",
+    url: "https://tassamet47.github.io/acik-algi/",
+    icon: "https://tassamet47.github.io/acik-algi/icon-192.png?v=1",
+    color: "#2FD3C3",
+    hook: "9 dakikada algını ne kadar açabilirsin?",
+    desc: "Önce algı eşiğini ölç: kenarda bir an yanıp sönen noktayı yakala. Sonra nefes, kısa hareket, geniş görüş, çoklu takip, açık farkındalık ve senden evrenin ucuna uzanan bir ölçek yolculuğundan geç. Testi tekrar yap, farkı milisaniye olarak gör.",
+    time: "5-9 dk",
+    tags: ["Bilimsel seans", "Odak", "Ön-son test"],
+    keywords: "açık algı algı açma algıyı aç dikkat odak konsantrasyon farkındalık mindfulness meditasyon nefes egzersizi döngüsel iç çekiş cyclic sighing beyin egzersizi zihin açma uyanıklık reaksiyon testi algı testi çevresel görüş çoklu nesne takibi neurotracker hayranlık evren ölçek bilimsel seans"
+  },
+  {
     day: 14,
     name: "Küp Küp",
     type: "arac",
