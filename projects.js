@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 23,
+    name: "Tikle",
+    type: "arac",
+    cat: "arac",
+    url: "https://tassamet47.github.io/tikle/",
+    icon: "https://tassamet47.github.io/tikle/icon-192.png?v=1",
+    color: "#2F4BD8",
+    hook: "Yapılacaklar listen seni yoruyor mu?",
+    desc: "“Yarın 10’da diş hekimi” ya da “her pazartesi çöp” yaz; tarih, saat ve tekrar kendiliğinden ayarlansın. Bugün ne yapacağını seç, bitince tikle. Bitiremediklerin kırmızıya boyanıp yığılmaz, sakince bugüne gelir. Çok gelirse “Tek tek” ile önüne yalnızca bir iş gelsin. Temayı, rengi, yazı tipini, kaydırma hareketlerini istediğin gibi değiştir. Üyelik ve ücretli sürüm yok; listen yalnızca telefonunda durur.",
+    time: "1 dk",
+    tags: ["Yapılacaklar", "Türkçe anlar", "Özelleştirilebilir"],
+    keywords: "yapılacaklar listesi to do list todo uygulaması görev listesi günlük plan yapılacak işler listesi ücretsiz to do list türkçe to do görev takip hatırlatıcı tekrarlayan görev alışkanlık planlayıcı günlük planlayıcı ajanda todoist alternatifi ticktick alternatifi microsoft to do alternatifi adhd yapılacaklar odak modu pomodoro checklist kontrol listesi alışveriş listesi üyeliksiz"
+  },
+  {
     day: 22,
     name: "Makas",
     type: "arac",
