@@ -100,7 +100,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 
 /* ---------- Destekçiler ---------- */
 .fans{
-  position:relative;margin:34px -6px 0;border-radius:20px;padding:18px 0 16px;overflow:hidden;
+  position:relative;margin:34px -6px 0;border-radius:20px;padding:14px 0 12px;overflow:hidden;
   background:linear-gradient(180deg,rgba(255,197,61,.16),rgba(23,18,47,.92) 55%);
   border:1.5px solid rgba(255,197,61,.6);
   animation:fanGlow 2.8s ease-in-out infinite;
@@ -114,23 +114,36 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .fans-hd h2 .hrt{display:inline-block;animation:beat 1.2s ease-in-out infinite}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
 .fans-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;flex:0 0 auto}
-.fans-n b{display:block;font-size:20px;color:var(--gold);letter-spacing:0}
-.fans-sub{padding:4px 18px 0;font-size:14px;color:#DCD5EE}
+.fans-n b{font-size:18px;color:var(--gold);letter-spacing:0;margin-right:6px}
+.ranks{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;margin:7px 14px 0}
+.ranks h3{font-family:var(--display);font-weight:800;font-size:13px;line-height:18px;color:var(--gold-2);white-space:nowrap}
+.ranks ol{list-style:none;height:95px;overflow-y:auto;scrollbar-width:none}
+.ranks ol::-webkit-scrollbar{display:none}
+.ranks ol.uzun{-webkit-mask:linear-gradient(#000 78%,#0000);mask:linear-gradient(#000 78%,#0000)}
+.ranks ol.uzun li:last-child{margin-bottom:22px}
+.ranks li{display:flex;align-items:center;gap:6px;height:19px;font-size:13px;line-height:19px;min-width:0}
+.ranks li>b{flex:0 0 18px;text-align:center;font-family:var(--mono);font-size:11px;color:var(--muted)}
+.ranks li.p1>b,.ranks li.p2>b,.ranks li.p3>b{font-size:14px}
+.ranks li>span,.ranks li>button{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+.ranks li>span{color:var(--ink);font-weight:600}.ranks .p1>span{color:var(--gold)}
+.ranks li>button{appearance:none;border:0;border-bottom:1px dashed rgba(255,197,61,.4);background:none;color:#CFC6EA;font:inherit;line-height:17px;padding:0;cursor:pointer}
+.ranks li.p1>button{color:var(--gold);font-weight:700}
+.ranks li>button:hover,.ranks li>button:focus-visible{color:var(--gold);border-bottom-color:var(--gold)}
 .ticker{
-  margin-top:14px;border-block:1px dashed rgba(255,197,61,.45);background:rgba(13,10,31,.75);overflow:hidden;
+  margin-top:9px;border-block:1px dashed rgba(255,197,61,.45);background:rgba(13,10,31,.75);overflow:hidden;
   font-family:var(--mono);font-weight:700;font-size:13.5px;letter-spacing:.06em;white-space:nowrap;
   -webkit-mask:linear-gradient(90deg,#0000,#000 8%,#000 92%,#0000);mask:linear-gradient(90deg,#0000,#000 8%,#000 92%,#0000);
 }
-.ticker .track{display:inline-flex;padding:12px 0;animation:tick var(--dur,30s) linear infinite}
+.ticker .track{display:inline-flex;padding:6px 0;animation:tick var(--dur,30s) linear infinite}
 .ticker span{padding:0 14px;color:var(--ink)}
 .ticker span.sad{color:#DCD5EE}
 .ticker span.star{color:var(--gold)}
 .ticker span.fan{color:var(--gold-2)}
 .ticker span.fan i{font-style:normal;color:var(--gold)}
 @keyframes tick{to{transform:translateX(-50%)}}
-.fans-cta{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 18px 0;flex-wrap:wrap}
-.fans-cta .btn{flex:1 1 auto;justify-content:center}
-.fans-cta small{width:100%;text-align:center;color:var(--muted);font-size:12.5px}
+.fans-cta{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px 14px 0;flex-wrap:wrap}
+.fans-cta .btn{flex:1 1 auto;justify-content:center;white-space:nowrap;padding-block:8px;min-height:0;font-size:15px;line-height:22px}
+.fans-cta small{width:100%;text-align:center;color:var(--muted);font-size:12px;line-height:16px}
 
 /* ---------- Öne çıkanlar ---------- */
 .featured{margin-top:34px}
@@ -400,11 +413,14 @@ html,body{overflow-x:hidden}
       <h2 id="fansT"><span class="hrt">💛</span> Destekçilerimiz</h2>
       <div class="fans-n"><b id="fanCount">00</b>destekçi</div>
     </div>
-    <p class="fans-sub" id="fanSub"></p>
     <div class="ticker"><div class="track" id="ticker" aria-hidden="true"></div><span class="sr" id="fanList" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></span></div>
+    <div class="ranks">
+      <div><h3 id="topT">👑 En iyi destekçiler</h3><ol id="topL" aria-labelledby="topT"></ol></div>
+      <div><h3 id="sonT">⚡ Son destekçiler</h3><ol id="sonL" aria-labelledby="sonT"></ol></div>
+    </div>
     <div class="fans-cta">
-      <a class="btn btn-gold" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener" id="fanBtn">☕ Destek ol, adın burada kaysın</a>
-      <small>Destek olurken Instagram adını ya da ismini yaz, buraya eklensin.</small>
+      <a class="btn btn-gold" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener" id="fanBtn">💛 Paketi al, adın burada olsun</a>
+      <small>Sipariş numaranı ve adını @1hergunproje’ye yaz.</small>
     </div>
   </section>
 
@@ -444,13 +460,15 @@ html,body{overflow-x:hidden}
 
   <section class="receipt">
     <div class="mono">Fiş no · 0001</div>
-    <h2>☕ Bir kahve ısmarla</h2>
-    <p>Projeler işine yaradıysa, her gün yenisini üretmeye devam etmem için küçük bir destek olabilirsin.</p>
+    <h2>💛 Destekçi Paketi</h2>
+    <p>Projeleri sevdiysen bu paket sana göre: yazdırıp duvara asacağın 365 günlük çizelge, telefon ve bilgisayar için duvar kâğıtları.</p>
     <div class="rows">
-      <div class="row"><span>1 × Kahve</span><span>Sen belirle</span></div>
+      <div class="row"><span>365 gün çizelgesi</span><span>A4 PDF</span></div>
+      <div class="row"><span>6 × Duvar kâğıdı</span><span>Telefon + 4K</span></div>
+      <div class="row"><span>Teşekkür afişi</span><span>A4 PDF</span></div>
       <div class="row"><span>Yarınki proje</span><span>Ücretsiz ✓</span></div>
     </div>
-    <a href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Destek ol →</a>
+    <a href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Paketi al →</a>
   </section>
 
   <section class="dizin" aria-labelledby="dizinT">
@@ -485,7 +503,7 @@ html,body{overflow-x:hidden}
 <div class="store" id="store" role="dialog" aria-modal="true" aria-labelledby="stName" hidden></div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="projects.js?v=1798060000"></script>
+<script src="projects.js?v=1798066000"></script>
 <script>
 (function(){
   const P = window.PROJECTS.slice().sort((a,b)=>b.day-a.day);
@@ -510,17 +528,27 @@ html,body{overflow-x:hidden}
   $("fanCount").textContent = pad(F.length);
   let seq;
   if (F.length){
-    $("fanSub").textContent = "Her gün yeni bir proje çıkıyorsa, onların sayesinde. Teşekkürler! 🙏";
-    $("fanBtn").textContent = "☕ Sen de destek ol, adın burada kaysın";
     seq = F.map(f=>'<span class="fan"><i>♥</i> '+esc(fanLabel(f))+(f.ig&&f.name?' · '+esc(f.name):'')+'</span><span class="star">★</span>').join("");
     $("fanList").textContent = "Destekçiler: " + F.map(f=>fanLabel(f)+(f.ig&&f.name?" ("+f.name+")":"")).join(", ");
   } else {
-    $("fanSub").textContent = "Bu liste şimdilik bomboş… İlk destekçi sen olursan adın en üstte, herkesin göreceği yerde kayar.";
-    seq = ['<span class="sad">😔 Ne yazık ki şu an destek çıkan olmadı</span>','<span class="star">★</span>',
-           '<span class="sad">Buradaki ilk isim senin olabilir</span>','<span class="star">★</span>',
-           '<span class="sad">Bir kahve = yarınki proje ☕</span>','<span class="star">★</span>'].join("");
+    seq = ['<span class="sad">İlk destekçinin adı burada kayacak</span>','<span class="star">★</span>',
+           '<span class="sad">10 koltuk da şu an boş</span>','<span class="star">★</span>',
+           '<span class="sad">Zirveye çıkmanın en kolay günü bugün 👑</span>','<span class="star">★</span>'].join("");
     $("fanList").textContent = "Henüz destekçi yok.";
   }
+  // sıralamalar: dolu satır = kişi, boş satır = Destekçi Paketi'ne götüren koltuk
+  const seats = (id, list, empty) => {
+    const L = (list||[]).filter(f=>f && (f.name||f.ig)), n = Math.max(5, L.length), top = id==="topL";
+    $(id).innerHTML = Array.from({length:n}, (_,i) => {
+      const f = L[i], no = top && i<3 ? ["🥇","🥈","🥉"][i] : i+1;
+      return '<li class="'+(top?'p'+(i+1):'')+'"><b>'+no+'</b>'+(f ? '<span title="'+esc(fanLabel(f))+'">'+esc(fanLabel(f))+'</span>' : '<button type="button">'+empty[i]+'</button>')+'</li>';
+    }).join("");
+    $(id).classList.toggle("uzun", n>5);
+    if (n>5) $(id).tabIndex = 0;
+    $(id).onclick = e => { if (e.target.closest("button")) $("fanBtn").click(); };
+  };
+  seats("topL", window.TOP_SUPPORTERS, ["Taht boş, kap!","2. sıra boş","3. sıra boş","Yerin hazır","Son koltuk"]);
+  seats("sonL", window.LAST_SUPPORTERS, F.length ? ["Sıradaki sen ol","Sana yer var","Burası boş","Yerin hazır","Son koltuk"] : ["İlk sen ol!","@adın burada","Sana yer var","Yerin hazır","Son koltuk"]);
   const reps = Math.max(1, Math.ceil(6 / Math.max(1, F.length || 3)));
   const half = seq.repeat(reps);
   $("ticker").innerHTML = half + half;

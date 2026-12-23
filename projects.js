@@ -1,8 +1,8 @@
-/* DESTEKÇİLER — yeni destekçi = bir satır ekle.
-   { name: "Ad Soyad" }  veya  { ig: "instagramadi" }  veya ikisi birden.
-   Liste boşsa "ne yazık ki destek çıkan olmadı" yazısı kayar. */
-window.SUPPORTERS = [
-];
+/* DESTEK:start — gizli depodaki destek.mjs üretir, elle değiştirme */
+window.SUPPORTERS = [];
+window.TOP_SUPPORTERS = [];
+window.LAST_SUPPORTERS = [];
+/* DESTEK:end */
 
 /* =========================================================
    PROJELER — yeni proje eklemek için listeye bir nesne ekle.
