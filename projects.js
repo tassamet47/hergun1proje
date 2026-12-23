@@ -16,10 +16,25 @@ window.CATEGORIES = [
   { id: "gelisim",  name: "Kişisel Gelişim", icon: "🌱" },
   { id: "egitim",   name: "Eğitim",          icon: "📚" },
   { id: "dijital",  name: "Dijital Denge",   icon: "📵" },
+  { id: "arac",     name: "Araçlar",         icon: "🛠️" },
   { id: "oyun",     name: "Oyunlar",         icon: "🎮" }
 ];
 
 window.PROJECTS = [
+  {
+    day: 22,
+    name: "Makas",
+    type: "arac",
+    cat: "arac",
+    url: "https://tassamet47.github.io/makas/",
+    icon: "https://tassamet47.github.io/makas/icon-192.png?v=1",
+    color: "#E5483B",
+    hook: "Videonu filigransız mı düzenlemek istiyorsun?",
+    desc: "Videolarını ve fotoğraflarını sırala, istediğin yerden kes, birleştir. Yazı ve müzik ekle, hızını değiştir. Reels ve TikTok için 9:16 yap; görüntü kırpılmasın, kenarlar bulanık dolsun. Uzun videoyu WhatsApp durumu için 60 saniyelik parçalara böl. Filigran, üyelik ve süre sınırı yok; videon hiçbir yere yüklenmez, her şey kendi telefonunda olur.",
+    time: "1-5 dk",
+    tags: ["Video düzenleme", "Filigransız", "Reels / TikTok"],
+    keywords: "video düzenleme ücretsiz video editör filigransız video düzenleyici video kesme video birleştirme videoya müzik ekleme videoya yazı ekleme reels video yapma tiktok video düzenleme 9:16 video bulanık arka plan whatsapp durum video bölme video kırpma fotoğraftan video yapma slayt video video hızlandırma video küçültme capcut alternatifi inshot alternatifi online video editör üyeliksiz"
+  },
   {
     day: 21,
     name: "Ay Sonu",
