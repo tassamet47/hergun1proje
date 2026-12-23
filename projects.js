@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 21,
+    name: "Ay Sonu",
+    type: "site",
+    cat: "gelisim",
+    url: "https://tassamet47.github.io/ay-sonu/",
+    icon: "https://tassamet47.github.io/ay-sonu/icon-192.png?v=1",
+    color: "#1F7A50",
+    hook: "Maaş yatmadan para bitiyor mu?",
+    desc: "Gelirini, sabit giderlerini ve borç ödemelerini bir kez yaz; bu ay en fazla ne harcayabileceğini gör. Her harcamayı tutar, kategori ve ne kadar gerekli olduğuyla 5 saniyede ekle, sayaç düşsün. Günlük payın kendini ayarlar, taksitler sonraki aylara kendiliğinden yansır. Kendi kategorilerini renk ve simgeyle kur, ay sonunda paranın nereye ve neden gittiğini gör. Hesap yok, veriler yalnızca telefonunda.",
+    time: "Günde 1 dk",
+    tags: ["Bütçe", "Harcama takibi", "Borç planı"],
+    keywords: "ay sonu bütçe uygulaması harcama takibi gider takibi aylık bütçe hesaplama para yönetimi tasarruf birikim kredi kartı borcu taksit takibi borç planı maaş günü günlük harcama limiti harcama sayacı kategori bütçe zarf yöntemi gereksiz harcama dürtüsel alışveriş ekonomi kontrolü kişisel finans ücretsiz bütçe ynab alternatifi"
+  },
+  {
     day: 20,
     name: "Uykuya Dal",
     type: "site",
