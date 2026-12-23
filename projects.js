@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 18,
+    name: "Kutsal Diyar",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/kutsal-diyar/",
+    icon: "https://tassamet47.github.io/kutsal-diyar/icon-192.png?v=1",
+    color: "#5CC47A",
+    hook: "Tek bir tohumla koca bir diyarı canlandırabilir misin?",
+    desc: "Diyar soldu, geriye bir tohum kaldı. İşçilerin kereste taşısın, binalar gözünün önünde parça parça yükselsin. Köyünü kur, yollarla bağla, Kutsal Ağaç'ı büyüt; ağaç büyüdükçe toprak yeşersin. Sen yokken de üretim sürer.",
+    time: "Günde 5-10 dk",
+    tags: ["3D oyun", "Köy kurma", "Idle"],
+    keywords: "kutsal diyar idle oyun köy kurma şehir kurma 3d low poly tycoon ağaç büyütme inşaat işçi kereste rahatlatıcı oyun clash of clans benzeri idle ants benzeri mobil oyun internetsiz oyun strateji"
+  },
+  {
     day: 17,
     name: "Köşe Dönmece",
     type: "oyun",
