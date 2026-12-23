@@ -183,21 +183,34 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
   border:1.5px solid var(--line);font-weight:700;font-size:14px;color:#D6CFEA;transition:.15s;
 }
 .cat:hover{border-color:var(--muted)}
+/* geniş ekranda kategorilerin hepsi görünür, kaydırmaya gerek kalmaz */
+@media (min-width:640px){.cats{flex-wrap:wrap;overflow:visible;margin-inline:0;padding-inline:0;-webkit-mask-image:none;mask-image:none}}
 .cat .n{font-family:var(--mono);font-size:11px;color:var(--muted)}
 .cat .soon{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,90,54,.18);color:#FF8F75;padding:2px 6px;border-radius:5px}
 .cat[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#1A1430}
 .cat[aria-pressed="true"] .n{color:#5B4A1A}
 .cat[aria-pressed="true"] .soon{background:#1A1430;color:var(--gold)}
 
-/* ---------- Takvim yaprağı kartları ---------- */
-/* yatay kaydırmalı şerit */
-.list{display:flex;gap:14px;margin:16px -18px 0;padding:6px 18px 16px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+/* ---------- Proje listesi: mağaza tarzı kompakt satırlar ---------- */
+/* 4 satır alt alta, sütunlar yana kayar */
+.list{display:grid;grid-auto-flow:column;grid-template-rows:repeat(var(--rows,4),1fr);grid-auto-columns:min(86%,300px);gap:4px 14px;margin:12px -18px 0;padding:4px 18px 10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .list::-webkit-scrollbar{display:none}
-.list>.sheet{flex:0 0 min(86%,470px);scroll-snap-align:start}
-.list>.empty{flex:1 0 100%}
-.body{display:flex;flex-direction:column}
-.body .go{margin-top:auto}
-.body .facts{margin-bottom:14px}
+@media (min-width:640px){.list{grid-auto-columns:calc((100% - 14px)/2)}}
+.list.one{grid-auto-columns:100%}
+.app{
+  --c:var(--gold);
+  display:flex;align-items:center;gap:13px;min-width:0;width:100%;text-align:left;padding:9px 8px;border-radius:16px;
+  scroll-snap-align:start;transition:background .15s;-webkit-user-drag:none;
+}
+.app:hover{background:color-mix(in srgb,var(--c) 14%,transparent)}
+.app:active{background:color-mix(in srgb,var(--c) 22%,transparent)}
+.app:focus-visible,.cat:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.app .ic{width:58px;height:58px;border-radius:14px;pointer-events:none;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 8px 18px -10px var(--c)}
+.app .tx{min-width:0;flex:1;display:block}
+.app .name{display:block}
+.app .hook{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:2px}
+.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+.drag *{cursor:grabbing!important}
 .lnav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px}
 .lnav[hidden]{display:none}
 .lnav button{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line);background:rgba(23,18,47,.7);display:grid;place-items:center;transition:border-color .15s,opacity .15s}
@@ -218,57 +231,45 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .reroll.spin span{display:inline-block;animation:spin .5s ease}
 @keyframes spin{to{transform:rotate(360deg)}}
 .pod .go-ic{width:20px;height:20px;color:var(--muted);flex:0 0 auto;margin-left:auto}
-.sheet{
-  --c:var(--gold);
-  display:grid;grid-template-columns:92px 1fr;background:var(--card);border:1px solid var(--line);border-radius:18px;
-  overflow:hidden;position:relative;animation:in .4s ease both;transition:transform .2s, box-shadow .2s, border-color .2s;
-}
-.sheet:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 60%,var(--line));box-shadow:0 18px 40px -18px var(--c)}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
-.day{
-  position:relative;background:var(--c);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  padding:26px 6px 16px;text-align:center;
-  background-image:linear-gradient(180deg,rgba(255,255,255,.14),rgba(0,0,0,.18));
-}
-/* spiral delikleri */
-.day::before{
-  content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:46px;height:8px;
-  background:radial-gradient(circle at 4px 4px,var(--bg) 3.2px,transparent 3.6px) 0 0/19px 8px repeat-x;
-}
-.day small{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.2em;opacity:.85}
-.day strong{font-family:var(--display);font-size:46px;font-weight:800;line-height:.95;letter-spacing:-.04em}
-.day .tp{margin-top:8px;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.25);padding:2px 6px;border-radius:5px}
-/* koparma çizgisi */
-.sheet::after{content:"";position:absolute;left:91px;top:12px;bottom:12px;border-left:2px dashed var(--bg)}
-
-.body{padding:16px 16px 16px 18px;min-width:0}
-.head{display:flex;gap:10px;align-items:center}
 .ic{width:38px;height:38px;border-radius:10px;flex:0 0 auto;background:var(--c);object-fit:cover}
-.hook{font-size:13px;font-weight:700;color:color-mix(in srgb,var(--c) 45%,#fff);line-height:1.3}
-.name{font-family:var(--display);font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
-.new{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;background:var(--rocket);color:#fff;padding:2px 7px;border-radius:5px;vertical-align:4px;margin-left:6px}
-.desc{font-size:14.8px;color:#D7D0EA;margin-top:10px}
-.facts{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
-.facts .t{color:var(--ink)}
-.go{
-  margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;
-  border:1.5px solid var(--c);color:var(--ink);font-weight:700;font-size:15px;padding:11px 14px;border-radius:12px;
-  background:color-mix(in srgb,var(--c) 22%,transparent);transition:background .15s;
-}
-.go:hover{background:var(--c)}
-.go svg{width:18px;height:18px;transition:transform .15s}
-.go:hover svg{transform:translateX(3px) rotate(-45deg)}
+.hook{font-size:13px;color:#BDB4DC;line-height:1.35}
+.name{font-family:var(--display);font-size:17px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.new{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;background:var(--rocket);color:#fff;padding:2px 7px;border-radius:5px;vertical-align:2px;margin-left:6px}
+/* ---------- Mağaza sayfası: satıra dokununca açılan detay ---------- */
+html.lock{overflow:hidden}
+.store{position:fixed;inset:0;z-index:40;overflow-y:auto;overscroll-behavior:contain;background:radial-gradient(700px 340px at 50% -80px,color-mix(in srgb,var(--c,#7B5CFF) 38%,transparent),transparent 75%),var(--bg);animation:stIn .24s cubic-bezier(.2,.8,.3,1)}
+.store[hidden]{display:none}
+@keyframes stIn{from{opacity:0;transform:translateY(28px)}}
+.st-in{max-width:600px;margin:0 auto;padding:0 18px calc(40px + env(safe-area-inset-bottom))}
+.st-bar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;padding:calc(12px + env(safe-area-inset-top)) 0 10px}
+.st-bar button{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(23,18,47,.88);border:1px solid var(--line)}
+.st-bar button:hover{border-color:var(--gold)}
+.st-bar svg{width:20px;height:20px}
+.st-hd{display:flex;gap:18px;align-items:center;margin-top:8px}
+.st-hd .ic{width:96px;height:96px;border-radius:23px;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 18px 40px -14px var(--c)}
+.st-hd h2{font-family:var(--display);font-weight:800;font-size:28px;line-height:1.08;letter-spacing:-.02em;outline:none}
+.st-hd p{font-size:14px;color:var(--muted);margin-top:5px}
+.st-facts{display:flex;margin-top:22px;text-align:center}
+.st-facts div{flex:1 1 0;min-width:0;padding:2px 6px;border-left:1px solid var(--line)}
+.st-facts div:first-child{border-left:0}
+.st-facts b{display:block;font-size:15px;line-height:1.25}
+.st-facts span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.st-go{display:flex;align-items:center;justify-content:center;width:100%;margin-top:20px;padding:15px;border-radius:14px;background:var(--gold);color:#1A1430;font-weight:700;font-size:17px;transition:filter .15s}
+.st-go:hover{filter:brightness(1.08)}
+.st-h{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:-.01em;margin-top:28px}
+.st-hook{font-size:17px;font-weight:700;line-height:1.35;margin-top:8px}
+.st-desc{font-size:15.5px;line-height:1.6;color:#D7D0EA;margin-top:8px}
+.st-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.st-tags span{border:1px solid var(--line);border-radius:9px;padding:5px 11px;font-size:13px;color:#D6CFEA}
+.st-sim{margin:8px -8px 0}
+.st-in :is(a,button):focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 
 /* Gün 5: bu sitenin kendisi */
-.sheet.self{border-style:dashed;border-color:rgba(255,197,61,.55);background:linear-gradient(120deg,rgba(255,197,61,.08),var(--card) 55%)}
-.sheet.self .day{color:#1A1430}
-.pin{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;background:var(--gold);color:#1A1430;padding:2px 7px;border-radius:5px;vertical-align:4px;margin-left:6px;display:inline-block;animation:pin 1.6s ease-in-out infinite}
+.pin{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;background:var(--gold);color:#1A1430;padding:2px 7px;border-radius:5px;vertical-align:2px;margin-left:6px;display:inline-block;animation:pin 1.6s ease-in-out infinite}
 @keyframes pin{50%{transform:translateY(-3px)}}
-.go.here{border-style:dashed;cursor:help;background:transparent;color:var(--gold)}
-.go.here:hover{background:rgba(255,197,61,.12)}
-.go.here:hover svg{transform:none}
-.sheet.wob{animation:wob .45s ease}
+.wob{animation:wob .45s ease}
 @keyframes wob{20%{transform:translateX(-6px) rotate(-1deg)}40%{transform:translateX(6px) rotate(1deg)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
 
 /* ---------- Açılış: takvim sayar, roket kalkar ---------- */
@@ -323,7 +324,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .idea a{color:var(--gold);font-weight:700;border-bottom:1px dashed}
 footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;margin-top:24px;letter-spacing:.06em}
 
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:#1A1430;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px;transition:.25s;pointer-events:none;z-index:5}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:#1A1430;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px;transition:.25s;pointer-events:none;z-index:60}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 .podium>li{min-width:0}
@@ -338,19 +339,6 @@ html,body{overflow-x:hidden}
   .pod .nm{font-size:16.5px}
   .pod .rk{font-size:22px;width:22px}
   .pod .ic{width:38px;height:38px}
-  /* takvim yaprağı: gün bilgisi üstte yatay şerit, içerik tam genişlik */
-  .list>.sheet{flex-basis:88%}
-  .sheet{grid-template-columns:1fr}
-  .sheet::after{display:none}
-  .day{flex-direction:row;justify-content:flex-start;align-items:center;gap:10px;padding:10px 14px;border-bottom:2px dashed var(--bg)}
-  .day::before{left:auto;right:14px;top:50%;transform:translateY(-50%);width:46px}
-  .day small{font-size:10px}
-  .day strong{font-size:30px;line-height:1}
-  .day .tp{margin-top:0}
-  .body{padding:14px 14px 14px}
-  .name{font-size:20px}
-  .desc{font-size:14.5px}
-  .go{padding:11px 13px}
 }
 @media (max-width:380px){
   .hero h1{font-size:34px}
@@ -435,9 +423,9 @@ html,body{overflow-x:hidden}
     <nav class="cats" id="cats" aria-label="Kategoriler"></nav>
     <div class="list" id="list" aria-live="polite" tabindex="0" aria-label="Projeler, yana kaydır"></div>
     <div class="lnav" id="lnav">
-      <button id="prevB" aria-label="Önceki proje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button id="prevB" aria-label="Önceki projeler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
       <div class="dots" id="dots" aria-hidden="true"></div>
-      <button id="nextB" aria-label="Sonraki proje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+      <button id="nextB" aria-label="Sonraki projeler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
     </div>
     <p class="swipe" id="swipe">← sağa sola kaydır →</p>
   </section>
@@ -456,6 +444,7 @@ html,body{overflow-x:hidden}
   <p class="idea">Bir fikrin mi var? <a href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Instagram'dan yaz</a>, belki yarının projesi o olur.</p>
   <footer>KODLA · GELİŞTİR · PAYLAŞ — <span id="yr"></span></footer>
 </main>
+<div class="store" id="store" role="dialog" aria-modal="true" aria-labelledby="stName" hidden></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script src="projects.js?v=1798010000"></script>
@@ -469,7 +458,6 @@ html,body{overflow-x:hidden}
   const pad = n => String(n).padStart(2,"0");
   const latest = P.length ? P[0].day : 0;
   const QUICK = ["Spor","İngilizce","Özgüven","Telefon","Odak"];
-  const TYPE = {site:"Site", oyun:"Oyun", arac:"Araç"};
 
   const hashCat = location.hash.slice(1);
   let cat = C.some(c=>c.id===hashCat) ? hashCat : "hepsi";
@@ -518,60 +506,47 @@ html,body{overflow-x:hidden}
     return low(q).split(/\s+/).filter(Boolean).every(w => hay.includes(w));
   }
 
-  const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-
-  function sheet(p,i){
-    if (p.self) return '<article class="sheet self" id="selfCard" style="--c:'+p.color+';animation-delay:'+(i*60)+'ms">'
-      + '<div class="day"><small>GÜN</small><strong>'+pad(p.day)+'</strong><span class="tp">Bu site</span></div>'
-      + '<div class="body">'
-      +   '<div class="head">'
-      +     '<img class="ic" src="'+esc(p.icon)+'" alt="" width="38" height="38" loading="lazy">'
-      +     '<div><div class="hook">'+esc(p.hook)+'</div>'
-      +     '<div class="name">'+esc(p.name)+'<span class="pin">📍 BURADASIN</span></div></div>'
-      +   '</div>'
-      +   '<p class="desc">'+esc(p.desc)+'</p>'
-      +   '<div class="facts"><span class="t">⏱ '+esc(p.time)+'</span>'+'<span>'+p.tags.map(esc).join(" · ")+'</span>'+'</div>'
-      +   '<button class="go here" type="button" id="selfBtn"><span>Zaten buradasın</span><span aria-hidden="true">📍</span></button>'
-      + '</div>'
-      + '</article>';
-    return '<article class="sheet" style="--c:'+p.color+';animation-delay:'+(i*60)+'ms">'
-      + '<div class="day"><small>GÜN</small><strong>'+pad(p.day)+'</strong><span class="tp">'+(TYPE[p.type]||"Site")+'</span></div>'
-      + '<div class="body">'
-      +   '<div class="head">'
-      +     '<img class="ic" src="'+esc(p.icon)+'" alt="" width="38" height="38" loading="lazy">'
-      +     '<div><div class="hook">'+esc(p.hook)+'</div>'
-      +     '<div class="name">'+esc(p.name)+(p.day===latest?'<span class="new">YENİ</span>':'')+'</div></div>'
-      +   '</div>'
-      +   '<p class="desc">'+esc(p.desc)+'</p>'
-      +   '<div class="facts"><span class="t">⏱ '+esc(p.time)+'</span>'+'<span>'+p.tags.map(esc).join(" · ")+'</span>'+'</div>'
-      +   '<a class="go" href="'+esc(p.url)+'" data-k="'+keyOf(p)+'" target="_blank" rel="noopener"><span>'+(p.type==="oyun"?"Hemen oyna":"Hemen kullan")+'</span>'+arrow+'</a>'
-      + '</div>'
-      + '</article>';
+  const ROWS = 4;
+  const list = $("list");
+  function app(p){
+    const inner = '<img class="ic" src="'+esc(p.icon)+'" alt="" width="58" height="58" loading="lazy" draggable="false">'
+      + '<span class="tx"><span class="name">'+esc(p.name)
+      + (p.self ? '<span class="pin">📍 BURADASIN</span>' : p.day===latest ? '<span class="new">YENİ</span>' : '')
+      + '</span><span class="hook">'+esc(p.hook)+'</span></span>';
+    return '<a class="app" href="#app-'+keyOf(p)+'" data-app="'+keyOf(p)+'" draggable="false" style="--c:'+p.color+'">'+inner+'</a>';
   }
 
   function render(){
     const items = P.filter(match);
     let html;
-    if (items.length) html = items.map(sheet).join("");
+    if (items.length) html = items.map(app).join("");
     else if (!q && cat==="oyun") html = '<div class="empty"><div class="big">🎮</div><h3>Oyunlar yolda!</h3><p>İlk oyun projeleri çok yakında burada. Kaçırmamak için Instagram\'dan takipte kal.</p><a class="btn btn-gold" href="https://www.instagram.com/1hergunproje" target="_blank" rel="noopener">Takip et</a></div>';
     else if (!q) html = '<div class="empty"><div class="big">🚀</div><h3>Bu kategori yakında dolacak</h3><p>Her gün yeni bir proje fırlatılıyor, takipte kal.</p></div>';
     else html = '<div class="empty"><div class="big">🔭</div><h3>Henüz bunun için bir proje yok</h3><p>“'+esc(q)+'” için bir şey bulamadım. Fikrini yaz, belki yarının projesi bu olur!</p><a class="btn btn-line" href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Fikir gönder</a></div>';
     $("list").innerHTML = html;
-    $("list").scrollLeft = 0;
-    $("dots").innerHTML = items.length > 1 ? items.map((_,i)=>'<i'+(i?'':' class="on"')+'></i>').join("") : "";
-    $("lnav").hidden = $("swipe").hidden = items.length < 2;
+    list.style.setProperty("--rows", Math.min(ROWS, items.length) || 1);
+    list.classList.toggle("one", items.length <= ROWS);
+    list.scrollLeft = 0;
+    navDots();
     updNav();
   }
 
   /* ---------- kaydırmalı şerit ---------- */
-  const list = $("list");
-  function step(){ const c = list.querySelector(".sheet"); return c ? c.offsetWidth + 14 : list.clientWidth; }
+  const GAP = 14;
+  function step(){ const c = list.querySelector(".app"); return c ? c.offsetWidth + GAP : list.clientWidth; }
+  /* nokta sayısı = durulabilecek konum sayısı (ekrana sığan sütuna göre değişir) */
+  function navDots(){
+    const n = Math.max(1, Math.ceil((list.scrollWidth - list.clientWidth - 4) / step()) + 1);
+    $("dots").innerHTML = n > 1 ? "<i></i>".repeat(n) : "";
+    $("lnav").hidden = $("swipe").hidden = n < 2;
+  }
   function updNav(){
-    const n = list.querySelectorAll(".sheet").length, i = Math.round(list.scrollLeft / step());
-    const end = list.scrollLeft + list.clientWidth >= list.scrollWidth - 4;
-    $("dots").querySelectorAll("i").forEach((d,k)=>d.classList.toggle("on", end ? k===n-1 : k===i));
+    const d = $("dots").querySelectorAll("i"), end = list.scrollLeft + list.clientWidth >= list.scrollWidth - 4;
+    const i = end ? d.length-1 : Math.min(d.length-1, Math.round(list.scrollLeft / step()));
+    d.forEach((x,k)=>x.classList.toggle("on", k===i));
     $("prevB").disabled = list.scrollLeft < 4; $("nextB").disabled = end;
   }
+  addEventListener("resize", () => { navDots(); updNav(); });
   let navRaf = 0;
   list.addEventListener("scroll", () => { cancelAnimationFrame(navRaf); navRaf = requestAnimationFrame(updNav); }, {passive:true});
   $("prevB").addEventListener("click", () => list.scrollBy({left:-step(), behavior:"smooth"}));
@@ -580,22 +555,82 @@ html,body{overflow-x:hidden}
     if (e.key==="ArrowRight"){ e.preventDefault(); list.scrollBy({left: step(), behavior:"smooth"}); }
     if (e.key==="ArrowLeft"){ e.preventDefault(); list.scrollBy({left:-step(), behavior:"smooth"}); }
   });
-  /* masaüstünde fare tekerleği ile yatay kaydırma */
-  list.addEventListener("wheel", e => {
-    if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
-    const atStart = list.scrollLeft <= 0 && e.deltaY < 0, atEnd = list.scrollLeft + list.clientWidth >= list.scrollWidth - 1 && e.deltaY > 0;
-    if (atStart || atEnd) return;
-    e.preventDefault(); list.scrollBy({left: e.deltaY});
-  }, {passive:false});
+  /* masaüstü: fare tekerleği ve tutup sürükleme ile yatay kaydırma */
+  function mouseScroll(el){
+    el.addEventListener("wheel", e => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      const max = el.scrollWidth - el.clientWidth;
+      if (max < 2 || (el.scrollLeft <= 0 && e.deltaY < 0) || (el.scrollLeft >= max - 1 && e.deltaY > 0)) return;
+      e.preventDefault(); el.scrollBy({left: e.deltaY});
+    }, {passive:false});
+    let x0 = 0, s0 = 0, down = false, moved = false;
+    el.addEventListener("pointerdown", e => { moved = false; if (e.pointerType !== "mouse" || e.button) return; down = true; x0 = e.clientX; s0 = el.scrollLeft; });
+    addEventListener("pointermove", e => {
+      if (!down) return;
+      if (!moved && Math.abs(e.clientX - x0) > 6 && el.scrollWidth - el.clientWidth > 1) { moved = true; el.classList.add("drag"); }
+      if (moved) el.scrollLeft = s0 - (e.clientX - x0);
+    });
+    const up = () => { down = false; el.classList.remove("drag"); };
+    addEventListener("pointerup", up); addEventListener("pointercancel", up);
+    el.addEventListener("click", e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);  // sürükleme tıklama sayılmasın
+  }
+  mouseScroll(list); mouseScroll($("cats"));
 
   const JOKES = ["Zaten buradasın 😄","Daha fazla burada olamazsın.","Inception'a girmeyelim şimdi 🌀","Tamam tamam, seni en başa ışınlıyorum 🚀"];
   let jk = 0;
-  $("list").addEventListener("click", e => {
-    if (!e.target.closest("#selfBtn")) return;
-    const card = $("selfCard"); card.classList.remove("wob"); void card.offsetWidth; card.classList.add("wob");
-    toast(JOKES[jk % JOKES.length]);
-    if (jk % JOKES.length === JOKES.length-1) setTimeout(()=>scrollTo({top:0,behavior:"smooth"}),700);
-    jk++;
+
+  /* ---------- mağaza sayfası ---------- */
+  const store = $("store"), main = document.querySelector("main");
+  const I = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
+  const byKey = k => P.find(p=>keyOf(p)===k);
+  const hashApp = () => location.hash.startsWith("#app-") ? byKey(decodeURIComponent(location.hash.slice(5))) : null;
+  let cur = null, back = null;
+  function fact(b,t){ return '<div><b>'+esc(b)+'</b><span>'+t+'</span></div>'; }
+  function showApp(p){
+    if (!cur) back = document.activeElement;
+    cur = p;
+    const c = C.find(x=>x.id===p.cat) || {name:"", icon:""}, kind = p.type==="oyun" ? "Oyun" : p.type==="arac" ? "Araç" : "Site";
+    const sim = P.filter(x=>x!==p && !x.self && x.cat===p.cat).slice(0,4);
+    store.style.setProperty("--c", p.color);
+    store.innerHTML = '<div class="st-in"><div class="st-bar">'
+      + '<button type="button" data-st="close" aria-label="Geri dön">'+I('<path d="M19 12H5M11 6l-6 6 6 6"/>')+'</button>'
+      + '<button type="button" data-st="share" aria-label="Bu projeyi paylaş">'+I('<path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>')+'</button></div>'
+      + '<div class="st-hd"><img class="ic" src="'+esc(p.icon)+'" alt="" width="96" height="96"><div><h2 id="stName" tabindex="-1">'+esc(p.name)+'</h2><p>'+c.icon+' '+esc(c.name)+'</p></div></div>'
+      + '<div class="st-facts" id="stFacts">'+fact("Gün "+p.day, kind)+fact(p.time.replace(/(\d)-(\d)/g,"$1\u2060-\u2060$2"),"Süre")+fact("Ücretsiz","Reklamsız")+'</div>'
+      + (p.self ? '<button type="button" class="st-go" data-st="self">📍 Zaten buradasın</button>'
+                : '<a class="st-go" href="'+esc(p.url)+'" data-k="'+keyOf(p)+'" target="_blank" rel="noopener">'+(p.type==="oyun"?"Hemen oyna":"Hemen kullan")+'</a>')
+      + '<h3 class="st-h">Hakkında</h3><p class="st-hook">'+esc(p.hook)+'</p><p class="st-desc">'+esc(p.desc)+'</p>'
+      + '<div class="st-tags">'+p.tags.map(t=>'<span>'+esc(t)+'</span>').join("")+'</div>'
+      + (sim.length ? '<h3 class="st-h">Benzer projeler</h3><div class="st-sim">'+sim.map(app).join("")+'</div>' : '')
+      + '</div>';
+    store.hidden = false; store.scrollTop = 0; main.inert = true;
+    document.documentElement.classList.add("lock");
+    $("stName").focus({preventScroll:true});
+    if (!p.self) loadCounts().then(v => { const n = v[keyOf(p)]; if (cur===p && n>0) $("stFacts").insertAdjacentHTML("beforeend", fact(n.toLocaleString("tr"),"Ziyaret")); });
+  }
+  function hideApp(){
+    if (!cur) return;
+    cur = null; store.hidden = true; main.inert = false; document.documentElement.classList.remove("lock");
+    if (back && back.isConnected) back.focus({preventScroll:true});
+  }
+  /* telefonun geri tuşu detayı kapatır; doğrudan bağlantıyla gelindiyse listeye döner */
+  function closeApp(){
+    if (history.state && history.state.app) history.back();
+    else { history.replaceState(null,"", cat==="hepsi" ? location.pathname : "#"+cat); hideApp(); }
+  }
+  addEventListener("popstate", () => { const p = hashApp(); p ? showApp(p) : hideApp(); });
+  document.addEventListener("click", e => {
+    const a = e.target.closest("[data-app]");
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    history.pushState({app:1}, "", "#app-"+a.dataset.app); showApp(byKey(a.dataset.app));
+  });
+  document.addEventListener("keydown", e => { if (e.key==="Escape" && cur && !document.querySelector(".hg1x-sh.on")) closeApp(); });
+  store.addEventListener("click", e => {
+    const b = e.target.closest("[data-st]"); if (!b) return;
+    if (b.dataset.st==="close") closeApp();
+    if (b.dataset.st==="share") HG1X.share({ heading:cur.name+" projesini paylaş", title:cur.name, text:cur.hook, url:cur.url });
+    if (b.dataset.st==="self"){ b.classList.remove("wob"); void b.offsetWidth; b.classList.add("wob"); toast(JOKES[jk++ % JOKES.length]); }
   });
 
   /* ---------- önerilen siteler: her açılışta rastgele 3 ---------- */
@@ -621,7 +656,7 @@ html,body{overflow-x:hidden}
     const b = e.target.closest(".cat"); if(!b) return;
     cat = b.dataset.id;
     history.replaceState(null,"", cat==="hepsi" ? location.pathname : "#"+cat);
-    renderCats(); render();
+    const sl = $("cats").scrollLeft; renderCats(); $("cats").scrollLeft = sl; render();
   });
 
   function onInput(){
@@ -683,6 +718,7 @@ html,body{overflow-x:hidden}
   }
 
   renderCats(); render(); renderPicks(); renderFeatured();
+  { const p = hashApp(); if (p) showApp(p); }
 
   /* ---------- açılış animasyonu ---------- */
   (function intro(){
