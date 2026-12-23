@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 20,
+    name: "Uykuya Dal",
+    type: "site",
+    cat: "saglik",
+    url: "https://tassamet47.github.io/uykuya-dal/",
+    icon: "https://tassamet47.github.io/uykuya-dal/icon-192.png?v=1",
+    color: "#D9804A",
+    hook: "Yatağa uzandın, uykun gelmiyor mu?",
+    desc: "Işığı kapat, dokun, gözlerini kapat. Önce nefesini yavaşlat, sonra duyduğun kelimeleri tek tek gözünde canlandır: fener, sincap, battaniye… Ses giderek kısılır ve kendiliğinden susar. Ekrana bakman gerekmez, telefon kilitliyken de sürer. Gece uyanırsan nefesi atlayıp doğrudan kelimelere geç.",
+    time: "15-45 dk",
+    tags: ["Uyku", "Sesli rehber", "Araştırmaya dayalı"],
+    keywords: "uykuya dal uyku uyuyamıyorum uykusuzluk uykuya dalma teknikleri kolay uyuma hızlı uyuma uyku sesi uyku meditasyonu kelime karıştırma cognitive shuffle nefes egzersizi gece uyanma kaygı rahatlama gevşeme sesli rehber dalga sesi insomnia"
+  },
+  {
     day: 19,
     name: "Kazan Kepçe",
     type: "oyun",
