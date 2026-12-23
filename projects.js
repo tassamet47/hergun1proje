@@ -21,6 +21,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 19,
+    name: "Kazan Kepçe",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/kazan-kepce/",
+    icon: "https://tassamet47.github.io/kazan-kepce/icon-192.png?v=1",
+    color: "#FF8A3D",
+    hook: "Kepçeyi daldır, aç canavarları doyur!",
+    desc: "Kazana dokun, kepçe dalsın. Ne çıkarsa aç canavarlara fırlıyor: köfte doyuruyor, biber yakıyor, limon sekiyor, soğan ağlatıyor. Her öğünden sonra yeni bir yetenek seç, Koca Aç gelmeden kepçeni büyüt. Üç mekân ve sonsuz mod var.",
+    time: "Bir el 3-4 dk",
+    tags: ["Kepçe", "Canavar", "Yetenek seçmeli"],
+    keywords: "kazan kepçe kepce kanca pençe claw canavar yemek aşçı nohut köfte roguelike savunma dalga boss fizik oyun mobil"
+  },
+  {
     day: 18,
     name: "Kutsal Diyar",
     type: "oyun",
