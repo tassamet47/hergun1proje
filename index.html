@@ -126,8 +126,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .ranks li.p1>b,.ranks li.p2>b,.ranks li.p3>b{font-size:14px}
 .ranks li>span,.ranks li>button{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
 .ranks li>span{color:var(--ink);font-weight:600}.ranks .p1>span{color:var(--gold)}
-.ranks li>button{appearance:none;border:0;border-bottom:1px dashed rgba(255,197,61,.4);background:none;color:#CFC6EA;font:inherit;line-height:17px;padding:0;cursor:pointer}
-.ranks li.p1>button{color:var(--gold);font-weight:700}
+.ranks li>button{appearance:none;border:0;border-bottom:1px dashed rgba(255,197,61,.4);background:none;color:#8F86B5;font:inherit;line-height:17px;padding:0;cursor:pointer}
+.ranks li:first-child>button{color:#DCD5EE}
 .ranks li>button:hover,.ranks li>button:focus-visible{color:var(--gold);border-bottom-color:var(--gold)}
 .ticker{
   margin-top:9px;border-block:1px dashed rgba(255,197,61,.45);background:rgba(13,10,31,.75);overflow:hidden;
@@ -419,8 +419,8 @@ html,body{overflow-x:hidden}
       <div><h3 id="sonT">⚡ Son destekçiler</h3><ol id="sonL" aria-labelledby="sonT"></ol></div>
     </div>
     <div class="fans-cta">
-      <a class="btn btn-gold" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener" id="fanBtn">💛 Paketi al, adın burada olsun</a>
-      <small>Sipariş numaranı ve adını @1hergunproje’ye yaz.</small>
+      <a class="btn btn-gold" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener" id="fanBtn">💛 Destek ol</a>
+      <small>Adın görünsün istersen @1hergunproje’ye yazman yeterli.</small>
     </div>
   </section>
 
@@ -461,14 +461,14 @@ html,body{overflow-x:hidden}
   <section class="receipt">
     <div class="mono">Fiş no · 0001</div>
     <h2>💛 Destekçi Paketi</h2>
-    <p>Projeleri sevdiysen bu paket sana göre: yazdırıp duvara asacağın 365 günlük çizelge, telefon ve bilgisayar için duvar kâğıtları.</p>
+    <p>Bu projeleri tek başıma yapıyorum, hepsi ücretsiz. Yanımda olmak istersen diye küçük bir paket hazırladım.</p>
     <div class="rows">
       <div class="row"><span>365 gün çizelgesi</span><span>A4 PDF</span></div>
       <div class="row"><span>6 × Duvar kâğıdı</span><span>Telefon + 4K</span></div>
       <div class="row"><span>Teşekkür afişi</span><span>A4 PDF</span></div>
       <div class="row"><span>Yarınki proje</span><span>Ücretsiz ✓</span></div>
     </div>
-    <a href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Paketi al →</a>
+    <a href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Destek ol →</a>
   </section>
 
   <section class="dizin" aria-labelledby="dizinT">
@@ -531,12 +531,12 @@ html,body{overflow-x:hidden}
     seq = F.map(f=>'<span class="fan"><i>♥</i> '+esc(fanLabel(f))+(f.ig&&f.name?' · '+esc(f.name):'')+'</span><span class="star">★</span>').join("");
     $("fanList").textContent = "Destekçiler: " + F.map(f=>fanLabel(f)+(f.ig&&f.name?" ("+f.name+")":"")).join(", ");
   } else {
-    seq = ['<span class="sad">İlk destekçinin adı burada kayacak</span>','<span class="star">★</span>',
-           '<span class="sad">10 koltuk da şu an boş</span>','<span class="star">★</span>',
-           '<span class="sad">Zirveye çıkmanın en kolay günü bugün 👑</span>','<span class="star">★</span>'].join("");
+    seq = ['<span class="sad">😔 Ne yazık ki şu an hiç destekçimiz yok</span>','<span class="star">★</span>',
+           '<span class="sad">Bu liste şimdilik bomboş</span>','<span class="star">★</span>',
+           '<span class="sad">Yine de yarınki proje hazırlanıyor 🌙</span>','<span class="star">★</span>'].join("");
     $("fanList").textContent = "Henüz destekçi yok.";
   }
-  // sıralamalar: dolu satır = kişi, boş satır = Destekçi Paketi'ne götüren koltuk
+  // sıralamalar: dolu satır = kişi, boş satır = Destekçi Paketi'ne gider
   const seats = (id, list, empty) => {
     const L = (list||[]).filter(f=>f && (f.name||f.ig)), n = Math.max(5, L.length), top = id==="topL";
     $(id).innerHTML = Array.from({length:n}, (_,i) => {
@@ -547,8 +547,8 @@ html,body{overflow-x:hidden}
     if (n>5) $(id).tabIndex = 0;
     $(id).onclick = e => { if (e.target.closest("button")) $("fanBtn").click(); };
   };
-  seats("topL", window.TOP_SUPPORTERS, ["Taht boş, kap!","2. sıra boş","3. sıra boş","Yerin hazır","Son koltuk"]);
-  seats("sonL", window.LAST_SUPPORTERS, F.length ? ["Sıradaki sen ol","Sana yer var","Burası boş","Yerin hazır","Son koltuk"] : ["İlk sen ol!","@adın burada","Sana yer var","Yerin hazır","Son koltuk"]);
+  seats("topL", window.TOP_SUPPORTERS, F.length ? ["boş","boş","boş","boş","boş"] : ["Henüz kimse yok","boş","boş","boş","boş"]);
+  seats("sonL", window.LAST_SUPPORTERS, F.length ? ["boş","boş","boş","boş","boş"] : ["Henüz kimse yok","boş","boş","boş","boş"]);
   const reps = Math.max(1, Math.ceil(6 / Math.max(1, F.length || 3)));
   const half = seq.repeat(reps);
   $("ticker").innerHTML = half + half;
