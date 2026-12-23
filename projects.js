@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 24,
+    name: "Ezbere",
+    type: "site",
+    cat: "egitim",
+    url: "https://tassamet47.github.io/ezbere/",
+    icon: "https://tassamet47.github.io/ezbere/icon-192.png?v=1",
+    color: "#1F7A5A",
+    hook: "Bir metni ezberlemekte zorlanıyor musun?",
+    desc: "Şiirini, duanı, sunumunu ya da repliğini yapıştır. Önce ilk cümleyi oku, sonra kelimeler %25, %50, %75 ve %100 gizlensin; sen hatırla. Takılınca dokun, önce ilk harf açılsın. Her yeni cümle öncekilere eklenir, sonunda metnin tamamı aklında kalır. Baktığın kelimeler sonraki turda önce sorulur, ezberledikten sonra da 1, 3, 7 ve 30 gün sonra kısa tekrar gelir. Senaryoda rolünü seç; partnerinin replikleri ipucu olsun. İstiklal Marşı, Andımız, Fatiha gibi örneklerle hemen dene.",
+    time: "10-20 dk",
+    tags: ["Ezber", "Şiir / dua / replik", "Aralıklı tekrar"],
+    keywords: "ezber ezberleme metin ezberleme nasıl ezber yapılır hızlı ezber şiir ezberleme dua ezberleme sure ezberleme fatiha ezber istiklal marşı ezber andımız replik ezberleme senaryo ezberleme oyuncu tiyatro sunum ezberleme konuşma ezberleme hitabe ezber ilk harf yöntemi aralıklı tekrar unutma eğrisi hafıza teknikleri ezber uygulaması ezber programı kelime gizleme"
+  },
+  {
     day: 23,
     name: "Tikle",
     type: "arac",
