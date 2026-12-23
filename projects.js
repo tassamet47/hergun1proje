@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 25,
+    name: "Süsle",
+    type: "site",
+    cat: "gelisim",
+    url: "https://tassamet47.github.io/susle/",
+    icon: "https://tassamet47.github.io/susle/icon-192.png?v=1",
+    color: "#E8475F",
+    hook: "Sevdiğin birini mutlu etmek ister misin?",
+    desc: "Annene, babana, sevgiline, kardeşine ya da arkadaşına özel bir süsleme yap. Kalp, çiçek, lale, nazar boncuğu, çay bardağı gibi süsler, emojiler, el yazısı yazılar, birlikte bir fotoğrafınız ve simli fırçayla ona özel bir kart hazırla. Süslerin tek tek belirdiği müzikli bir video, yüksek çözünürlüklü bir resim ya da açınca kutusu açılan bir hediye linki olarak gönder. Ne yazacağını bilemezsen hazır cümleler ve 'Seninle en sevdiğim anım' gibi başlangıçlar yardım etsin. Sevdiklerim listesi kimi uzun zamandır süslemediğini hatırlatır, doğum günleri yaklaşınca haber verir.",
+    time: "3-5 dk",
+    tags: ["Sevdiklerine sürpriz", "Video / resim / link", "İlişki"],
+    keywords: "süsleme sevgiliye sürpriz anneye mesaj babaya mesaj arkadaşa sürpriz doğum günü kartı doğum günü videosu yılbaşı kartı yeni yıl mesajı sevgililer günü hediyesi anneler günü kartı babalar günü mesajı öğretmenler günü kartı kart yapma tebrik kartı dijital kart hediye linki whatsapp durum hikaye videosu instagram hikaye süsleme fotoğraf süsleme sticker çıkartma iyi ki varsın teşekkür mesajı özür mesajı özledim mesajı ilişki güçlendirme sevgi göstermek"
+  },
+  {
     day: 24,
     name: "Ezbere",
     type: "site",
