@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 26,
+    name: "2026 Fişim",
+    type: "site",
+    cat: "gelisim",
+    url: "https://tassamet47.github.io/yil-fisim/",
+    icon: "https://tassamet47.github.io/yil-fisim/icon-192.png?v=1",
+    color: "#FF5A36",
+    hook: "2026 sana neye mal oldu?",
+    desc: "12 soruya dokunarak cevap ver, yılının fişi kasadan basılarak çıksın. Kaç bardak çay içtiğini, kaç kez 'pazartesi başlarım' dediğini, kaç kilometre Reels kaydırdığını, kazandıklarını ve geride bıraktıklarını tek fişte gör. Fişini hikâyende resim ya da sesli video olarak paylaş, arkadaşına gönder; o da kendi fişini kessin, fiş uyumunuza bakın.",
+    time: "1 dk",
+    tags: ["Yıl sonu", "Hikâyede paylaş", "Arkadaşınla uyum"],
+    keywords: "2026 fişim yıl sonu fişi yıl özeti 2026 özeti yılın özeti receipt fiş oluşturucu market fişi yıl sonu testi instagram hikaye yılbaşı paylaşım wrapped benzeri spotify wrapped yılım nasıl geçti arkadaş uyumu test eğlenceli test yeni yıl 2027 dilek çay sayacı ekran süresi"
+  },
+  {
     day: 25,
     name: "Süsle",
     type: "site",
