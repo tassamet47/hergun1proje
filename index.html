@@ -59,7 +59,7 @@ body::before{
 }
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
-.wrap{position:relative;z-index:1;max-width:600px;margin:0 auto;padding:36px 18px calc(48px + env(safe-area-inset-bottom))}
+.wrap{position:relative;z-index:1;max-width:600px;perspective:1100px;margin:0 auto;padding:36px 18px calc(48px + env(safe-area-inset-bottom))}
 .mono{font-family:var(--mono)}
 
 /* ---------- Kahraman ---------- */
@@ -70,7 +70,15 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
   animation:float 6s ease-in-out infinite;
 }
 @keyframes float{50%{transform:translateY(-6px)}}
-.hero h1{font-family:var(--display);font-weight:800;font-size:40px;line-height:1;letter-spacing:-.03em;margin-top:22px}
+.uzay{position:relative;height:min(92vw,400px);margin:-22px -18px 0;display:grid;place-items:center}
+.uzay canvas{position:absolute;inset:0}
+.uzay .logo{transition:opacity .5s}
+.uzay.hazir .logo{opacity:0;animation:none}
+.uzay-ip{font-size:13px;color:var(--muted);margin-top:-4px}
+.kursu{height:210px;margin:6px 0 0;position:relative}
+.kursu:empty{display:none}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(40px,11vw,52px);line-height:1;letter-spacing:-.03em;margin-top:14px}
+@media (min-width:1000px){.uzay{height:470px;margin:-30px -150px 0}.hero h1{font-size:60px}}
 .hero h1 .one{color:var(--gold);text-shadow:0 0 24px rgba(255,197,61,.55)}
 .handle{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:8px}
 .bio{font-size:16.5px;max-width:440px;margin:14px auto 0;color:#DCD5EE}
@@ -164,6 +172,18 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .pod .hk{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pod .vc{font-family:var(--mono);font-size:11px;color:var(--gold);white-space:nowrap;flex:0 0 auto;text-align:right}
 .pod .vc b{display:block;font-size:16px;color:var(--ink)}
+
+/* ---------- Derinlik: kalın kenarlı kartlar, imleci izleyen eğim ---------- */
+.pod{border-bottom-width:5px;border-bottom-color:color-mix(in srgb,var(--c) 45%,#0D0A1F);transform-style:preserve-3d}
+.pod:active{transform:translateY(3px);border-bottom-width:2px;margin-bottom:3px}
+.pod .ic,.app .ic,.st-hd .ic{box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 0 color-mix(in srgb,var(--c) 70%,#000),0 2px 0 color-mix(in srgb,var(--c) 66%,#000),0 3px 0 color-mix(in srgb,var(--c) 62%,#000),0 4px 0 color-mix(in srgb,var(--c) 58%,#000),0 14px 18px -8px rgba(0,0,0,.7)}
+.st-hd .ic{animation:don 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes don{from{transform:perspective(500px) rotateY(-150deg) scale(.6)}to{transform:perspective(500px)}}
+.app{transition:background .15s,transform .2s}
+.cat{border-bottom-width:4px}
+.cat[aria-pressed="true"]{border-bottom-color:#B9861A}
+.search input{box-shadow:inset 0 3px 8px rgba(0,0,0,.45)}
+@media (hover:hover){.egim{transition:transform .12s ease-out!important}.app:hover .ic{transform:perspective(300px) rotateY(-16deg) rotateX(8deg) scale(1.06)}.app .ic{transition:transform .25s}}
 
 /* ---------- Bulucu ---------- */
 .finder{margin-top:34px}
@@ -384,7 +404,8 @@ html,body{overflow-x:hidden}
 <main class="wrap">
 
   <header class="hero">
-    <img class="logo" src="logo.webp" alt="Her Gün 1 Proje logosu" width="136" height="136">
+    <div class="uzay" data-3d="hub"><img class="logo" src="logo.webp" alt="Her Gün 1 Proje logosu" width="136" height="136"></div>
+    <p class="uzay-ip" id="uzayIp" hidden>Çevirmek için sürükle, açmak için dokun</p>
     <h1>Her Gün <span class="one">1</span> Proje</h1>
     <div class="handle">@1hergunproje</div>
     <p class="bio">Her gün sıfırdan yeni bir proje yapıp yayınlıyorum. Hepsi <strong>ücretsiz</strong>, <strong>reklamsız</strong> ve <strong>üyeliksiz</strong>. Aşağıdan ihtiyacın olanı bul, hemen kullan.</p>
@@ -427,6 +448,7 @@ html,body{overflow-x:hidden}
   <section class="featured" id="featured" aria-label="Öne çıkanlar" hidden>
     <div class="eyebrow">// öne çıkanlar</div>
     <h2>🔥 En çok ziyaret edilenler</h2>
+    <div class="kursu" id="kursu" hidden></div>
     <ol class="podium" id="podium"></ol>
   </section>
 
@@ -513,6 +535,7 @@ html,body{overflow-x:hidden}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="projects.js?v=1798400000"></script>
+<script src="3d.js?v=1" defer></script>
 <script>
 (function(){
   const P = window.PROJECTS.slice().sort((a,b)=>b.day-a.day);
@@ -790,6 +813,7 @@ html,body{overflow-x:hidden}
         + '</a></li>';
     }).join("");
     $("featured").hidden = false;
+    if (top.length === 3) { const k = $("kursu"); k.dataset.p = JSON.stringify(top.map(x=>({i:x.p.icon, c:x.p.color, u:x.p.url}))); k.dataset["3d"] = "podyum"; k.hidden = false; k.style.display = "block"; if (window.HG3D) HG3D.mount(); }
   }
 
   renderCats(); render(); renderPicks(); renderFeatured();
@@ -819,6 +843,18 @@ html,body{overflow-x:hidden}
     later(()=>$("iTt").classList.add("on"), 1650);
     later(end, 2700);
   })();
+  /* ---------- 3D: sahnede kutuya dokununca projenin sayfası açılır; masaüstünde kartlar imlece doğru eğilir ---------- */
+  addEventListener("hg3d:proje", e => { const p = P.find(x=>x.url===e.detail); if (!p) return; history.pushState({app:1}, "", "#app-"+keyOf(p)); showApp(p); });
+  { const u = document.querySelector(".uzay"), iv = setInterval(() => { const c = u.querySelector("canvas"); if (c && c.style.opacity === "1") { u.classList.add("hazir"); $("uzayIp").hidden = false; clearInterval(iv); } }, 200); setTimeout(() => clearInterval(iv), 15000); }
+  if (matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches) {
+    let on = null;
+    document.addEventListener("pointermove", e => {
+      const k = e.target.closest && e.target.closest(".pod");
+      if (on && on !== k) { on.style.transform = ""; on = null; }
+      if (!k) return; on = k; k.classList.add("egim"); const r = k.getBoundingClientRect();
+      k.style.transform = "perspective(700px) rotateX("+((.5-(e.clientY-r.top)/r.height)*9).toFixed(1)+"deg) rotateY("+(((e.clientX-r.left)/r.width-.5)*9).toFixed(1)+"deg) translateZ(8px)";
+    }, {passive:true});
+  }
   const act = document.querySelector('.cat[aria-pressed="true"]');
   if (act && cat!=="hepsi") act.scrollIntoView({inline:"center",block:"nearest"});
 })();
