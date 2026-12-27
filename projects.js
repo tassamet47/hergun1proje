@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 30,
+    name: "Dilim Dilim",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/dilim-dilim/",
+    icon: "https://tassamet47.github.io/dilim-dilim/icon-192.png?v=1",
+    color: "#D8291F",
+    hook: "Tek fırınla kaç şube açarsın?",
+    desc: "Hamuru fırına ver, pizzayı tezgâha koy, kasada parayı topla. Kazandıkça yeni fırın, masa ve çalışan alırsın; dükkân dolunca sahilden Ay'a kadar yeni şubeler açarsın. Bilgisayarda W A S D, telefonda sürükleme yeter, başka tuşa basman gerekmez.",
+    time: "Şube başına 15-25 dk",
+    tags: ["Pizzacı", "Dükkân işletme", "3D"],
+    keywords: "dilim dilim pizza oyunu pizzacı oyunu pizza yapma oyunu pizza dükkanı işletme oyunu restoran oyunu market oyunu my mini mart benzeri idle wasd 3d ücretsiz tarayıcı oyunu indirmeden reklamsız"
+  },
+  {
     day: 29,
     name: "Kunduz Köprüsü",
     type: "oyun",
