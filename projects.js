@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 29,
+    name: "Kunduz Köprüsü",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/kunduz-koprusu/",
+    icon: "https://tassamet47.github.io/kunduz-koprusu/icon-192.png?v=1",
+    color: "#FF7A1A",
+    hook: "Karşıya ilk sen geçebilir misin?",
+    desc: "Kendi renginden tahta topla, sırtına yığ, adalar arasına köprü kur ve üç kunduzdan önce bitişe var. Döşediğin her tahta evdeki barajını büyütür, kaybettiğin yarış bile boşa gitmez. Baraj dolunca nehrin reisini yen, kalıcı bir kart seç ve yeni nehre geç.",
+    time: "Yarış başına 1 dk",
+    tags: ["Köprü yarışı", "3D", "Gelişim"],
+    keywords: "kunduz köprüsü köprü yarışı oyunu köprü yapma oyunu köprü kurma oyunu blok toplama renk toplama tahta toplama merdiven koşu oyunu bridge race baraj 3d ücretsiz tarayıcı oyunu indirmeden reklamsız"
+  },
+  {
     day: 28,
     name: "Tamu Kapısı",
     type: "oyun",
