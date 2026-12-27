@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 28,
+    name: "Tamu Kapısı",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/tamu-kapisi/",
+    icon: "https://tassamet47.github.io/tamu-kapisi/icon-192.png?v=1",
+    color: "#1F8F86",
+    hook: "24 kahramandan hangi 5'ini dizerdin?",
+    desc: "Beş kahramanını seç, onlar kendi kendine savaşsın; sen yokken de kazanmaya devam ederler. 10 bölümlük hikâyede Erlik Han'ın sarayına in, beş sınırsız zindandan seviye, silah, zırh ve tılsım topla. Her zindan başka bir dizilişi sever: birinde büyücüler parlar, diğerinde hızlı vuranlar.",
+    time: "Sınırsız",
+    tags: ["Idle RPG", "Takım kurma", "Hikâye"],
+    keywords: "tamu kapısı idle oyun idle rpg türkçe takım kurma afk oyun kahraman toplama zindan dungeon hikaye türk mitolojisi erlik han strateji ücretsiz tarayıcı oyunu reklamsız otomatik savaş"
+  },
+  {
     day: 27,
     name: "Dipsiz",
     type: "oyun",
