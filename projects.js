@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 37,
+    name: "Kazı Treni",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/maden-treni/",
+    icon: "https://tassamet47.github.io/maden-treni/icon-192.png?v=1",
+    color: "#FFB02E",
+    hook: "Bütün madeni trenle temizleyebilir misin?",
+    desc: "Basılı tut, testereli trenin blokları biçsin. Yükünü istasyonda sat, aynı iki vagonu birleştir, rayını genişlet. On bölgenin sonunda seni dev bir köstebek bekliyor.",
+    time: "Bölge 7-10 dk",
+    tags: ["Tren", "Maden", "Birleştirme"],
+    keywords: "kazı treni tren oyunu maden oyunu tren oyunu oyna kazma oyunu birleştirme oyunu vagon birleştirme blok kırma oyunu testere oyunu ray döşeme köstebek 3d tren ücretsiz tarayıcı oyunu indirmeden reklamsız mobil çevrimdışı"
+  },
+  {
     day: 36,
     name: "Bubblepocket Dive",
     type: "oyun",
