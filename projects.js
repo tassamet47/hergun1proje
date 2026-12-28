@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 34,
+    name: "Tek Mermi",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/keskin-nisanci-oyunu/",
+    icon: "https://tassamet47.github.io/keskin-nisanci-oyunu/icon-192.png?v=1",
+    color: "#F2B705",
+    hook: "Tek mermin var, kaçırma",
+    desc: "7 rakiple aynı arenadasın ve herkesi tek mermi eler. İlk üçe gir, altınla tüfeğini geliştir, limandan Ay Üssü'ne altı arenayı geç. Her beşinci maçta bir reis var.",
+    time: "Maç başına 2 dk",
+    tags: ["Nişancı", "3D", "Arena"],
+    keywords: "tek mermi keskin nişancı oyunu keskin nişancı oyunu oyna nişancı oyunu sniper oyunu sniper oyunu oyna fps oyunu fps oyunu oyna silah oyunu silah oyunları vurma oyunu sniper fight küp karakter ücretsiz tarayıcı oyunu indirmeden reklamsız"
+  },
+  {
     day: 33,
     name: "Aya Merdiven",
     type: "oyun",
