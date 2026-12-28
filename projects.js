@@ -27,10 +27,10 @@ window.PROJECTS = [
     type: "oyun",
     cat: "oyun",
     url: "https://tassamet47.github.io/merdiven-oyunu/",
-    icon: "https://tassamet47.github.io/merdiven-oyunu/icon-192.png?v=1",
-    color: "#D9562F",
+    icon: "https://tassamet47.github.io/merdiven-oyunu/icon-192.png?v=2",
+    color: "#E8323F",
     hook: "Merdivenin Ay'a kadar uzar mı?",
-    desc: "Koşarken kendi rengindeki basamakları topla, merdivenini uzat. Duvarları merdivenle aş, boşlukları köprüyle geç, bölüm sonundaki kuleye tırman. Mahalleden başlıyorsun, 30 bölüm sonra Ay'dasın.",
+    desc: "Koşarken kendi rengindeki basamakları topla, merdivenini uzat. Duvarlara tırman, trambolinle çatıdan çatıya uç, ipte kay. Her bölüm renkli bir kulede bitiyor, 30. bölümde Ay'dasın.",
     time: "Bölüm başına 1 dk",
     tags: ["Stickman", "3D", "Koşu"],
     keywords: "aya merdiven merdiven oyunu merdiven oyunu oyna merdiven çıkma oyunu merdiven toplama oyunu renkli merdiven oyunu stickman oyunu çöp adam oyunu koşu oyunu tırmanma oyunu ladder master ladder run ücretsiz tarayıcı oyunu indirmeden reklamsız"
