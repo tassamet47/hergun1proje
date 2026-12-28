@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 35,
+    name: "Diz Boyu",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/zombi-oyunu/",
+    icon: "https://tassamet47.github.io/zombi-oyunu/icon-192.png?v=1",
+    color: "#19B8C4",
+    hook: "Zombi diz boyu, sen de öyle",
+    desc: "Dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası geliyor. Tara, pompalıya geç, kaç. Onuncu dalgada patron var, ölürsen geliştirip bölümün başından denersin.",
+    time: "Bölüm 4-5 dk",
+    tags: ["Zombi", "3D", "Hayatta kalma"],
+    keywords: "diz boyu zombi oyunu zombi oyunu oyna zombi vurma oyunu zombi oyunları zombi silah oyunu zombi hayatta kalma oyunu dalga dalga zombi taramalı silah oyunu fps oyunu 3d zombi ücretsiz tarayıcı oyunu indirmeden reklamsız mobil"
+  },
+  {
     day: 34,
     name: "Tek Mermi",
     type: "oyun",
