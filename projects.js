@@ -30,7 +30,7 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/zombi-oyunu/icon-192.png?v=1",
     color: "#19B8C4",
     hook: "Zombi diz boyu, sen de öyle",
-    desc: "Dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası geliyor. Tara, pompalıya geç, kaç. Onuncu dalgada patron var, ölürsen geliştirip bölümün başından denersin.",
+    desc: "Dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası geliyor. Tara, pompalıya geç, kaç. Onuncu dalgada patron var, her 5 dalgada bir ilerlemen kaydediliyor.",
     time: "Bölüm 4-5 dk",
     tags: ["Zombi", "3D", "Hayatta kalma"],
     keywords: "diz boyu zombi oyunu zombi oyunu oyna zombi vurma oyunu zombi oyunları zombi silah oyunu zombi hayatta kalma oyunu dalga dalga zombi taramalı silah oyunu fps oyunu 3d zombi ücretsiz tarayıcı oyunu indirmeden reklamsız mobil"
