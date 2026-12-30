@@ -27,10 +27,10 @@ window.PROJECTS = [
     type: "oyun",
     cat: "oyun",
     url: "https://tassamet47.github.io/kus-oyunu/",
-    icon: "https://tassamet47.github.io/kus-oyunu/icon-192.png?v=1",
+    icon: "https://tassamet47.github.io/kus-oyunu/icon-192.png?v=2",
     color: "#1BA8E0",
     hook: "Balığı yavrulara yetiştirebilir misin?",
-    desc: "Bir yalıçapkınıyla nehir boyunca uç. Dokun, kanat çırp; bırak, suya dal ve balığı kap. Yuvadaki yavrular doyunca uçup yanına katılıyor.",
+    desc: "Bir yalıçapkınıyla nehir boyunca uç. Dokun, kanat çırp; önünde sıçrayan balığı kap. Yuvadaki yavrular doyunca uçup yanına katılıyor.",
     time: "Uçuş 1-7 dk",
     tags: ["Kuş", "Uçuş", "Doğa"],
     keywords: "mavi kanat kuş oyunu flappy bird tarzı flappy bird benzeri 3d kuş oyunu kuş uçurma oyunu uçma oyunu yalıçapkını nehir balık yakalama yavru besleme tek tuş oyunu doğa oyunu ücretsiz tarayıcı oyunu indirmeden reklamsız mobil"
