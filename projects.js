@@ -295,10 +295,10 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/kazan-kepce/",
     icon: "https://tassamet47.github.io/kazan-kepce/icon-192.png?v=1",
     color: "#FF8A3D",
-    hook: "Kepçeyi daldır, aç canavarları doyur!",
-    desc: "Ters kepçeyi sağa sola kaydır, bırak dalsın. Her turda tek hakkın var, canavarlar da her turda bir adım yaklaşıyor. Ne çıkarsa onlara fırlıyor: köfte doyuruyor, biber yakıyor, limon sekiyor, soğan ağlatıyor. Her öğünden sonra yeni bir yetenek seç, Koca Aç gelmeden kepçeni büyüt. Üç mekân ve sonsuz mod var.",
+    hook: "Kazanın dibi yanmadan yetişir misin?",
+    desc: "Ateş alttan yanıyor. Dipteki malzeme önce pişiyor, beklersen yanıyor. Kepçeyi istediğin yere daldır, çıkanı istediğin misafire ver. Herkesin sevdiği malzeme ayrı, sabrı da kısa. Her öğünden sonra bir yetenek seç, Koca Aç'a hazırlan. Üç mekân ve sonsuz mod var.",
     time: "Bir el 3-7 dk",
-    tags: ["Kepçe", "Canavar", "Yetenek seçmeli"],
+    tags: ["Mutfak", "Canavar", "Yetenek seçmeli"],
     keywords: "kazan kepçe kepce kanca pençe claw canavar yemek aşçı nohut köfte roguelike savunma dalga boss fizik oyun mobil"
   },
   {
