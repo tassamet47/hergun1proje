@@ -44,8 +44,8 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/maden-treni/icon-192.png?v=1",
     color: "#FFB02E",
     hook: "Bütün madeni trenle temizleyebilir misin?",
-    desc: "Bir bloğa dokun, testereli trenin orayı kazsın. Kesilen her bloğun yerine ray döşenir, rayını altın damarlarına uzat. Yükünü sat, aynı iki vagonu birleştir. On bölgenin sonunda seni dev bir köstebek bekliyor.",
-    time: "Bölge 6-9 dk",
+    desc: "Testereli trenin rayda hiç durmadan döner ve yanındaki blokları keser. Kesilen her bloğun yerine ray döşenir. Altın damarını işaretle, yeni vagon al, aynı iki vagonu birleştir. On bölgenin sonunda seni dev bir köstebek bekliyor.",
+    time: "Bölge 5-8 dk",
     tags: ["Tren", "Maden", "Birleştirme"],
     keywords: "kazı treni tren oyunu maden oyunu tren oyunu oyna kazma oyunu birleştirme oyunu vagon birleştirme blok kırma oyunu testere oyunu ray döşeme köstebek 3d tren ücretsiz tarayıcı oyunu indirmeden reklamsız mobil çevrimdışı"
   },
