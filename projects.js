@@ -127,11 +127,11 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/son-sefer/",
     icon: "https://tassamet47.github.io/son-sefer/icon-192.png?v=1",
     color: "#D9705F",
-    hook: "Herkes evine varabilecek mi?",
-    desc: "Gece vakti park yerindeki otobüsleri sırayla çıkar, yolcular kendi renklerindeki otobüse binsin. Süre yok, istediğin kadar geri alırsın, takılınca ipucu ışığı yanar. Bitirdiğin her sefer sokakta bir evin ışığını yakar.",
-    time: "Sefer başına 2-5 dk",
+    hook: "Tek çizgide herkes evine varabilir mi?",
+    desc: "Gecenin son otobüsünü parmağınla sür, yolcuları al, kendi renkli evlerine bırak. Son binen ilk iner ve geçtiğin yerden bir daha geçemezsin. Süre yok, geri sürünce hamlen geri alınır. Herkes varınca bütün mahalle ışığını yakar.",
+    time: "Sefer başına 1-3 dk",
     tags: ["Sakin", "Bulmaca", "Koyu tema"],
-    keywords: "son sefer otobüs oyunu otobüs yolcu bindirme oyunu otopark araba çıkarma oyunu renk eşleştirme bus jam bus boarding rahatlatıcı oyun sakin oyunlar kafa dağıtmalık bulmaca koyu tema ücretsiz tarayıcı oyunu indirmeden reklamsız"
+    keywords: "son sefer otobüs oyunu otobüs yolcu bindirme oyunu tek çizgi oyunu yol çizme oyunu renk eşleştirme rahatlatıcı oyun sakin oyunlar kafa dağıtmalık bulmaca koyu tema ücretsiz tarayıcı oyunu indirmeden reklamsız"
   },
   {
     day: 30,
