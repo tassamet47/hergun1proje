@@ -323,8 +323,8 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/kose-donmece/",
     icon: "https://tassamet47.github.io/kose-donmece/icon-192.png?v=1",
     color: "#FFCF24",
-    hook: "Pizza kuryeliğinden patronluğa kaç günde çıkarsın?",
-    desc: "Cebinde sıfır lirayla başla. Pizza dağıt, taksi sür, balık tut; kazandığınla işletme, araç ve ekip topla. Araç kaçır, soygun planla, 144 kariyer kademesini tek tek tamamla. Günün hedeflerini 10 dakikada bitir, istersen oynamaya devam et.",
+    hook: "Bir depoda kaç köşe dönersin?",
+    desc: "Araban şehirde kendi gider, sen köşeleri dönersin. Yanan köşe para verir, düz geçersen serin biter. Yolda paket taşı, kazandığınla işletme, araç ve ekip topla, soygun planla.",
     time: "Günde 10 dk",
     tags: ["3D oyun", "Şehir", "İnternetsiz"],
     keywords: "köşe dönmece 3d oyun şehir oyunu gta tarzı kariyer taksi pizza kurye araba yarış kaçış soygun işletme kurma tycoon idle mobil oyun internetsiz oyun günlük görev koleksiyon balık tutma"
