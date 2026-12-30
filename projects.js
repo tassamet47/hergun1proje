@@ -184,7 +184,7 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/dipsiz/icon-192.png?v=1",
     color: "#E2533D",
     hook: "90 saniyede koca şehri yutabilir misin?",
-    desc: "Küçücük bir delikle başla: önce çiçekleri, tavukları yut, büyüdükçe arabalara, evlere, gökdelenlere geç. Her turda altın kazan, deliğini geliştir, şehirde hiçbir şey kalmayınca sıradaki şehre yola çık. Kasabadan adaya, şeker diyarından Ay'a 10 temalı şehir, sonrasında hiç bitmeyen yeni karışımlar.",
+    desc: "Küçücük bir delikle başla, çiçekleri ve tavukları yut. Yuttuklarını karnında tut, sığmayan binaya fırlat, dökülen parçalarını ye. Altınla deliğini geliştir, şehir bitince sıradakine geç. Kasabadan adaya, şeker diyarından Ay'a 10 temalı şehir, sonrasında hiç bitmeyen yeni karışımlar.",
     time: "90 sn",
     tags: ["Delik oyunu", "Büyüme", "Sonsuz şehir"],
     keywords: "dipsiz delik oyunu kara delik şehir yutma hole io benzeri büyüme oyunu 3d oyun ücretsiz tarayıcı oyunu reklamsız çerezlik oyun yutma oyunu sonsuz bölüm şehir"
