@@ -57,10 +57,10 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/dalis-oyunu/",
     icon: "https://tassamet47.github.io/dalis-oyunu/icon-192.png?v=1",
     color: "#19A7A8",
-    hook: "Kaç metre derine inebilirsin?",
-    desc: "Küçük dalgıcını tek parmağınla kaydır, altın ve kupa topla. Kupalar dolunca bir kart seç, eşini bulursan kombo açılır. Dalgıçlarını birleştir, Dalış Pası'nda ödül topla.",
+    hook: "Cebin patlamadan yollar mısın?",
+    desc: "Topladığın altınlar arkandan gelen baloncuk cebe girer. Cep büyüdükçe dar yerlerden zor geçer. Dokun, yüzeye çıksın, Pip sana hava yollasın. Beklersen daha çok kazanırsın, patlarsa çoğu gider.",
     time: "Dalış 1-3 dk",
-    tags: ["Dalış", "Kart", "Kaçış"],
+    tags: ["Dalış", "Zamanlama", "Kart"],
     keywords: "bubblepocket dive dalış oyunu dalış oyunu oyna dalgıç oyunu deniz altı oyunu su altı oyunu köpekbalığı oyunu altın toplama oyunu engelden kaçma sonsuz koşu kart seçme oyunu ücretsiz tarayıcı oyunu indirmeden reklamsız mobil"
   },
   {
