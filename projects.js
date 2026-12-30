@@ -169,8 +169,8 @@ window.PROJECTS = [
     url: "https://tassamet47.github.io/tamu-kapisi/",
     icon: "https://tassamet47.github.io/tamu-kapisi/icon-192.png?v=1",
     color: "#1F8F86",
-    hook: "24 kahramandan hangi 5'ini dizerdin?",
-    desc: "Beş kahramanını seç, onlar kendi kendine savaşsın; sen yokken de kazanmaya devam ederler. 10 bölümlük hikâyede Erlik Han'ın sarayına in, beş sınırsız zindandan seviye, silah, zırh ve tılsım topla. Her zindan başka bir dizilişi sever: birinde büyücüler parlar, diğerinde hızlı vuranlar.",
+    hook: "Ateş kimin elinde kalsın?",
+    desc: "Beş kahraman tek bir ateşi paylaşır. Dokunduğun kahraman ateşi alır, veren becerisini bırakır. Düşman gerilince ateşi kalkana ver. Ateş herkesin elinden geçince kapının bekçisi iner. Dokunmazsan ekip kendi savaşır, sen yokken de kazanır. 10 bölüm hikâye, beş sınırsız zindan.",
     time: "Sınırsız",
     tags: ["Idle RPG", "Takım kurma", "Hikâye"],
     keywords: "tamu kapısı idle oyun idle rpg türkçe takım kurma afk oyun kahraman toplama zindan dungeon hikaye türk mitolojisi erlik han strateji ücretsiz tarayıcı oyunu reklamsız otomatik savaş"
