@@ -86,7 +86,7 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/keskin-nisanci-oyunu/icon-192.png?v=1",
     color: "#F2B705",
     hook: "Tek mermin var, kaçırma",
-    desc: "7 rakiple aynı arenadasın ve herkesi tek mermi eler. İlk üçe gir, altınla tüfeğini geliştir, limandan Ay Üssü'ne altı arenayı geç. Her beşinci maçta bir reis var.",
+    desc: "Vurursan mermi eline döner. Iskalarsan düştüğü yerde kalır: ya koşup alırsın ya da birini bıçaklarsın. 7 rakip, limandan Ay Üssü'ne altı arena var.",
     time: "Maç başına 2 dk",
     tags: ["Nişancı", "3D", "Arena"],
     keywords: "tek mermi keskin nişancı oyunu keskin nişancı oyunu oyna nişancı oyunu sniper oyunu sniper oyunu oyna fps oyunu fps oyunu oyna silah oyunu silah oyunları vurma oyunu sniper fight küp karakter ücretsiz tarayıcı oyunu indirmeden reklamsız"
