@@ -114,7 +114,7 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/yilan-oyunu/icon-192.png?v=1",
     color: "#7D9B4E",
     hook: "Bahçenin en uzunu olabilir misin?",
-    desc: "Meyve ye, uza, senden küçük yılanları yut, büyüklerin ağzından uzak dur. Süre yok, ısırılsan da oyun bitmez, biraz kısalırsın. Biten her bahçe yılanına yeni bir desen açar.",
+    desc: "Gövdenle meyvelerin ve yılanların çevresine halka çiz. Başın gövdene değince içindekiler senin olur, uzadıkça daha irilerini sararsın. Süre yok. Biten her bahçe yılanına yeni bir desen açar.",
     time: "Bahçe başına 2-4 dk",
     tags: ["Sakin", "3D", "Yılan"],
     keywords: "sakin yılan yılan oyunu yılan oyunu oyna yılan oyunu io solucan oyunu snake oyunu kobra oyunu snake clash slither rahatlatıcı oyun sakin oyunlar kafa dağıtmalık ücretsiz tarayıcı oyunu indirmeden reklamsız"
