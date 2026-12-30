@@ -388,6 +388,31 @@ html,body{overflow-x:hidden}
   .btn{padding:11px 14px;font-size:14px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#intro{display:none}}
+/* ---------- profil ---------- */
+.pro{margin-top:30px;padding:16px;border-radius:24px;background:linear-gradient(180deg,#221A4A,#17122F 70%);border:1px solid var(--line);scroll-margin-top:16px}
+.pro h2{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.02em;line-height:1.1}
+.pro h3{font-family:var(--display);font-weight:800;font-size:18px;margin:22px 0 10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pro h3 button{font:700 14px var(--body);color:var(--gold);min-height:36px;padding:0 4px}
+.p-hd{display:flex;align-items:center;gap:14px}
+.p-hd>div{flex:1;min-width:0}.p-hd p{color:var(--muted);font-size:14.5px;margin-top:3px}
+.p-av{position:relative;flex:0 0 72px;width:72px;height:72px;border-radius:50%;padding:0}
+.p-av img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);background:var(--bg-2)}
+.p-av i{position:absolute;right:-4px;bottom:-2px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#1A1430}
+.p-av svg,.p-ic svg{width:16px;height:16px}
+.p-ic{flex:0 0 44px;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;border:1px solid var(--line);background:rgba(13,10,31,.5)}.p-ic svg{width:20px;height:20px}
+.p-son{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px;border-radius:20px;background:color-mix(in srgb,var(--c) 34%,#17122F);border:1px solid color-mix(in srgb,var(--c) 60%,#17122F)}
+.p-son img{width:84px;height:84px;border-radius:20px;flex:none;object-fit:cover}.p-son>span{flex:1;min-width:0}.p-son small{display:block;font-size:14px;color:#E9E3FA}.p-son b{display:block;font:800 22px/1.15 var(--display);letter-spacing:-.01em}
+.p-son em{display:inline-block;margin-top:9px;font:700 16px var(--body);background:var(--gold);color:#1A1430;border-radius:12px;padding:8px 18px}
+.p-cok{list-style:none;display:grid;gap:8px}.p-cok a{display:flex;align-items:center;gap:12px}.p-cok img{width:48px;height:48px;border-radius:13px;flex:none;object-fit:cover}.p-cok span{flex:1;min-width:0}.p-cok b{display:flex;justify-content:space-between;gap:10px;font-size:15.5px;font-weight:700}.p-cok b small{font-weight:500;color:var(--muted);font-size:14px;white-space:nowrap}.p-cok u{display:block;height:8px;border-radius:9px;background:#0D0A1F;margin-top:6px;overflow:hidden}.p-cok u i{display:block;height:100%;border-radius:9px;background:var(--c)}
+.p-fav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 10px}.p-fav a,.p-fav button{display:grid;justify-items:center;align-content:start;gap:6px;font:500 13px/1.2 var(--body);color:var(--ink);text-align:center;min-width:0;padding:0}.p-fav img,.p-fav i{width:100%;max-width:76px;aspect-ratio:1;border-radius:20px;object-fit:cover}.p-fav i{display:grid;place-items:center;border:2px dashed var(--muted);color:var(--muted);font:500 30px var(--body)}
+.p-yok{color:var(--muted);font-size:15px;margin-top:12px}
+.p-kose{position:absolute;z-index:3;right:16px;top:calc(14px + env(safe-area-inset-top));width:48px;height:48px;border-radius:50%;padding:0}.p-kose img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2.5px solid var(--gold);background:var(--bg-2)}
+.st-bar button.yld.on{background:var(--gold);color:#1A1430;border-color:var(--gold)}.st-bar button.yld.on svg{fill:currentColor}.st-bar>span{display:flex;gap:8px}
+.p-pn{position:fixed;inset:0;z-index:60;background:rgba(6,4,16,.72);display:flex;align-items:flex-end;justify-content:center}.p-pn[hidden]{display:none}.p-pn>div{width:100%;max-width:600px;max-height:88vh;max-height:88dvh;display:flex;flex-direction:column;background:#1B1540;border-radius:24px 24px 0 0;border:1px solid var(--line);border-bottom:0}
+.p-pn header{display:flex;align-items:center;justify-content:space-between;padding:16px 16px 10px 20px}.p-pn header b{font:800 21px var(--display)}.p-pn .ic2{overflow:auto;padding:4px 20px calc(24px + env(safe-area-inset-bottom));overscroll-behavior:contain}
+.p-pn label{display:block;font-weight:700;margin:14px 0 8px}.p-pn input[type=text],.p-pn textarea{width:100%;font:500 17px var(--body);color:var(--ink);background:#0D0A1F;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px}.p-pn textarea{font:500 13px var(--mono);height:74px;resize:none}
+.p-sec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 10px}.p-sec button{position:relative;padding:0;display:grid;justify-items:center;gap:5px;font:500 12.5px/1.2 var(--body);color:var(--ink)}.p-sec img{width:100%;max-width:80px;aspect-ratio:1;border-radius:20px;object-fit:cover;border:3px solid transparent}.p-sec .on img{border-color:var(--gold)}.p-sec .on::after{content:"★";position:absolute;right:-2px;top:-6px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#1A1430;display:grid;place-items:center;font-size:15px}.p-sec.av img{border-radius:50%}.p-sec.av .on::after{content:"✓";font-weight:900}
+.p-pn .btn{width:100%;margin-top:16px}.p-pn details{margin-top:20px;color:var(--muted);font-size:14.5px}.p-pn summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}.p-iki{display:flex;gap:10px}
 </style>
 <!-- SEO:start (tools/seo.mjs üretir, elle değiştirme) -->
 <link rel="canonical" href="https://tassamet47.github.io/hergun1proje/">
@@ -404,6 +429,7 @@ html,body{overflow-x:hidden}
 </div>
 <main class="wrap">
 
+  <button class="p-kose" id="pKose" aria-label="Profilin"><img src="logo.webp" alt="" width="48" height="48"></button>
   <header class="hero">
     <div class="uzay" data-3d="hub"><img class="logo" src="logo.webp" alt="Her Gün 1 Proje logosu" width="136" height="136"></div>
     <p class="uzay-ip" id="uzayIp" hidden>Çevirmek için sürükle, açmak için dokun</p>
@@ -429,6 +455,8 @@ html,body{overflow-x:hidden}
     </div>
     <div data-hg1-install></div>
   </header>
+
+  <section class="pro" id="profil" aria-label="Profilin"></section>
 
   <section class="fans" aria-labelledby="fansT">
     <div class="fans-hd">
@@ -564,6 +592,7 @@ html,body{overflow-x:hidden}
   <footer>KODLA · GELİŞTİR · PAYLAŞ — <span id="yr"></span></footer>
 </main>
 <div class="store" id="store" role="dialog" aria-modal="true" aria-labelledby="stName" hidden></div>
+<div class="p-pn" id="pPn" role="dialog" aria-modal="true" aria-labelledby="pPnT" hidden></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script src="projects.js?v=1800000019"></script>
@@ -709,6 +738,58 @@ html,body{overflow-x:hidden}
   const JOKES = ["Zaten buradasın 😄","Daha fazla burada olamazsın.","Inception'a girmeyelim şimdi 🌀","Tamam tamam, seni en başa ışınlıyorum 🚀"];
   let jk = 0;
 
+  /* ---------- profil: hesap yok, her şey bu tarayıcıda (hg1profil: ad, resim, favoriler; hg1p:<site>: süre ve açılış, sitelerin ortak bloğu yazar) ---------- */
+  const YILDIZ = '<path d="M12 3l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.4 6.4 20.4l1.1-6.3L2.9 9.7l6.300-.9z"/>';
+  const oku = (k, y) => { try { return JSON.parse(localStorage.getItem(k)) || y; } catch(_){ return y; } };
+  const PR = Object.assign({ad:"", av:"", fav:[]}, oku("hg1profil", {}));
+  const prYaz = () => { try { localStorage.setItem("hg1profil", JSON.stringify(PR)); } catch(_){} };
+  const favDeg = k => { const i = PR.fav.indexOf(k); i < 0 ? PR.fav.push(k) : PR.fav.splice(i, 1); prYaz(); profil(); return i < 0; };
+  const prL = () => P.filter(p=>!p.self).map(p => { const k = keyOf(p), o = oku("hg1p:"+k, null); let d = null; if (!o) { try { d = Date.parse(localStorage.getItem("hg1v:"+k)); } catch(_){} } return {p, k, s:o ? o.s||0 : 0, t:o ? o.t : d||0}; }).filter(x=>x.t);
+  const sureY = s => s < 60 ? "1 dk'dan az" : s < 3600 ? Math.round(s/60)+" dk" : Math.floor(s/3600)+" sa"+(Math.round(s%3600/60) ? " "+Math.round(s%3600/60)+" dk" : "");
+  const gunY = t => { const g = d => { d = new Date(d); return Math.floor((d - d.getTimezoneOffset()*6e4)/864e5); }, n = g(Date.now()) - g(t); return n < 1 ? "Bugün" : n === 1 ? "Dün" : n < 30 ? n+" gün önce" : new Date(t).toLocaleDateString("tr",{day:"numeric",month:"long"}); };
+  const avR = L => { const p = byKey(PR.av) || (L[0] && L[0].p); return p ? p.icon : "logo.webp"; };
+  function profil(){
+    const L = prL().sort((a,b)=>b.t-a.t), cok = L.filter(x=>x.s>=60).sort((a,b)=>b.s-a.s).slice(0,3), top = L.reduce((a,x)=>a+x.s,0), F2 = PR.fav.map(byKey).filter(Boolean), s = L[0];
+    $("pKose").firstChild.src = avR(L);
+    $("profil").innerHTML = '<div class="p-hd"><button class="p-av" data-p="duzen" aria-label="Adını ve resmini değiştir"><img src="'+esc(avR(L))+'" alt="" width="72" height="72"><i>'+I('<path d="M4 20l1-4L16 5l3 3L8 19z"/>')+'</i></button><div><h2>'+esc(PR.ad || "Profilin")+'</h2><p>'+(L.length ? L.length+" proje"+(top>=60 ? ", "+sureY(top) : " denedin") : "Oynadıkların burada toplanır")+'</p></div>'
+      + (L.length ? '<button class="p-ic" data-p="paylas" aria-label="Profilini paylaş">'+I('<path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>')+'</button>' : '')+'</div>'
+      + (s ? '<a class="p-son" href="'+esc(s.p.url)+'" target="_blank" rel="noopener" style="--c:'+s.p.color+'"><img src="'+esc(s.p.icon)+'" alt="" width="84" height="84"><span><small>'+(s.p.type==="oyun" ? "Son oynadığın" : "Son açtığın")+' · '+gunY(s.t)+'</small><b>'+esc(s.p.name)+'</b><em>Devam et</em></span></a>' : '<p class="p-yok">Bir oyun ya da site aç; döndüğünde seni burada bekler.</p>')
+      + (cok.length ? '<h3>En çok oynadıkların</h3><ol class="p-cok">'+cok.map(x=>'<li><a href="'+esc(x.p.url)+'" target="_blank" rel="noopener" style="--c:'+x.p.color+'"><img src="'+esc(x.p.icon)+'" alt="" width="48" height="48"><span><b>'+esc(x.p.name)+'<small>'+sureY(x.s)+'</small></b><u><i style="width:'+Math.max(6, x.s/cok[0].s*100)+'%"></i></u></span></a></li>').join("")+'</ol>' : '')
+      + '<h3>Favorilerin'+(F2.length ? '<button data-p="sec">Düzenle</button>' : '')+'</h3><div class="p-fav">'+F2.map(p=>'<a href="'+esc(p.url)+'" target="_blank" rel="noopener"><img src="'+esc(p.icon)+'" alt="" width="76" height="76">'+esc(p.name)+'</a>').join("")+(F2.length < 12 ? '<button data-p="sec"><i>+</i>Ekle</button>' : '')+'</div>';
+  }
+  const pPn = $("pPn"); let pTur = "", pGeri = null;
+  function pAc(t){ if (pPn.hidden) pGeri = document.activeElement; pTur = t; const av = t==="duzen", L = P.filter(p=>!p.self);
+    const iz = '<div class="p-sec '+(av?"av":"")+'">'+L.map(p=>{ const k = keyOf(p), a = av ? avR(prL().sort((x,y)=>y.t-x.t))===p.icon : PR.fav.includes(k); return '<button data-k2="'+k+'" class="'+(a?"on":"")+'" aria-pressed="'+a+'" aria-label="'+esc(p.name)+'"><img src="'+esc(p.icon)+'" alt="" width="80" height="80" loading="lazy">'+(av?"":esc(p.name))+'</button>'; }).join("")+'</div>';
+    pPn.innerHTML = '<div><header><b id="pPnT">'+(av?"Profilini düzenle":"Favorilerini seç")+'</b><button class="p-ic" data-p="kapat" aria-label="Kapat">'+I('<path d="M6 6l12 12M18 6L6 18"/>')+'</button></header><div class="ic2">'
+      + (av ? '<label for="pAd">Adın</label><input type="text" id="pAd" maxlength="18" autocomplete="off" placeholder="Takma ad da olur" value="'+esc(PR.ad)+'"><label>Resmin</label>' : '')+iz
+      + (av ? '<details><summary>Başka cihaza taşı</summary><p>Profil bu tarayıcıda durur. Kodu öbür cihazda buraya yapıştır.</p><textarea id="pKod" aria-label="Profil kodu"></textarea><div class="p-iki"><button class="btn btn-line" data-p="disa">Kodu göster</button><button class="btn btn-line" data-p="ice">Koddan yükle</button></div></details>' : '')
+      + '<button class="btn btn-gold" data-p="kapat">Tamam</button></div></div>';
+    pPn.hidden = false; main.inert = true; document.documentElement.classList.add("lock"); pPn.querySelector("header button").focus({preventScroll:true}); }
+  function pKapat(){ if (pPn.hidden) return; const a = $("pAd"); if (a) { PR.ad = a.value.trim().slice(0,18); prYaz(); } pPn.hidden = true; main.inert = false; document.documentElement.classList.remove("lock"); profil(); if (pGeri && pGeri.isConnected) pGeri.focus({preventScroll:true}); }
+  const kodY = () => btoa(unescape(encodeURIComponent(JSON.stringify({p:PR, g:Object.fromEntries(prL().map(x=>[x.k,[x.s,x.t]]))}))));
+  function kodO(t){ try { const o = JSON.parse(decodeURIComponent(escape(atob(t.trim())))); PR.ad = String(o.p.ad||"").slice(0,18); PR.av = String(o.p.av||""); PR.fav = [...new Set([...PR.fav, ...o.p.fav.map(String)])].filter(byKey); for (const k in o.g) { if (!byKey(k)) continue; const e = oku("hg1p:"+k, {s:0,n:0,t:0}); localStorage.setItem("hg1p:"+k, JSON.stringify({s:Math.max(e.s, +o.g[k][0]||0), n:e.n||1, t:Math.max(e.t, +o.g[k][1]||0)})); } prYaz(); return true; } catch(_){ return false; } }
+  // profil kartı: paylaşmak için resim
+  async function pResim(){ const L = prL().sort((a,b)=>b.t-a.t), c = document.createElement("canvas"), x = c.getContext("2d"), al = u => new Promise(r => { const i = new Image(); if (new URL(u, location.href).origin !== location.origin) i.crossOrigin = "anonymous"; i.onload = () => r(i); i.onerror = () => r(null); i.src = u; }), kut = (i, X, Y, W, R) => { x.save(); x.beginPath(); x.roundRect(X,Y,W,W,R); x.clip(); if (i) x.drawImage(i,X,Y,W,W); x.restore(); }, yz = (t, X, Y, f, r, a) => { x.font = f; x.fillStyle = r; x.textAlign = a||"left"; x.fillText(t, X, Y); };
+    await document.fonts.ready; const cok = L.filter(q=>q.s>=60).sort((a,b)=>b.s-a.s).slice(0,3), F2 = PR.fav.map(byKey).filter(Boolean).slice(0,4), B = '"Bricolage Grotesque",sans-serif', S = '"Space Grotesk",sans-serif', cL = cok.length ? cok : L.slice(0,3); c.width = 1080; c.height = 590 + cL.length*170 + (F2.length ? 360 : 0) + 60;
+    const g = x.createLinearGradient(0,0,0,c.height); g.addColorStop(0,"#3A2A8C"); g.addColorStop(.6,"#17122F"); g.addColorStop(1,"#0D0A1F"); x.fillStyle = g; x.fillRect(0,0,1080,c.height);
+    kut(await al(avR(L)), 410, 90, 260, 130); x.lineWidth = 10; x.strokeStyle = "#FFC53D"; x.beginPath(); x.arc(540,220,130,0,7); x.stroke(); yz(PR.ad || "Profilim", 540, 430, "800 72px "+B, "#F6F1E7", "center"); const top = L.reduce((a,q)=>a+q.s,0); yz(L.length+" proje"+(top>=60 ? ", "+sureY(top) : ""), 540, 490, "500 38px "+S, "#CFC6EC", "center");
+    let y = 560; for (const q of cL) { kut(await al(q.p.icon), 80, y, 140, 34); yz(q.p.name, 256, y+(q.s>=60?64:86), "800 48px "+B, "#F6F1E7"); if (q.s>=60) { yz(sureY(q.s), 1000, y+64, "500 36px "+S, "#FFC53D", "right"); x.fillStyle = "#0D0A1F"; x.beginPath(); x.roundRect(256,y+92,744,20,10); x.fill(); x.fillStyle = q.p.color; x.beginPath(); x.roundRect(256,y+92,Math.max(40,744*q.s/cL[0].s),20,10); x.fill(); } y += 170; }
+    if (F2.length) { yz("Favorilerim", 80, y+60, "800 44px "+B, "#FFC53D"); for (let i=0;i<F2.length;i++) kut(await al(F2[i].icon), 80+i*236, y+96, 206, 46); y += 360; }
+    yz("tassamet47.github.io/hergun1proje", 540, c.height-46, "500 32px "+S, "#A49BC9", "center"); return new Promise(r => c.toBlob(b => r(new File([b], "profilim.png", {type:"image/png"})), "image/png")); }
+  document.addEventListener("click", async e => {
+    if (e.target===pPn) return pKapat(); const k = e.target.closest("[data-k2]"), b = e.target.closest("[data-p]");
+    if (k && pTur==="duzen"){ PR.av = k.dataset.k2; prYaz(); pPn.querySelectorAll(".on").forEach(x=>{x.classList.remove("on");x.setAttribute("aria-pressed",false)}); k.classList.add("on"); k.setAttribute("aria-pressed",true); return; }
+    if (k){ const a = favDeg(k.dataset.k2); k.classList.toggle("on", a); k.setAttribute("aria-pressed", a); return; }
+    if (!b) return; const t = b.dataset.p;
+    if (t==="duzen" || t==="sec") pAc(t); else if (t==="kapat") pKapat(); else if (t==="disa"){ const a = $("pAd"); PR.ad = a.value.trim().slice(0,18); prYaz(); $("pKod").value = kodY(); $("pKod").select(); if (navigator.clipboard) navigator.clipboard.writeText($("pKod").value).then(()=>toast("Kod kopyalandı")).catch(()=>{}); }
+    else if (t==="ice"){ const iyi = kodO($("pKod").value); toast(iyi ? "Profil yüklendi" : "Bu kod okunamadı"); if (iyi) { $("pAd").value = PR.ad; pKapat(); } }
+    else if (t==="paylas"){ b.disabled = true; const f = await pResim(); b.disabled = false; HG1X.share({ heading:"Profilini paylaş", title:"Profilim", text:"Her Gün 1 Proje'de oynadıklarım", url:location.origin+location.pathname, file:f }); }
+  });
+  document.addEventListener("keydown", e => { if (e.key==="Escape") pKapat(); });
+  $("pKose").addEventListener("click", () => $("profil").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
+  document.addEventListener("visibilitychange", () => { if (!document.hidden && pPn.hidden) profil(); });
+  addEventListener("storage", e => { if (pPn.hidden && /^hg1p:/.test(e.key||"")) profil(); });
+
   /* ---------- mağaza sayfası ---------- */
   const store = $("store"), main = document.querySelector("main");
   const I = d => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
@@ -724,7 +805,7 @@ html,body{overflow-x:hidden}
     store.style.setProperty("--c", p.color);
     store.innerHTML = '<div class="st-in"><div class="st-bar">'
       + '<button type="button" data-st="close" aria-label="Geri dön">'+I('<path d="M19 12H5M11 6l-6 6 6 6"/>')+'</button>'
-      + '<button type="button" data-st="share" aria-label="Bu projeyi paylaş">'+I('<path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>')+'</button></div>'
+      + '<span><button type="button" class="yld'+(PR.fav.includes(keyOf(p))?' on':'')+'" data-st="fav" aria-pressed="'+PR.fav.includes(keyOf(p))+'" aria-label="Favorilere ekle">'+I(YILDIZ)+'</button><button type="button" data-st="share" aria-label="Bu projeyi paylaş">'+I('<path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>')+'</button></span></div>'
       + '<div class="st-hd"><img class="ic" src="'+esc(p.icon)+'" alt="" width="96" height="96"><div><h2 id="stName" tabindex="-1">'+esc(p.name)+'</h2><p>'+c.icon+' '+esc(c.name)+'</p></div></div>'
       + '<div class="st-facts" id="stFacts">'+fact("Gün "+p.day, kind)+fact(p.time.replace(/(\d)-(\d)/g,"$1\u2060-\u2060$2"),"Süre")+fact("Ücretsiz","Reklamsız")+'</div>'
       + (p.self ? '<button type="button" class="st-go" data-st="self">📍 Zaten buradasın</button>'
@@ -759,6 +840,7 @@ html,body{overflow-x:hidden}
   store.addEventListener("click", e => {
     const b = e.target.closest("[data-st]"); if (!b) return;
     if (b.dataset.st==="close") closeApp();
+    if (b.dataset.st==="fav"){ const a = favDeg(keyOf(cur)); b.classList.toggle("on", a); b.setAttribute("aria-pressed", a); toast(a ? "Favorilerine eklendi" : "Favorilerinden çıktı"); }
     if (b.dataset.st==="share") HG1X.share({ heading:cur.name+" projesini paylaş", title:cur.name, text:cur.hook, url:cur.url });
     if (b.dataset.st==="self"){ b.classList.remove("wob"); void b.offsetWidth; b.classList.add("wob"); toast(JOKES[jk++ % JOKES.length]); }
   });
@@ -848,7 +930,7 @@ html,body{overflow-x:hidden}
     if (top.length === 3) { const k = $("kursu"); k.dataset.p = JSON.stringify(top.map(x=>({i:x.p.icon, c:x.p.color, u:x.p.url}))); k.dataset["3d"] = "podyum"; k.hidden = false; k.style.display = "block"; if (window.HG3D) HG3D.mount(); }
   }
 
-  renderCats(); render(); renderPicks(); renderFeatured();
+  profil(); renderCats(); render(); renderPicks(); renderFeatured();
   { const p = hashApp(); if (p) showApp(p); }
 
   /* ---------- açılış animasyonu ---------- */
