@@ -55,7 +55,7 @@ window.PROJECTS = [
     type: "oyun",
     cat: "oyun",
     url: "https://tassamet47.github.io/zombi-oyunu/",
-    icon: "https://tassamet47.github.io/zombi-oyunu/icon-192.png?v=1",
+    icon: "https://tassamet47.github.io/zombi-oyunu/icon-192.png?v=2",
     color: "#19B8C4",
     hook: "Zombi diz boyu, sen de öyle",
     desc: "Dizine kadar denizdesin ve 27 saniyede bir yeni zombi dalgası geliyor. Tara, pompalıya geç, kaç. Onuncu dalgada patron var, her 5 dalgada bir ilerlemen kaydediliyor.",
