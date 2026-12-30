@@ -142,7 +142,7 @@ window.PROJECTS = [
     icon: "https://tassamet47.github.io/dilim-dilim/icon-192.png?v=1",
     color: "#D8291F",
     hook: "Tek fırınla kaç şube açarsın?",
-    desc: "Hamuru fırına ver, pizzayı tezgâha koy, kasada parayı topla. Kazandıkça yeni fırın, masa ve çalışan alırsın; dükkân dolunca sahilden Ay'a kadar yeni şubeler açarsın. Bilgisayarda W A S D, telefonda sürükleme yeter, başka tuşa basman gerekmez.",
+    desc: "Sıcak pizzayı fırından al, masalara dilim dilim dağıt. Pizzayı artansız bitirirsen fazladan kazanırsın. Dükkân dolunca sahilden Ay'a kadar yeni şubeler açarsın. Bilgisayarda W A S D, telefonda joystick.",
     time: "Şube başına 15-25 dk",
     tags: ["Pizzacı", "Dükkân işletme", "3D"],
     keywords: "dilim dilim pizza oyunu pizzacı oyunu pizza yapma oyunu pizza dükkanı işletme oyunu restoran oyunu market oyunu my mini mart benzeri idle wasd 3d ücretsiz tarayıcı oyunu indirmeden reklamsız"
