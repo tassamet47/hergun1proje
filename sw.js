@@ -1,4 +1,4 @@
-const CACHE='hergun1proje-v66';
+const CACHE='hergun1proje-v67';
 const FILES=['./','index.html','projects.js?v=1800000042','3d.js?v=1','logo.webp','favicon.png','icon-192.png','manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('hergun1proje-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
