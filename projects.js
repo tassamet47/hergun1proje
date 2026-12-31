@@ -23,6 +23,8 @@ window.CATEGORIES = [
 /* karşılama sorusunun eşleşmeleri: k = ne aradığına uyar (ilki en uygun), s = süre (1: 2-3 dk, 2: 10 dk, 3: uzun). Yeni projede buraya da satır ekle.
    k: sakin hizli akil kur dost yarat | zihin beden duygu ogren | video para liste surpriz */
 window.BUL = {
+  "yemezler": {k:["zihin", "akil"], s:1},
+  "super-xox": {k:["akil", "dost"], s:2},
   "tam-gaz": {k:["ogren", "zihin"], s:2},
   "kus-oyunu": {k:["sakin", "hizli"], s:1},
   "maden-treni": {k:["kur"], s:2},
@@ -64,6 +66,34 @@ window.BUL = {
 };
 
 window.PROJECTS = [
+  {
+    day: 41,
+    name: "Yemezler",
+    type: "site",
+    cat: "gelisim",
+    url: "https://tassamet47.github.io/yemezler/",
+    icon: "https://tassamet47.github.io/yemezler/icon-192.png",
+    color: "#F2583E",
+    hook: "On olta gelecek. Kaçına gelmezsin?",
+    desc: "Şaşırtmalı sorular, sahte mesajlar, şişirilmiş indirimler, kesik grafikler. Hangisine geldiğini gör, neden geldiğini öğren, bir dahakine tanı. Bir oltaya üst üste üç kez gelmezsen kırılır.",
+    time: "Günde 5 dk",
+    tags: ["Zihin antrenmanı", "Dikkat", "Kandırılmama"],
+    keywords: "yemezler zihin oyunları dikkat testi zeka soruları şaşırtmalı sorular zihin antrenmanı beyin egzersizi dolandırıcılık sahte mesaj manipülasyon eleştirel düşünme kandırılmamak ücretsiz"
+  },
+  {
+    day: 40,
+    name: "Süper XOX",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/super-xox/",
+    icon: "https://tassamet47.github.io/super-xox/icon-192.png",
+    color: "#2456C9",
+    hook: "Yazdığın kare, rakibinin tahtasını seçer.",
+    desc: "Dokuz küçük XOX tahtası, bir büyük oyun. On rakibi sırayla yen, kaybedersen maçın döndüğü yerden yeniden dene. Aynı telefonda iki kişi de oynanır, her gün yeni bir soru var.",
+    time: "5-10 dk",
+    tags: ["XOX", "Strateji", "2 kişilik"],
+    keywords: "süper xox oyunu büyük xox oyna 2 kişilik xox zor xox bilgisayara karşı ultimate tic tac toe dokuz tahtalı xox zeka oyunu strateji tek telefonda iki kişilik oyun ücretsiz"
+  },
   {
     day: 39,
     name: "Tam Gaz",
