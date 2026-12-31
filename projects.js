@@ -23,6 +23,7 @@ window.CATEGORIES = [
 /* karşılama sorusunun eşleşmeleri: k = ne aradığına uyar (ilki en uygun), s = süre (1: 2-3 dk, 2: 10 dk, 3: uzun). Yeni projede buraya da satır ekle.
    k: sakin hizli akil kur dost yarat | zihin beden duygu ogren | video para liste surpriz */
 window.BUL = {
+  "eldiven": {k:["antren"], s:3},
   "bukalemun": {k:["hizli", "akil"], s:1},
   "yemezler": {k:["zihin", "akil"], s:1},
   "super-xox": {k:["akil", "dost"], s:2},
@@ -67,6 +68,20 @@ window.BUL = {
 };
 
 window.PROJECTS = [
+  {
+    day: 43,
+    name: "Eldiven",
+    type: "arac",
+    cat: "arac",
+    url: "https://tassamet47.github.io/eldiven/",
+    icon: "https://tassamet47.github.io/eldiven/icon-192.png",
+    color: "#2C7440",
+    hook: "Kaleci antrenmanını çiz, sahada canlansın.",
+    desc: "Kaleci antrenörleri için. Kaleyi, dubayı, topu sahaya koy, setin animasyona dönsün. Yaşı ve konuyu söyle, antrenmanı hazırlasın. Hazır programlar, takvim, sahada süre tutma, video ve çıktı da içinde.",
+    time: "5-30 dk",
+    tags: ["Kaleci", "Antrenman", "Animasyon"],
+    keywords: "eldiven kaleci antrenmanı kaleci antrenman programı kaleci antrenörü kaleci çalışmaları futbol antrenman programı hazırlama antrenman çizim programı taktik tahtası idman altyapı u10 u12 u14 plonjon yan top bire bir refleks 3d animasyon ücretsiz"
+  },
   {
     day: 42,
     name: "Bukalemun",

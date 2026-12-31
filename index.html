@@ -510,7 +510,7 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
 <div class="p-pn" id="pPn" role="dialog" aria-modal="true" aria-labelledby="pPnT" hidden></div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="projects.js?v=1800000042"></script>
+<script src="projects.js?v=1800000043"></script>
 <script src="3d.js?v=1" defer></script>
 <script>
 (function(){
@@ -687,10 +687,10 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var
   const T2 = {
     oyun:["Nasıl bir oyun olsun?",[["sakin","Sakin, kafa dağıtan","yilan-oyunu"],["hizli","Hızlı, heyecanlı","zombi-oyunu"],["akil","Düşündüren","son-sefer"],["kur","Kurup büyüttüğüm","dilim-dilim"],["dost","Arkadaşımla oynadığım","tersten-soyle"],["yarat","Bir şey yarattığım","kup-kup"]]],
     gelis:["Neyi geliştirmek istersin?",[["zihin","Dikkatimi, zihnimi","acik-algi"],["beden","Bedenimi, uykumu","formda"],["duygu","Kaygımı, özgüvenimi","sosyal-cesaret"],["ogren","Bilgimi, dilimi","lokma"]]],
-    is:["Hangi iş?",[["video","Video düzenlemek","makas"],["para","Paramı takip etmek","ay-sonu"],["liste","Yapılacakları toparlamak","tikle"],["surpriz","Birine sürpriz yapmak","susle"]]]
+    is:["Hangi iş?",[["video","Video düzenlemek","makas"],["para","Paramı takip etmek","ay-sonu"],["liste","Yapılacakları toparlamak","tikle"],["surpriz","Birine sürpriz yapmak","susle"],["antren","Antrenman hazırlamak","eldiven"]]]
   };
   const T3 = ["Ne kadar vaktin var?",[[1,"2-3 dakika"],[2,"10 dakika kadar"],[3,"Acelem yok"]]];
-  const NEDEN = {sakin:"Sakin bir oyun",hizli:"Hızlı bir oyun",akil:"Düşündüren bir oyun",kur:"Kurup büyüttüğün bir oyun",dost:"Arkadaşınla oynanan bir oyun",yarat:"Bir şey yarattığın bir oyun",zihin:"Zihnini çalıştırmak",beden:"Bedenine iyi bakmak",duygu:"Kendini daha rahat hissetmek",ogren:"Yeni şey öğrenmek",video:"Video düzenlemek",para:"Paranı takip etmek",liste:"İşlerini toparlamak",surpriz:"Birine sürpriz yapmak"};
+  const NEDEN = {sakin:"Sakin bir oyun",hizli:"Hızlı bir oyun",akil:"Düşündüren bir oyun",kur:"Kurup büyüttüğün bir oyun",dost:"Arkadaşınla oynanan bir oyun",yarat:"Bir şey yarattığın bir oyun",zihin:"Zihnini çalıştırmak",beden:"Bedenine iyi bakmak",duygu:"Kendini daha rahat hissetmek",ogren:"Yeni şey öğrenmek",video:"Video düzenlemek",para:"Paranı takip etmek",liste:"İşlerini toparlamak",surpriz:"Birine sürpriz yapmak",antren:"Antrenman hazırlamak"};
   const BUL = window.BUL || {}, turu = k => Object.keys(T2).find(t => T2[t][1].some(x=>x[0]===k));
   const bilgi = p => BUL[keyOf(p)] || {k:[p.type==="oyun"?"hizli":p.cat==="saglik"?"beden":p.cat==="egitim"?"ogren":p.type==="arac"?"liste":"zihin"], s:2};
   const denedi = k => { try { return !!(localStorage.getItem("hg1p:"+k) || localStorage.getItem("hg1v:"+k)); } catch(_){ return false; } };
