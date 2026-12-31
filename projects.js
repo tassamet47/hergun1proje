@@ -23,6 +23,7 @@ window.CATEGORIES = [
 /* karşılama sorusunun eşleşmeleri: k = ne aradığına uyar (ilki en uygun), s = süre (1: 2-3 dk, 2: 10 dk, 3: uzun). Yeni projede buraya da satır ekle.
    k: sakin hizli akil kur dost yarat | zihin beden duygu ogren | video para liste surpriz */
 window.BUL = {
+  "koca-balik": {k:["kur", "sakin"], s:3},
   "eldiven": {k:["antren"], s:3},
   "bukalemun": {k:["hizli", "akil"], s:1},
   "yemezler": {k:["zihin", "akil"], s:1},
@@ -68,6 +69,20 @@ window.BUL = {
 };
 
 window.PROJECTS = [
+  {
+    day: 44,
+    name: "Koca Balık",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/koca-balik/",
+    icon: "https://tassamet47.github.io/koca-balik/icon-192.png",
+    color: "#0F7FB4",
+    hook: "Balık senden kat kat büyük. Çekebilir misin?",
+    desc: "Dev balığı halatla karaya çek, lazer doğrasın, dilimleri sırtına yığıp penguenlere sat. Vincin güçlendikçe daha irileri gelir. En dipte Koca Reis bekliyor.",
+    time: "20 dk",
+    tags: ["Balık", "İşletme", "3D"],
+    keywords: "koca balık balık tutma oyunu balık oyunu balık kesme oyunu balık satma oyunu işletme oyunu dükkan oyunu vinç oyunu reklamdaki oyun kutup ayısı penguen 3d oyun ücretsiz"
+  },
   {
     day: 43,
     name: "Eldiven",
