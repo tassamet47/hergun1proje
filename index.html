@@ -106,73 +106,6 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .btn-line{border:1.5px solid var(--line);background:rgba(23,18,47,.6)}
 .btn-line:hover{border-color:var(--muted)}
 
-/* ---------- Destekçiler ---------- */
-.fans{
-  position:relative;margin:34px -6px 0;border-radius:20px;padding:14px 0 12px;overflow:hidden;
-  background:linear-gradient(180deg,rgba(255,197,61,.16),rgba(23,18,47,.92) 55%);
-  border:1.5px solid rgba(255,197,61,.6);
-  animation:fanGlow 2.8s ease-in-out infinite;
-}
-@keyframes fanGlow{
-  0%,100%{box-shadow:0 0 0 0 rgba(255,197,61,.0),0 18px 50px -20px rgba(255,197,61,.5)}
-  50%{box-shadow:0 0 0 6px rgba(255,197,61,.12),0 18px 60px -14px rgba(255,197,61,.75)}
-}
-.fans-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px}
-.fans-hd h2{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.02em;line-height:1.1}
-.fans-hd h2 .hrt{display:inline-block;animation:beat 1.2s ease-in-out infinite}
-@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
-.fans-n{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:right;flex:0 0 auto}
-.fans-n b{font-size:18px;color:var(--gold);letter-spacing:0;margin-right:6px}
-.ranks{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;margin:7px 14px 0}
-.ranks h3{font-family:var(--display);font-weight:800;font-size:13px;line-height:18px;color:var(--gold-2);white-space:nowrap}
-.ranks ol{list-style:none;height:95px;overflow-y:auto;scrollbar-width:none}
-.ranks ol::-webkit-scrollbar{display:none}
-.ranks ol.uzun{-webkit-mask:linear-gradient(#000 78%,#0000);mask:linear-gradient(#000 78%,#0000)}
-.ranks ol.uzun li:last-child{margin-bottom:22px}
-.ranks li{display:flex;align-items:center;gap:6px;height:19px;font-size:13px;line-height:19px;min-width:0}
-.ranks li>b{flex:0 0 18px;text-align:center;font-family:var(--mono);font-size:11px;color:var(--muted)}
-.ranks li.p1>b,.ranks li.p2>b,.ranks li.p3>b{font-size:14px}
-.ranks li>span,.ranks li>button{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
-.ranks li>span{color:var(--ink);font-weight:600}.ranks .p1>span{color:var(--gold)}
-.ranks li>button{appearance:none;border:0;border-bottom:1px dashed rgba(255,197,61,.4);background:none;color:#8F86B5;font:inherit;line-height:17px;padding:0;cursor:pointer}
-.ranks li:first-child>button{color:#DCD5EE}
-.ranks li>button:hover,.ranks li>button:focus-visible{color:var(--gold);border-bottom-color:var(--gold)}
-.ticker{
-  margin-top:9px;border-block:1px dashed rgba(255,197,61,.45);background:rgba(13,10,31,.75);overflow:hidden;
-  font-family:var(--mono);font-weight:700;font-size:13.5px;letter-spacing:.06em;white-space:nowrap;
-  -webkit-mask:linear-gradient(90deg,#0000,#000 8%,#000 92%,#0000);mask:linear-gradient(90deg,#0000,#000 8%,#000 92%,#0000);
-}
-.ticker .track{display:inline-flex;padding:6px 0;animation:tick var(--dur,30s) linear infinite}
-.ticker span{padding:0 14px;color:var(--ink)}
-.ticker span.sad{color:#DCD5EE}
-.ticker span.star{color:var(--gold)}
-.ticker span.fan{color:var(--gold-2)}
-.ticker span.fan i{font-style:normal;color:var(--gold)}
-@keyframes tick{to{transform:translateX(-50%)}}
-.fans-cta{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px 14px 0;flex-wrap:wrap}
-.fans-cta .btn{flex:1 1 auto;justify-content:center;white-space:nowrap;padding-block:8px;min-height:0;font-size:15px;line-height:22px}
-.fans-cta small{width:100%;text-align:center;color:var(--muted);font-size:12px;line-height:16px}
-
-/* ---------- Öne çıkanlar ---------- */
-.featured{margin-top:34px}
-.featured h2{font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
-.podium{list-style:none;display:grid;gap:10px;margin-top:14px}
-.pod{
-  --c:var(--gold);
-  display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--card);
-  border:1px solid var(--line);animation:in .4s ease both;transition:transform .2s,border-color .2s,box-shadow .2s;
-}
-.pod:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--c) 60%,var(--line));box-shadow:0 14px 32px -16px var(--c)}
-.pod .rk{font-family:var(--display);font-weight:800;font-size:26px;width:30px;text-align:center;color:var(--muted);flex:0 0 auto}
-.pod:first-child{border-color:rgba(255,197,61,.55);background:linear-gradient(90deg,rgba(255,197,61,.12),var(--card) 60%)}
-.pod:first-child .rk{color:var(--gold);text-shadow:0 0 18px rgba(255,197,61,.6)}
-.pod .ic{width:42px;height:42px}
-.pod .tx{min-width:0;flex:1}
-.pod .nm{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.01em;line-height:1.2}
-.pod .hk{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pod .vc{font-family:var(--mono);font-size:11px;color:var(--gold);white-space:nowrap;flex:0 0 auto;text-align:right}
-.pod .vc b{display:block;font-size:16px;color:var(--ink)}
-
 /* ---------- Derinlik: kalın kenarlı kartlar, imleci izleyen eğim ---------- */
 .pod{border-bottom-width:5px;border-bottom-color:color-mix(in srgb,var(--c) 45%,#0D0A1F);transform-style:preserve-3d}
 .pod:active{transform:translateY(3px);border-bottom-width:2px;margin-bottom:3px}
@@ -226,11 +159,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .cat[aria-pressed="true"] .soon{background:#1A1430;color:var(--gold)}
 
 /* ---------- Proje listesi: mağaza tarzı kompakt satırlar ---------- */
-/* 4 satır alt alta, sütunlar yana kayar */
-.list{display:grid;grid-auto-flow:column;grid-template-rows:repeat(var(--rows,4),1fr);grid-auto-columns:min(86%,300px);gap:4px 14px;margin:12px -18px 0;padding:4px 18px 10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.list::-webkit-scrollbar{display:none}
-@media (min-width:640px){.list{grid-auto-columns:calc((100% - 14px)/2)}}
-.list.one{grid-auto-columns:100%}
+.list{display:grid;gap:2px;margin:10px -8px 0}
+@media (min-width:640px){.list{grid-template-columns:1fr 1fr}}
 .app{
   --c:var(--gold);
   display:flex;align-items:center;gap:13px;min-width:0;width:100%;text-align:left;padding:9px 8px;border-radius:16px;
@@ -243,28 +173,6 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .app .tx{min-width:0;flex:1;display:block}
 .app .name{display:block}
 .app .hook{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin-top:2px}
-.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
-.drag *{cursor:grabbing!important}
-.lnav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:4px}
-.lnav[hidden]{display:none}
-.lnav button{width:40px;height:40px;border-radius:12px;border:1.5px solid var(--line);background:rgba(23,18,47,.7);display:grid;place-items:center;transition:border-color .15s,opacity .15s}
-.lnav button:hover{border-color:var(--gold)}
-.lnav button:disabled{opacity:.3;cursor:default}
-.lnav svg{width:18px;height:18px}
-.dots{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;max-width:220px}
-.dots i{width:7px;height:7px;border-radius:4px;background:var(--line);transition:width .25s,background .25s}
-.dots i.on{width:20px;background:var(--gold)}
-.swipe{font-family:var(--mono);font-size:11px;color:var(--muted);text-align:center;margin-top:8px;letter-spacing:.06em}
-
-/* önerilen siteler */
-.picks{margin-top:34px}
-.picks .top{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
-.picks h2{font-family:var(--display);font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
-.reroll{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--gold);border:1.5px dashed rgba(255,197,61,.5);padding:7px 10px;border-radius:10px;flex:0 0 auto}
-.reroll:hover{border-style:solid}
-.reroll.spin span{display:inline-block;animation:spin .5s ease}
-@keyframes spin{to{transform:rotate(360deg)}}
-.pod .go-ic{width:20px;height:20px;color:var(--muted);flex:0 0 auto;margin-left:auto}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 
 .ic{width:38px;height:38px;border-radius:10px;flex:0 0 auto;background:var(--c);object-fit:cover}
@@ -336,50 +244,24 @@ html.lock{overflow:hidden}
 .empty p{color:var(--muted);font-size:14.5px;max-width:360px;margin:0 auto}
 .empty .btn{margin-top:16px}
 
-/* ---------- Kahve fişi ---------- */
-.receipt{
-  margin-top:44px;background:var(--ink);color:#1A1430;border-radius:4px 4px 0 0;padding:22px 22px 30px;
-  transform:rotate(-1deg);
-  -webkit-mask:radial-gradient(7px at 50% 100%,#0000 98%,#000) 50% 100%/18px 100% repeat-x;
-          mask:radial-gradient(7px at 50% 100%,#0000 98%,#000) 50% 100%/18px 100% repeat-x;
-}
-.receipt .mono{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6C6488}
-.receipt h2{font-family:var(--display);font-size:26px;font-weight:800;letter-spacing:-.02em;margin-top:6px}
-.receipt p{font-size:14.5px;margin-top:6px;color:#3A3352}
-.receipt .rows{border-top:1.5px dashed #BDB5D3;margin-top:14px;padding-top:10px}
-.receipt .row{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12.5px;color:#3A3352}
-.receipt a{
-  display:flex;justify-content:center;align-items:center;gap:8px;margin-top:16px;background:#1A1430;color:var(--gold);
-  font-weight:700;padding:13px;border-radius:10px;
-}
-.receipt a:hover{background:#2A2150}
-
 .dizin{margin-top:34px}
-.dizin h2{font-family:var(--display);font-size:24px;font-weight:800;letter-spacing:-.02em}
+.dizin summary{min-height:48px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--muted);font-size:14.5px;text-decoration:underline;text-underline-offset:4px;list-style:none}
+.dizin summary::-webkit-details-marker{display:none}
 .dizin ul{list-style:none;margin-top:8px}
 .dizin li{padding:10px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.4}
 .dizin a{display:block;font-weight:700;font-size:15.5px;color:var(--gold)}
 .dizin span{color:var(--muted)}
 .dizin a.reh{margin-top:3px;font-weight:500;font-size:13.5px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
-.idea{margin-top:30px;text-align:center;color:var(--muted);font-size:14.5px}
-.idea a{color:var(--gold);font-weight:700;border-bottom:1px dashed}
 footer{text-align:center;font-family:var(--mono);font-size:11.5px;color:#6F679A;margin-top:24px;letter-spacing:.06em}
 
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--gold);color:#1A1430;padding:10px 16px;border-radius:10px;font-weight:700;font-size:14px;transition:.25s;pointer-events:none;z-index:60}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
-.podium>li{min-width:0}
 html,body{overflow-x:hidden}
 
 /* ---------- Mobil ---------- */
 @media (max-width:520px){
-  .featured h2,.picks h2,.finder h2{font-size:24px}
-  .picks .top{position:relative;display:block}
-  .reroll{position:absolute;right:0;top:-6px;padding:5px 9px;font-size:11.5px}
-  .pod{gap:10px;padding:11px 12px}
-  .pod .nm{font-size:16.5px}
-  .pod .rk{font-size:22px;width:22px}
-  .pod .ic{width:38px;height:38px}
+  .finder h2{font-size:24px}
 }
 @media (max-width:380px){
   .hero h1{font-size:34px}
@@ -413,6 +295,39 @@ html,body{overflow-x:hidden}
 .p-pn label{display:block;font-weight:700;margin:14px 0 8px}.p-pn input[type=text],.p-pn textarea{width:100%;font:500 17px var(--body);color:var(--ink);background:#0D0A1F;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px}.p-pn textarea{font:500 13px var(--mono);height:74px;resize:none}
 .p-sec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 10px}.p-sec button{position:relative;padding:0;display:grid;justify-items:center;gap:5px;font:500 12.5px/1.2 var(--body);color:var(--ink)}.p-sec img{width:100%;max-width:80px;aspect-ratio:1;border-radius:20px;object-fit:cover;border:3px solid transparent}.p-sec .on img{border-color:var(--gold)}.p-sec .on::after{content:"★";position:absolute;right:-2px;top:-6px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#1A1430;display:grid;place-items:center;font-size:15px}.p-sec.av img{border-radius:50%}.p-sec.av .on::after{content:"✓";font-weight:900}
 .p-pn .btn{width:100%;margin-top:16px}.p-pn details{margin-top:20px;color:var(--muted);font-size:14.5px}.p-pn summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}.p-iki{display:flex;gap:10px}
+/* ---------- karşılama ---------- */
+.wrap{padding-top:calc(12px + env(safe-area-inset-top))}
+.ust{display:flex;align-items:center;gap:11px}.ust>img{border-radius:50%}
+.ust h1{flex:1;font:800 21px/1.1 var(--display);letter-spacing:-.02em}.ust .one{color:var(--gold)}
+.p-kose{position:static;width:44px;height:44px;flex:none}.p-kose img{width:44px;height:44px}
+.uzay{height:min(66vw,290px);margin:0 -18px}.uzay .logo{width:104px;height:104px}
+@media (min-width:1000px){.uzay{height:340px;margin:0 -120px}}
+.sor{margin-top:6px;min-height:330px}.s-ic{animation:in .3s ease both;text-align:center}
+.sor h2{font:800 clamp(25px,7.2vw,32px)/1.12 var(--display);letter-spacing:-.025em;text-wrap:balance}
+.s-iz{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.s-iz.tek{grid-template-columns:1fr}.s-iz.uc{grid-template-columns:repeat(3,1fr)}
+.s-iz button{display:flex;align-items:center;gap:11px;min-height:68px;padding:10px 12px;text-align:left;font-weight:700;font-size:15.5px;line-height:1.2;border-radius:18px;background:#211946;border:1.5px solid #3A2F6B;border-bottom-width:4px;transition:transform .12s,border-color .12s,background .12s}
+.s-iz.tek button,.s-iz.uc button{justify-content:center;text-align:center;min-height:58px}
+.s-iz img{width:44px;height:44px;border-radius:12px;flex:none}
+.s-iz button:active{transform:translateY(2px);border-bottom-width:2px}
+.s-not{color:var(--muted);font-size:14.5px;margin-top:14px}
+.s-alt{min-height:44px;padding:0 12px;margin-top:8px;color:#CFC6EC;font-weight:500;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.s-iki{display:flex;justify-content:center;gap:6px}
+.s-kart{margin-top:14px;padding:16px;border-radius:24px;text-align:left;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 42%,#17122F),#17122F 75%);border:1px solid color-mix(in srgb,var(--c) 55%,#17122F)}
+.s-ust{display:flex;align-items:center;gap:15px}.s-ust img{width:92px;height:92px;border-radius:22px;flex:none}.s-ust span{min-width:0}
+.s-ust small{display:block;font-size:14px;color:#E9E3FA}.s-ust b{display:block;font:800 26px/1.1 var(--display);letter-spacing:-.02em;margin:2px 0 4px}.s-ust i{font-style:normal;font-size:14px;color:#CFC6EC}
+.s-kart p{margin:12px 0 14px;font-size:16.5px;line-height:1.35}.s-kart .btn,.sor .gen{width:100%;justify-content:center;font-size:17px;padding-block:14px}
+.s-ad{margin-top:12px;padding:14px;border-radius:18px;border:1.5px dashed #4A3E80;text-align:left}.s-ad label,.s-lb{display:block;font-weight:700;font-size:15.5px}.s-ad div{display:flex;gap:8px;margin:9px 0 7px}
+.s-ad input,.sor textarea{flex:1;min-width:0;width:100%;font:500 16.5px var(--body);color:var(--ink);background:#0D0A1F;border:1.5px solid #4A3E80;border-radius:13px;padding:11px 13px}.s-ad small{color:var(--muted);font-size:13.5px}
+.sor textarea{margin:9px 0 14px;resize:none}.s-lb{margin-top:12px}.s-im{border-radius:19px;margin:0 auto 12px;display:block}
+.s-uz{margin:12px auto 18px;max-width:420px;font-size:16.5px;line-height:1.5;color:#DCD5EE}
+.s-son{display:flex;align-items:center;gap:12px;margin-top:10px;padding:9px 14px 9px 9px;border-radius:16px;background:#1B1540;text-align:left;font-size:15px}.s-son img{border-radius:11px;flex:none}.s-son span{flex:1;min-width:0}.s-son em{font-style:normal;font-weight:700;color:var(--gold);white-space:nowrap}
+.finder{margin-top:44px}.tum{width:100%;justify-content:center;margin-top:12px}
+.dst{margin-top:48px;padding:22px 18px;border-radius:24px;background:#1B1540;border:1px solid var(--line);text-align:center}.dst h2{font:800 24px/1.1 var(--display);letter-spacing:-.02em}
+.dst p{margin:10px auto 0;max-width:420px;color:#DCD5EE;line-height:1.5}.dst .btn{margin:16px 0 12px}.dst small{display:block;color:var(--muted);font-size:13.5px;line-height:1.45}
+.dst ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.dst li{padding:6px 13px;border-radius:99px;background:#2C2163;font-weight:700;font-size:15px}
+.son{margin-top:36px;text-align:center}.son p{color:#DCD5EE;max-width:400px;margin:0 auto 14px}.son-b{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.son-b .btn{padding:11px 15px}
+.p-pn .pro{margin:0;padding:0;border:0;background:none}.p-tan{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}.p-tan span{padding:7px 13px;border-radius:99px;background:#2C2163;font-weight:700;font-size:14.5px}.p-tan button{min-height:36px;padding:0 6px;color:var(--gold);font-weight:700;font-size:14.5px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 </style>
 <!-- SEO:start (tools/seo.mjs üretir, elle değiştirme) -->
 <link rel="canonical" href="https://tassamet47.github.io/hergun1proje/">
@@ -429,103 +344,46 @@ html,body{overflow-x:hidden}
 </div>
 <main class="wrap">
 
-  <button class="p-kose" id="pKose" aria-label="Profilin"><img src="logo.webp" alt="" width="48" height="48"></button>
-  <header class="hero">
-    <div class="uzay" data-3d="hub"><img class="logo" src="logo.webp" alt="Her Gün 1 Proje logosu" width="136" height="136"></div>
-    <p class="uzay-ip" id="uzayIp" hidden>Çevirmek için sürükle, açmak için dokun</p>
+  <header class="ust">
+    <img src="logo.webp" alt="" width="44" height="44">
     <h1>Her Gün <span class="one">1</span> Proje</h1>
-    <div class="handle">@1hergunproje</div>
-    <p class="bio">Her gün sıfırdan yeni bir proje yapıp yayınlıyorum. Hepsi <strong>ücretsiz</strong>, <strong>reklamsız</strong> ve <strong>üyeliksiz</strong>. Aşağıdan ihtiyacın olanı bul, hemen kullan.</p>
-
-    <div class="log" aria-label="Proje günlüğü">
-      <div><span>Proje</span><b id="stCount">00</b></div>
-      <div><span>Son</span><b id="stLast">Gün 00</b></div>
-      <div><span>Sıradaki</span><b>Yarın</b></div>
-    </div>
-
-    <div class="ctas">
-      <a class="btn btn-gold" href="https://www.instagram.com/1hergunproje" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-        Instagram'da takip et
-      </a>
-      <button class="btn btn-line" id="shareBtn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 3v12M7 8l5-5 5 5"/></svg>
-        Paylaş
-      </button>
-    </div>
-    <div data-hg1-install></div>
+    <button class="p-kose" id="pKose" aria-label="Profilin"><img src="logo.webp" alt="" width="44" height="44"></button>
   </header>
 
-  <section class="pro" id="profil" aria-label="Profilin"></section>
+  <div class="uzay" data-3d="hub"><img class="logo" src="logo.webp" alt="Her Gün 1 Proje logosu" width="104" height="104"></div>
+  <section class="sor" id="sor" aria-live="polite"></section>
 
-  <section class="fans" aria-labelledby="fansT">
-    <div class="fans-hd">
-      <h2 id="fansT"><span class="hrt">💛</span> Destekçilerimiz</h2>
-      <div class="fans-n"><b id="fanCount">00</b>destekçi</div>
-    </div>
-    <div class="ticker"><div class="track" id="ticker" aria-hidden="true"></div><span class="sr" id="fanList" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></span></div>
-    <div class="ranks">
-      <div><h3 id="topT">👑 En iyi destekçiler</h3><ol id="topL" aria-labelledby="topT"></ol></div>
-      <div><h3 id="sonT">⚡ Son destekçiler</h3><ol id="sonL" aria-labelledby="sonT"></ol></div>
-    </div>
-    <div class="fans-cta">
-      <a class="btn btn-gold" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener" id="fanBtn">💛 Destek ol</a>
-      <small>Adın görünsün istersen @1hergunproje’ye yazman yeterli.</small>
-    </div>
-  </section>
-
-  <section class="featured" id="featured" aria-label="Öne çıkanlar" hidden>
-    <div class="eyebrow">// öne çıkanlar</div>
-    <h2>🔥 En çok ziyaret edilenler</h2>
-    <div class="kursu" id="kursu" hidden></div>
-    <ol class="podium" id="podium"></ol>
-  </section>
-
-  <section class="picks" aria-label="Önerilen siteler">
-    <div class="top">
-      <div><div class="eyebrow">// bugün şansına</div><h2>🎲 Önerilen siteler</h2></div>
-      <button class="reroll" id="reroll"><span>↻</span> Başka öner</button>
-    </div>
-    <ol class="podium" id="picks"></ol>
-  </section>
-
-  <section class="finder" aria-label="Proje bul">
-    <div class="eyebrow">// proje bulucu</div>
-    <h2>Neye ihtiyacın var?</h2>
+  <section class="finder" aria-label="Bütün projeler">
+    <h2>Bütün projeler</h2>
     <div class="search" id="searchBox">
       <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Örn: spor, İngilizce, telefon…" autocomplete="off" enterkeyhint="search" aria-label="Proje ara">
+      <input id="q" type="search" placeholder="Ara: spor, İngilizce, zombi" autocomplete="off" enterkeyhint="search" aria-label="Proje ara">
       <button class="clear" id="clearQ" aria-label="Aramayı temizle">×</button>
     </div>
-    <div class="quick" id="quick"></div>
-
     <nav class="cats" id="cats" aria-label="Kategoriler"></nav>
-    <div class="list" id="list" aria-live="polite" tabindex="0" aria-label="Projeler, yana kaydır"></div>
-    <div class="lnav" id="lnav">
-      <button id="prevB" aria-label="Önceki projeler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-      <div class="dots" id="dots" aria-hidden="true"></div>
-      <button id="nextB" aria-label="Sonraki projeler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
-    </div>
-    <p class="swipe" id="swipe">← sağa sola kaydır →</p>
+    <div class="list" id="list"></div>
+    <button class="btn btn-line tum" id="tum" hidden></button>
   </section>
 
-  <div data-hg1-note></div>
-
-  <section class="receipt">
-    <div class="mono">Fiş no · 0001</div>
-    <h2>💛 Destekçi Paketi</h2>
-    <p>Bu projeleri tek başıma yapıyorum, hepsi ücretsiz. Yanımda olmak istersen diye küçük bir paket hazırladım.</p>
-    <div class="rows">
-      <div class="row"><span>365 gün çizelgesi</span><span>A4 PDF</span></div>
-      <div class="row"><span>6 × Duvar kâğıdı</span><span>Telefon + 4K</span></div>
-      <div class="row"><span>Teşekkür afişi</span><span>A4 PDF</span></div>
-      <div class="row"><span>Yarınki proje</span><span>Ücretsiz ✓</span></div>
-    </div>
-    <a href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Destek ol →</a>
+  <section class="dst" aria-labelledby="dstT">
+    <h2 id="dstT">Destekçilerimiz</h2>
+    <div id="dstL"></div>
+    <a class="btn btn-gold" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Destekçi Paketi'ne bak</a>
+    <small>365 gün çizelgesi, 6 duvar kâğıdı ve teşekkür afişi. Adın görünsün istersen @1hergunproje’ye yazman yeterli.</small>
   </section>
 
-  <section class="dizin" aria-labelledby="dizinT">
-    <h2 id="dizinT">Tüm projeler</h2>
+  <section class="son">
+    <p>Her gün sıfırdan yeni bir proje yapıyorum. Hepsi ücretsiz, reklamsız ve üyeliksiz.</p>
+    <div class="son-b">
+      <a class="btn btn-line" href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Fikrini yaz</a>
+      <a class="btn btn-line" href="https://www.instagram.com/1hergunproje" target="_blank" rel="noopener">Takip et</a>
+      <button class="btn btn-line" id="shareBtn">Paylaş</button>
+    </div>
+    <div data-hg1-install></div>
+  </section>
+
+  <details class="dizin">
+    <summary>Rehberler ve site dizini</summary>
     <ul>
     <!-- DIZIN:start -->
     <li><a href="https://tassamet47.github.io/tam-gaz/">Tam Gaz</a> <span>Dakikada kaç kelime okuyorsun?</span> <a class="reh" href="https://tassamet47.github.io/rehber/tam-gaz/">Hızlı okuma egzersizleri: ne işe yarar, nasıl yapılır?</a></li>
@@ -587,16 +445,14 @@ html,body{overflow-x:hidden}
     <li><a href="https://tassamet47.github.io/rehber/arkadaslarla-oyunlar/">Arkadaşlarla oynanacak oyunlar: tek telefon yeter</a></li>
     <!-- DIZIN:end -->
     </ul>
-  </section>
-
-  <p class="idea">Bir fikrin mi var? <a href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Instagram'dan yaz</a>, belki yarının projesi o olur.</p>
-  <footer>KODLA · GELİŞTİR · PAYLAŞ — <span id="yr"></span></footer>
+  </details>
+  <footer>KODLA · GELİŞTİR · PAYLAŞ, <span id="yr"></span></footer>
 </main>
 <div class="store" id="store" role="dialog" aria-modal="true" aria-labelledby="stName" hidden></div>
 <div class="p-pn" id="pPn" role="dialog" aria-modal="true" aria-labelledby="pPnT" hidden></div>
 <div class="toast" id="toast" role="status"></div>
 
-<script src="projects.js?v=1800000023"></script>
+<script src="projects.js?v=1800000030"></script>
 <script src="3d.js?v=1" defer></script>
 <script>
 (function(){
@@ -607,46 +463,17 @@ html,body{overflow-x:hidden}
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const pad = n => String(n).padStart(2,"0");
   const latest = P.length ? P[0].day : 0;
-  const QUICK = ["Spor","İngilizce","Özgüven","Telefon","Odak"];
+  
 
   const hashCat = location.hash.slice(1);
   let cat = C.some(c=>c.id===hashCat) ? hashCat : "hepsi";
   let q = "";
 
-  $("stCount").textContent = pad(P.length);
-  $("stLast").textContent = "Gün " + pad(latest);
-  $("yr").textContent = new Date().getFullYear();
+    $("yr").textContent = new Date().getFullYear();
 
   const F = (window.SUPPORTERS||[]).filter(f=>f && (f.name||f.ig));
   const fanLabel = f => f.ig ? "@"+String(f.ig).replace(/^@/,"") : f.name;
-  $("fanCount").textContent = pad(F.length);
-  let seq;
-  if (F.length){
-    seq = F.map(f=>'<span class="fan"><i>♥</i> '+esc(fanLabel(f))+(f.ig&&f.name?' · '+esc(f.name):'')+'</span><span class="star">★</span>').join("");
-    $("fanList").textContent = "Destekçiler: " + F.map(f=>fanLabel(f)+(f.ig&&f.name?" ("+f.name+")":"")).join(", ");
-  } else {
-    seq = ['<span class="sad">😔 Ne yazık ki şu an hiç destekçimiz yok</span>','<span class="star">★</span>',
-           '<span class="sad">Bu liste şimdilik bomboş</span>','<span class="star">★</span>',
-           '<span class="sad">Yine de yarınki proje hazırlanıyor 🌙</span>','<span class="star">★</span>'].join("");
-    $("fanList").textContent = "Henüz destekçi yok.";
-  }
-  // sıralamalar: dolu satır = kişi, boş satır = Destekçi Paketi'ne gider
-  const seats = (id, list, empty) => {
-    const L = (list||[]).filter(f=>f && (f.name||f.ig)), n = Math.max(5, L.length), top = id==="topL";
-    $(id).innerHTML = Array.from({length:n}, (_,i) => {
-      const f = L[i], no = top && i<3 ? ["🥇","🥈","🥉"][i] : i+1;
-      return '<li class="'+(top?'p'+(i+1):'')+'"><b>'+no+'</b>'+(f ? '<span title="'+esc(fanLabel(f))+'">'+esc(fanLabel(f))+'</span>' : '<button type="button">'+empty[i]+'</button>')+'</li>';
-    }).join("");
-    $(id).classList.toggle("uzun", n>5);
-    if (n>5) $(id).tabIndex = 0;
-    $(id).onclick = e => { if (e.target.closest("button")) $("fanBtn").click(); };
-  };
-  seats("topL", window.TOP_SUPPORTERS, F.length ? ["boş","boş","boş","boş","boş"] : ["Henüz kimse yok","boş","boş","boş","boş"]);
-  seats("sonL", window.LAST_SUPPORTERS, F.length ? ["boş","boş","boş","boş","boş"] : ["Henüz kimse yok","boş","boş","boş","boş"]);
-  const reps = Math.max(1, Math.ceil(6 / Math.max(1, F.length || 3)));
-  const half = seq.repeat(reps);
-  $("ticker").innerHTML = half + half;
-  $("ticker").style.setProperty("--dur", Math.max(22, Math.round(half.replace(/<[^>]+>/g,"").length / 4)) + "s");
+  $("dstL").innerHTML = F.length ? '<ul>'+F.map(f=>'<li>'+esc(fanLabel(f))+'</li>').join("")+'</ul>' : '<p>Ne yazık ki şu an hiç destekçimiz yok. Bu projeleri tek başıma yapıyorum.</p>';
 
   const inCat = (p,id) => id==="hepsi" || p.cat===id || (id==="oyun" && p.type==="oyun");
   const count = id => P.filter(p=>inCat(p,id)).length;
@@ -666,7 +493,7 @@ html,body{overflow-x:hidden}
     return low(q).split(/\s+/).filter(Boolean).every(w => hay.includes(w));
   }
 
-  const ROWS = 4;
+  const ILK = matchMedia("(min-width:640px)").matches ? 10 : 6; let hepsi = false;
   const list = $("list");
   function app(p){
     const inner = '<img class="ic" src="'+esc(p.icon)+'" alt="" width="58" height="58" loading="lazy" draggable="false">'
@@ -679,42 +506,16 @@ html,body{overflow-x:hidden}
   function render(){
     const items = P.filter(match);
     let html;
-    if (items.length) html = items.map(app).join("");
+    const kis = !hepsi && !q && cat==="hepsi" && items.length > ILK+2;
+    if (items.length) html = (kis ? items.slice(0,ILK) : items).map(app).join("");
     else if (!q && cat==="oyun") html = '<div class="empty"><div class="big">🎮</div><h3>Oyunlar yolda!</h3><p>İlk oyun projeleri çok yakında burada. Kaçırmamak için Instagram\'dan takipte kal.</p><a class="btn btn-gold" href="https://www.instagram.com/1hergunproje" target="_blank" rel="noopener">Takip et</a></div>';
     else if (!q) html = '<div class="empty"><div class="big">🚀</div><h3>Bu kategori yakında dolacak</h3><p>Her gün yeni bir proje fırlatılıyor, takipte kal.</p></div>';
     else html = '<div class="empty"><div class="big">🔭</div><h3>Henüz bunun için bir proje yok</h3><p>“'+esc(q)+'” için bir şey bulamadım. Fikrini yaz, belki yarının projesi bu olur!</p><a class="btn btn-line" href="https://ig.me/m/1hergunproje" target="_blank" rel="noopener">Fikir gönder</a></div>';
     $("list").innerHTML = html;
-    list.style.setProperty("--rows", Math.min(ROWS, items.length) || 1);
-    list.classList.toggle("one", items.length <= ROWS);
-    list.scrollLeft = 0;
-    navDots();
-    updNav();
+    $("tum").hidden = !kis; $("tum").textContent = items.length+" projenin hepsini göster";
   }
 
-  /* ---------- kaydırmalı şerit ---------- */
-  const GAP = 14;
-  function step(){ const c = list.querySelector(".app"); return c ? c.offsetWidth + GAP : list.clientWidth; }
-  /* nokta sayısı = durulabilecek konum sayısı (ekrana sığan sütuna göre değişir) */
-  function navDots(){
-    const n = Math.max(1, Math.ceil((list.scrollWidth - list.clientWidth - 4) / step()) + 1);
-    $("dots").innerHTML = n > 1 ? "<i></i>".repeat(n) : "";
-    $("lnav").hidden = $("swipe").hidden = n < 2;
-  }
-  function updNav(){
-    const d = $("dots").querySelectorAll("i"), end = list.scrollLeft + list.clientWidth >= list.scrollWidth - 4;
-    const i = end ? d.length-1 : Math.min(d.length-1, Math.round(list.scrollLeft / step()));
-    d.forEach((x,k)=>x.classList.toggle("on", k===i));
-    $("prevB").disabled = list.scrollLeft < 4; $("nextB").disabled = end;
-  }
-  addEventListener("resize", () => { navDots(); updNav(); });
-  let navRaf = 0;
-  list.addEventListener("scroll", () => { cancelAnimationFrame(navRaf); navRaf = requestAnimationFrame(updNav); }, {passive:true});
-  $("prevB").addEventListener("click", () => list.scrollBy({left:-step(), behavior:"smooth"}));
-  $("nextB").addEventListener("click", () => list.scrollBy({left: step(), behavior:"smooth"}));
-  list.addEventListener("keydown", e => {
-    if (e.key==="ArrowRight"){ e.preventDefault(); list.scrollBy({left: step(), behavior:"smooth"}); }
-    if (e.key==="ArrowLeft"){ e.preventDefault(); list.scrollBy({left:-step(), behavior:"smooth"}); }
-  });
+  $("tum").addEventListener("click", () => { hepsi = true; render(); });
   /* masaüstü: fare tekerleği ve tutup sürükleme ile yatay kaydırma */
   function mouseScroll(el){
     el.addEventListener("wheel", e => {
@@ -734,7 +535,7 @@ html,body{overflow-x:hidden}
     addEventListener("pointerup", up); addEventListener("pointercancel", up);
     el.addEventListener("click", e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);  // sürükleme tıklama sayılmasın
   }
-  mouseScroll(list); mouseScroll($("cats"));
+  mouseScroll($("cats"));
 
   const JOKES = ["Zaten buradasın 😄","Daha fazla burada olamazsın.","Inception'a girmeyelim şimdi 🌀","Tamam tamam, seni en başa ışınlıyorum 🚀"];
   let jk = 0;
@@ -742,7 +543,7 @@ html,body{overflow-x:hidden}
   /* ---------- profil: hesap yok, her şey bu tarayıcıda (hg1profil: ad, resim, favoriler; hg1p:<site>: süre ve açılış, sitelerin ortak bloğu yazar) ---------- */
   const YILDIZ = '<path d="M12 3l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.4 6.4 20.4l1.1-6.3L2.9 9.7l6.300-.9z"/>';
   const oku = (k, y) => { try { return JSON.parse(localStorage.getItem(k)) || y; } catch(_){ return y; } };
-  const PR = Object.assign({ad:"", av:"", fav:[]}, oku("hg1profil", {}));
+  const PR = Object.assign({ad:"", av:"", fav:[], ilgi:null, oy:{}, sus:{}}, oku("hg1profil", {}));
   const prYaz = () => { try { localStorage.setItem("hg1profil", JSON.stringify(PR)); } catch(_){} };
   const favDeg = k => { const i = PR.fav.indexOf(k); i < 0 ? PR.fav.push(k) : PR.fav.splice(i, 1); prYaz(); profil(); return i < 0; };
   const prL = () => P.filter(p=>!p.self).map(p => { const k = keyOf(p), o = oku("hg1p:"+k, null); let d = null; if (!o) { try { d = Date.parse(localStorage.getItem("hg1v:"+k)); } catch(_){} } return {p, k, s:o ? o.s||0 : 0, t:o ? o.t : d||0}; }).filter(x=>x.t);
@@ -752,23 +553,27 @@ html,body{overflow-x:hidden}
   function profil(){
     const L = prL().sort((a,b)=>b.t-a.t), cok = L.filter(x=>x.s>=60).sort((a,b)=>b.s-a.s).slice(0,3), top = L.reduce((a,x)=>a+x.s,0), F2 = PR.fav.map(byKey).filter(Boolean), s = L[0];
     $("pKose").firstChild.src = avR(L);
+    if (!$("profil")) return;
+    const g = PR.ilgi, tan = g && g.alt ? [NEDEN[g.alt], g.sure ? T3[1][g.sure-1][1] : ""].filter(Boolean) : [], sev = Object.keys(PR.oy).filter(k=>PR.oy[k][0]>0 && byKey(k)).length;
     $("profil").innerHTML = '<div class="p-hd"><button class="p-av" data-p="duzen" aria-label="Adını ve resmini değiştir"><img src="'+esc(avR(L))+'" alt="" width="72" height="72"><i>'+I('<path d="M4 20l1-4L16 5l3 3L8 19z"/>')+'</i></button><div><h2>'+esc(PR.ad || "Profilin")+'</h2><p>'+(L.length ? L.length+" proje"+(top>=60 ? ", "+sureY(top) : " denedin") : "Oynadıkların burada toplanır")+'</p></div>'
       + (L.length ? '<button class="p-ic" data-p="paylas" aria-label="Profilini paylaş">'+I('<path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>')+'</button>' : '')+'</div>'
+      + '<div class="p-tan">'+tan.map(x=>'<span>'+x+'</span>').join("")+(sev ? '<span>'+sev+' projeyi sevdin</span>' : '')+'<button data-p="tani">'+(tan.length ? "Değiştir" : "Bana birkaç soru sor")+'</button></div>'
       + (s ? '<a class="p-son" href="'+esc(s.p.url)+'" target="_blank" rel="noopener" style="--c:'+s.p.color+'"><img src="'+esc(s.p.icon)+'" alt="" width="84" height="84"><span><small>'+(s.p.type==="oyun" ? "Son oynadığın" : "Son açtığın")+' · '+gunY(s.t)+'</small><b>'+esc(s.p.name)+'</b><em>Devam et</em></span></a>' : '<p class="p-yok">Bir oyun ya da site aç; döndüğünde seni burada bekler.</p>')
       + (cok.length ? '<h3>En çok oynadıkların</h3><ol class="p-cok">'+cok.map(x=>'<li><a href="'+esc(x.p.url)+'" target="_blank" rel="noopener" style="--c:'+x.p.color+'"><img src="'+esc(x.p.icon)+'" alt="" width="48" height="48"><span><b>'+esc(x.p.name)+'<small>'+sureY(x.s)+'</small></b><u><i style="width:'+Math.max(6, x.s/cok[0].s*100)+'%"></i></u></span></a></li>').join("")+'</ol>' : '')
       + '<h3>Favorilerin'+(F2.length ? '<button data-p="sec">Düzenle</button>' : '')+'</h3><div class="p-fav">'+F2.map(p=>'<a href="'+esc(p.url)+'" target="_blank" rel="noopener"><img src="'+esc(p.icon)+'" alt="" width="76" height="76">'+esc(p.name)+'</a>').join("")+(F2.length < 12 ? '<button data-p="sec"><i>+</i>Ekle</button>' : '')+'</div>';
   }
   const pPn = $("pPn"); let pTur = "", pGeri = null;
   function pAc(t){ if (pPn.hidden) pGeri = document.activeElement; pTur = t; const av = t==="duzen", L = P.filter(p=>!p.self);
+    if (t==="profil") { pPn.innerHTML = '<div><header><b id="pPnT">Profilin</b><button class="p-ic" data-p="kapat" aria-label="Kapat">'+I('<path d="M6 6l12 12M18 6L6 18"/>')+'</button></header><div class="ic2"><section class="pro" id="profil"></section></div></div>'; pPn.hidden = false; main.inert = true; document.documentElement.classList.add("lock"); profil(); pPn.querySelector("header button").focus({preventScroll:true}); return; }
     const iz = '<div class="p-sec '+(av?"av":"")+'">'+L.map(p=>{ const k = keyOf(p), a = av ? avR(prL().sort((x,y)=>y.t-x.t))===p.icon : PR.fav.includes(k); return '<button data-k2="'+k+'" class="'+(a?"on":"")+'" aria-pressed="'+a+'" aria-label="'+esc(p.name)+'"><img src="'+esc(p.icon)+'" alt="" width="80" height="80" loading="lazy">'+(av?"":esc(p.name))+'</button>'; }).join("")+'</div>';
     pPn.innerHTML = '<div><header><b id="pPnT">'+(av?"Profilini düzenle":"Favorilerini seç")+'</b><button class="p-ic" data-p="kapat" aria-label="Kapat">'+I('<path d="M6 6l12 12M18 6L6 18"/>')+'</button></header><div class="ic2">'
       + (av ? '<label for="pAd">Adın</label><input type="text" id="pAd" maxlength="18" autocomplete="off" placeholder="Takma ad da olur" value="'+esc(PR.ad)+'"><label>Resmin</label>' : '')+iz
       + (av ? '<details><summary>Başka cihaza taşı</summary><p>Profil bu tarayıcıda durur. Kodu öbür cihazda buraya yapıştır.</p><textarea id="pKod" aria-label="Profil kodu"></textarea><div class="p-iki"><button class="btn btn-line" data-p="disa">Kodu göster</button><button class="btn btn-line" data-p="ice">Koddan yükle</button></div></details>' : '')
       + '<button class="btn btn-gold" data-p="kapat">Tamam</button></div></div>';
     pPn.hidden = false; main.inert = true; document.documentElement.classList.add("lock"); pPn.querySelector("header button").focus({preventScroll:true}); }
-  function pKapat(){ if (pPn.hidden) return; const a = $("pAd"); if (a) { PR.ad = a.value.trim().slice(0,18); prYaz(); } pPn.hidden = true; main.inert = false; document.documentElement.classList.remove("lock"); profil(); if (pGeri && pGeri.isConnected) pGeri.focus({preventScroll:true}); }
+  function pKapat(){ if (pPn.hidden) return; const a = $("pAd"); if (a) { PR.ad = a.value.trim().slice(0,18); prYaz(); } if (pTur!=="profil") { profil(); sor(); return pAc("profil"); } pPn.hidden = true; main.inert = false; document.documentElement.classList.remove("lock"); profil(); if (pGeri && pGeri.isConnected) pGeri.focus({preventScroll:true}); }
   const kodY = () => btoa(unescape(encodeURIComponent(JSON.stringify({p:PR, g:Object.fromEntries(prL().map(x=>[x.k,[x.s,x.t]]))}))));
-  function kodO(t){ try { const o = JSON.parse(decodeURIComponent(escape(atob(t.trim())))); PR.ad = String(o.p.ad||"").slice(0,18); PR.av = String(o.p.av||""); PR.fav = [...new Set([...PR.fav, ...o.p.fav.map(String)])].filter(byKey); for (const k in o.g) { if (!byKey(k)) continue; const e = oku("hg1p:"+k, {s:0,n:0,t:0}); localStorage.setItem("hg1p:"+k, JSON.stringify({s:Math.max(e.s, +o.g[k][0]||0), n:e.n||1, t:Math.max(e.t, +o.g[k][1]||0)})); } prYaz(); return true; } catch(_){ return false; } }
+  function kodO(t){ try { const o = JSON.parse(decodeURIComponent(escape(atob(t.trim())))); PR.ad = String(o.p.ad||"").slice(0,18); PR.av = String(o.p.av||""); PR.fav = [...new Set([...PR.fav, ...o.p.fav.map(String)])].filter(byKey); if (o.p.ilgi && NEDEN[o.p.ilgi.alt]) PR.ilgi = {tur:turu(o.p.ilgi.alt), alt:o.p.ilgi.alt, sure:+o.p.ilgi.sure||0}; for (const k in o.p.oy||{}) if (byKey(k)) PR.oy[k] = [Math.sign(+o.p.oy[k][0]||0), +o.p.oy[k][1]||0]; for (const k in o.g) { if (!byKey(k)) continue; const e = oku("hg1p:"+k, {s:0,n:0,t:0}); localStorage.setItem("hg1p:"+k, JSON.stringify({s:Math.max(e.s, +o.g[k][0]||0), n:e.n||1, t:Math.max(e.t, +o.g[k][1]||0)})); } prYaz(); return true; } catch(_){ return false; } }
   // profil kartı: paylaşmak için resim
   async function pResim(){ const L = prL().sort((a,b)=>b.t-a.t), c = document.createElement("canvas"), x = c.getContext("2d"), al = u => new Promise(r => { const i = new Image(); if (new URL(u, location.href).origin !== location.origin) i.crossOrigin = "anonymous"; i.onload = () => r(i); i.onerror = () => r(null); i.src = u; }), kut = (i, X, Y, W, R) => { x.save(); x.beginPath(); x.roundRect(X,Y,W,W,R); x.clip(); if (i) x.drawImage(i,X,Y,W,W); x.restore(); }, yz = (t, X, Y, f, r, a) => { x.font = f; x.fillStyle = r; x.textAlign = a||"left"; x.fillText(t, X, Y); };
     await document.fonts.ready; const cok = L.filter(q=>q.s>=60).sort((a,b)=>b.s-a.s).slice(0,3), F2 = PR.fav.map(byKey).filter(Boolean).slice(0,4), B = '"Bricolage Grotesque",sans-serif', S = '"Space Grotesk",sans-serif', cL = cok.length ? cok : L.slice(0,3); c.width = 1080; c.height = 590 + cL.length*170 + (F2.length ? 360 : 0) + 60;
@@ -782,14 +587,95 @@ html,body{overflow-x:hidden}
     if (k && pTur==="duzen"){ PR.av = k.dataset.k2; prYaz(); pPn.querySelectorAll(".on").forEach(x=>{x.classList.remove("on");x.setAttribute("aria-pressed",false)}); k.classList.add("on"); k.setAttribute("aria-pressed",true); return; }
     if (k){ const a = favDeg(k.dataset.k2); k.classList.toggle("on", a); k.setAttribute("aria-pressed", a); return; }
     if (!b) return; const t = b.dataset.p;
-    if (t==="duzen" || t==="sec") pAc(t); else if (t==="kapat") pKapat(); else if (t==="disa"){ const a = $("pAd"); PR.ad = a.value.trim().slice(0,18); prYaz(); $("pKod").value = kodY(); $("pKod").select(); if (navigator.clipboard) navigator.clipboard.writeText($("pKod").value).then(()=>toast("Kod kopyalandı")).catch(()=>{}); }
+    if (t==="duzen" || t==="sec") pAc(t); else if (t==="tani") { pKapat(); adim = 0; git("soru"); $("sor").scrollIntoView({block:"center"}); } else if (t==="kapat") pKapat(); else if (t==="disa"){ const a = $("pAd"); PR.ad = a.value.trim().slice(0,18); prYaz(); $("pKod").value = kodY(); $("pKod").select(); if (navigator.clipboard) navigator.clipboard.writeText($("pKod").value).then(()=>toast("Kod kopyalandı")).catch(()=>{}); }
     else if (t==="ice"){ const iyi = kodO($("pKod").value); toast(iyi ? "Profil yüklendi" : "Bu kod okunamadı"); if (iyi) { $("pAd").value = PR.ad; pKapat(); } }
     else if (t==="paylas"){ b.disabled = true; const f = await pResim(); b.disabled = false; HG1X.share({ heading:"Profilini paylaş", title:"Profilim", text:"Her Gün 1 Proje'de oynadıklarım", url:location.origin+location.pathname, file:f }); }
   });
   document.addEventListener("keydown", e => { if (e.key==="Escape") pKapat(); });
-  $("pKose").addEventListener("click", () => $("profil").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
-  document.addEventListener("visibilitychange", () => { if (!document.hidden && pPn.hidden) profil(); });
-  addEventListener("storage", e => { if (pPn.hidden && /^hg1p:/.test(e.key||"")) profil(); });
+  $("pKose").addEventListener("click", () => pAc("profil"));
+  document.addEventListener("visibilitychange", () => { if (document.hidden) return; profil(); if (durum==="oneri" && bekleyen()) { durum = ""; sor(); } });
+  addEventListener("storage", e => { if (/^hg1p:/.test(e.key||"")) profil(); });
+
+  /* ---------- karşılama: soru sorar, cevaba göre tek proje önerir. Cevaplar PR.ilgi'de, puanlar PR.oy'da; yalnız bu tarayıcıda durur ---------- */
+  const T1 = [["oyun","Oyun oynamak","kus-oyunu"],["gelis","Kendimi geliştirmek","acik-algi"],["is","Bir işimi halletmek","makas"],["sans","Beni şaşırt","slime-atolyesi"]];
+  const T2 = {
+    oyun:["Nasıl bir oyun olsun?",[["sakin","Sakin, kafa dağıtan","yilan-oyunu"],["hizli","Hızlı, heyecanlı","zombi-oyunu"],["akil","Düşündüren","son-sefer"],["kur","Kurup büyüttüğüm","dilim-dilim"],["dost","Arkadaşımla oynadığım","tersten-soyle"],["yarat","Bir şey yarattığım","kup-kup"]]],
+    gelis:["Neyi geliştirmek istersin?",[["zihin","Dikkatimi, zihnimi","acik-algi"],["beden","Bedenimi, uykumu","formda"],["duygu","Kaygımı, özgüvenimi","sosyal-cesaret"],["ogren","Bilgimi, dilimi","lokma"]]],
+    is:["Hangi iş?",[["video","Video düzenlemek","makas"],["para","Paramı takip etmek","ay-sonu"],["liste","Yapılacakları toparlamak","tikle"],["surpriz","Birine sürpriz yapmak","susle"]]]
+  };
+  const T3 = ["Ne kadar vaktin var?",[[1,"2-3 dakika"],[2,"10 dakika kadar"],[3,"Acelem yok"]]];
+  const NEDEN = {sakin:"Sakin bir oyun",hizli:"Hızlı bir oyun",akil:"Düşündüren bir oyun",kur:"Kurup büyüttüğün bir oyun",dost:"Arkadaşınla oynanan bir oyun",yarat:"Bir şey yarattığın bir oyun",zihin:"Zihnini çalıştırmak",beden:"Bedenine iyi bakmak",duygu:"Kendini daha rahat hissetmek",ogren:"Yeni şey öğrenmek",video:"Video düzenlemek",para:"Paranı takip etmek",liste:"İşlerini toparlamak",surpriz:"Birine sürpriz yapmak"};
+  const BUL = window.BUL || {}, turu = k => Object.keys(T2).find(t => T2[t][1].some(x=>x[0]===k));
+  const bilgi = p => BUL[keyOf(p)] || {k:[p.type==="oyun"?"hizli":p.cat==="saglik"?"beden":p.cat==="egitim"?"ogren":p.type==="arac"?"liste":"zihin"], s:2};
+  const denedi = k => { try { return !!(localStorage.getItem("hg1p:"+k) || localStorage.getItem("hg1v:"+k)); } catch(_){ return false; } };
+  let durum = "", adim = 0, gecici = {}, oneri = null, gorulen = [], hikaye = null;
+  function sec(){   // en uygun tek proje: istek > süre > denenmemiş olması > benzerini sevmiş olması
+    const g = PR.ilgi, L = P.filter(p=>!p.self).map(p => { const k = keyOf(p), b = bilgi(p); let n = Math.random()*1.5;
+      if (g && g.alt) { if (b.k[0]===g.alt) n += 12; else if (b.k.includes(g.alt)) n += 10; else if (b.k.some(x=>turu(x)===g.tur)) n += 4; }
+      if (g && g.sure) n -= Math.abs(b.s-g.sure)*2.5;
+      if (!denedi(k)) n += 3;
+      for (const o in PR.oy) { const q = byKey(o); if (q && o!==k && bilgi(q).k.some(x=>b.k.includes(x))) n += PR.oy[o][0]*.8; }
+      if (PR.oy[k] && PR.oy[k][0] < 0) n -= 20;
+      if (gorulen.includes(k)) n -= 40;
+      return {p,n}; }).sort((a,b)=>b.n-a.n);
+    if (gorulen.length >= L.length-1) gorulen = [];
+    oneri = L[0].p; gorulen.push(keyOf(oneri));
+  }
+  function neden(p){ const g = PR.ilgi, b = bilgi(p); return g && g.alt && b.k.includes(g.alt) ? NEDEN[g.alt]+" istedin" : denedi(keyOf(p)) ? "Yeniden bakmak istersin belki" : "Bunu henüz denemedin"; }
+  const ikon = k => { const p = byKey(k); return p ? p.icon : "logo.webp"; };
+  // denediği ama hakkında bir şey söylemediği son proje (en az 45 sn kalmış, son 14 gün)
+  const bekleyen = () => prL().filter(x => x.s >= 45 && Date.now()-x.t < 12096e5 && !PR.oy[x.k] && !(PR.sus[x.k] > x.t-6e4)).sort((a,b)=>b.t-a.t)[0];
+  const secenek = (L, c) => '<div class="s-iz '+(c||"")+'">'+L.map(x => '<button data-s="'+x[0]+'">'+(x[2] ? '<img src="'+esc(ikon(x[2]))+'" alt="" width="44" height="44">' : '')+'<span>'+x[1]+'</span></button>').join("")+'</div>';
+  const geriB = '<button class="s-alt" data-sg="geri">Geri</button>';
+  function sor(){
+    const el = $("sor"), ad = PR.ad ? ", "+esc(PR.ad) : "";
+    if (!durum) { hikaye = bekleyen(); durum = hikaye ? "nasil" : PR.ilgi ? "oneri" : "soru"; adim = 0; if (durum==="oneri" && !oneri) sec(); }
+    let h = "";
+    if (durum==="soru") {
+      if (!adim) h = '<h2>'+(PR.ad ? "Merhaba"+ad+". " : "")+'Bugün ne arıyorsun?</h2>'+secenek(T1)+(PR.ilgi ? geriB : '<p class="s-not">Üç dokunuşta sana uygun olanı bulayım.</p>');
+      else if (adim===1) h = '<h2>'+T2[gecici.tur][0]+'</h2>'+secenek(T2[gecici.tur][1])+geriB;
+      else h = '<h2>'+T3[0]+'</h2>'+secenek(T3[1],"tek")+geriB;
+    } else if (durum==="oneri") {
+      const p = oneri, k = keyOf(p), son = prL().sort((a,b)=>b.t-a.t).find(x=>x.k!==k);
+      h = '<h2>'+(PR.ad ? "Merhaba"+ad+". " : "")+'Bugün bunu dene</h2><div class="s-kart" style="--c:'+p.color+'"><a class="s-ust" href="#app-'+k+'" data-app="'+k+'"><img src="'+esc(p.icon)+'" alt="" width="92" height="92"><span><small>'+neden(p)+'</small><b>'+esc(p.name)+'</b><i>'+esc(p.time)+'</i></span></a><p>'+esc(p.hook)+'</p><a class="btn btn-gold" href="'+esc(p.url)+'" target="_blank" rel="noopener">'+(p.type==="oyun"?"Hemen oyna":"Hemen aç")+'</a></div>'
+        + '<div class="s-iki"><button class="s-alt" data-sg="baska">Başka öner</button><button class="s-alt" data-sg="bastan">Başka bir şey arıyorum</button></div>'
+        + (!PR.ad && PR.ilgi ? '<form class="s-ad" id="sAd"><label for="sAdI">Bir dahaki sefere seni tanıyayım</label><div><input id="sAdI" type="text" maxlength="18" autocomplete="nickname" placeholder="Adın ya da takma adın"><button class="btn btn-line">Kaydet</button></div><small>Üyelik yok. Yalnız bu telefonda durur.</small></form>'
+          : son ? '<a class="s-son" href="'+esc(son.p.url)+'" target="_blank" rel="noopener"><img src="'+esc(son.p.icon)+'" alt="" width="40" height="40"><span>Kaldığın yer: <b>'+esc(son.p.name)+'</b></span><em>Devam et</em></a>' : '');
+    } else if (durum==="nasil") {
+      h = '<img class="s-im" src="'+esc(hikaye.p.icon)+'" alt="" width="76" height="76"><h2>'+esc(hikaye.p.name)+' nasıldı?</h2>'+secenek([["1","Sevdim"],["0","Fena değil"],["-1","Sevmedim"]],"uc")+'<button class="s-alt" data-sg="sus">Şimdi değil</button>';
+    } else if (durum==="yaz") {
+      const o = PR.oy[hikaye.k][0];
+      h = '<img class="s-im" src="'+esc(hikaye.p.icon)+'" alt="" width="76" height="76"><h2>'+(o>0 ? "Buna sevindim" : "Söylediğin iyi oldu")+'</h2><label class="s-lb" for="sYaz">'+(o>0 ? "Ne eklense daha çok severdin?" : "Neyi değiştirelim?")+'</label><textarea id="sYaz" rows="3" maxlength="400" placeholder="Bir cümle yeter"></textarea><button class="btn btn-gold gen" data-sg="gonder">Instagram\'dan gönder</button><p class="s-not">Mesajın kopyalanır, Instagram açılınca yapıştırman yeterli.</p><button class="s-alt" data-sg="gec">Yazmadan geç</button>';
+    } else if (durum==="destek") {
+      h = '<h2>Teşekkür ederim'+ad+'</h2><p class="s-uz">Bu projeleri tek başıma yapıyorum, hepsi ücretsiz. '+(F.length ? "Şu ana kadar "+F.length+" destekçimiz var." : "Ne yazık ki şu an hiç destekçimiz yok.")+' İstersen küçük bir paket hazırladım.</p><a class="btn btn-gold gen" href="https://www.shopier.com/TheGELISIM/54128400" target="_blank" rel="noopener">Pakete bak</a><button class="s-alt" data-sg="gec">Bana yeni bir şey öner</button>';
+    }
+    el.innerHTML = '<div class="s-ic">'+h+'</div>';
+  }
+  const git = d => { durum = d; if (d==="oneri") sec(); sor(); };
+  function kopya(t){ const a = document.createElement("textarea"); a.value = t; a.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(a); a.select(); let ok = false; try { ok = document.execCommand("copy"); } catch(_){} a.remove(); return ok; }
+  const yazBitti = () => { const o = PR.oy[hikaye.k][0]; if (o > 0 && Date.now()-(PR.des||0) > 6048e5) { PR.des = Date.now(); prYaz(); git("destek"); } else git(PR.ilgi ? "oneri" : "soru"); };
+  $("sor").addEventListener("click", e => {
+    const b = e.target.closest("[data-s]"), g = e.target.closest("[data-sg]");
+    if (b && durum==="nasil") { PR.oy[hikaye.k] = [+b.dataset.s, Date.now()]; prYaz(); git("yaz"); }
+    else if (b) {
+      const v = b.dataset.s;
+      if (!adim) { gecici = {tur:v}; if (v==="sans") { PR.ilgi = PR.ilgi || {tur:"sans"}; const y = PR.ilgi; PR.ilgi = {tur:"sans"}; prYaz(); gorulen = []; git("oneri"); if (y.alt) { PR.ilgi = y; prYaz(); } return; } adim = 1; }
+      else if (adim===1) { gecici.alt = v; if (gecici.tur==="is") return bitti(); adim = 2; }
+      else { gecici.sure = +v; return bitti(); }
+      sor();
+    }
+    else if (g) { const v = g.dataset.sg;
+      if (v==="baska") git("oneri");
+      else if (v==="bastan") { adim = 0; git("soru"); }
+      else if (v==="geri") { if (adim) { adim--; sor(); } else { durum = "oneri"; if (!oneri) sec(); sor(); } }
+      else if (v==="sus") { PR.sus[hikaye.k] = Date.now(); prYaz(); durum = ""; sor(); }
+      else if (v==="gonder") { const t = $("sYaz").value.trim(), o = PR.oy[hikaye.k][0], ok = kopya("Merhaba! "+hikaye.p.name+" projesini denedim, "+(o>0?"sevdim":o<0?"pek sevmedim":"fena değil")+"."+(t ? " "+t : "")); window.open("https://ig.me/m/1hergunproje","_blank","noopener"); toast(ok ? "Mesajın kopyalandı" : "Instagram açıldı"); yazBitti(); }
+      else if (v==="gec") durum==="yaz" ? yazBitti() : git(PR.ilgi ? "oneri" : "soru");
+    }
+  });
+  function bitti(){ PR.ilgi = gecici; prYaz(); gorulen = []; git("oneri"); }
+  $("sor").addEventListener("submit", e => { e.preventDefault(); const v = $("sAdI").value.trim().slice(0,18); if (!v) return $("sAdI").focus(); PR.ad = v; prYaz(); sor(); toast("Memnun oldum, "+v); });
+
 
   /* ---------- mağaza sayfası ---------- */
   const store = $("store"), main = document.querySelector("main");
@@ -846,25 +732,6 @@ html,body{overflow-x:hidden}
     if (b.dataset.st==="self"){ b.classList.remove("wob"); void b.offsetWidth; b.classList.add("wob"); toast(JOKES[jk++ % JOKES.length]); }
   });
 
-  /* ---------- önerilen siteler: her açılışta rastgele 3 ---------- */
-  function renderPicks(){
-    const pool = P.filter(p=>!p.self);
-    for (let i=pool.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [pool[i],pool[j]]=[pool[j],pool[i]]; }
-    $("picks").innerHTML = pool.slice(0,3).map((p,i)=>
-      '<li><a class="pod" href="'+esc(p.url)+'" target="_blank" rel="noopener" style="--c:'+p.color+';animation-delay:'+(i*70)+'ms">'
-      + '<img class="ic" src="'+esc(p.icon)+'" alt="" width="42" height="42" loading="lazy">'
-      + '<span class="tx"><span class="nm" style="display:block">'+esc(p.name)+'</span><span class="hk" style="display:block">'+esc(p.hook)+'</span></span>'
-      + '<svg class="go-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
-      + '</a></li>').join("");
-  }
-  $("reroll").addEventListener("click", () => { const b=$("reroll"); b.classList.remove("spin"); void b.offsetWidth; b.classList.add("spin"); renderPicks(); });
-
-  $("quick").innerHTML = QUICK.map(t=>'<button data-q="'+esc(t)+'">'+esc(t)+'</button>').join("");
-  $("quick").addEventListener("click", e => {
-    const b = e.target.closest("button"); if(!b) return;
-    $("q").value = b.dataset.q; onInput();
-  });
-
   $("cats").addEventListener("click", e => {
     const b = e.target.closest(".cat"); if(!b) return;
     cat = b.dataset.id;
@@ -913,32 +780,15 @@ html,body{overflow-x:hidden}
     try { sessionStorage.setItem("featured", JSON.stringify({t:Date.now(), v})); } catch(_){}
     return v;
   }
-  async function renderFeatured(){
-    const v = await loadCounts();
-    const top = P.filter(p=>!p.self).map(p=>({p, n:v[keyOf(p)]||0})).filter(x=>x.n>0)
-                 .sort((a,b)=>b.n-a.n || b.p.day-a.p.day).slice(0,3);
-    if (!top.length) return;
-    $("podium").innerHTML = top.map((x,i)=>{
-      const p = x.p;
-      return '<li><a class="pod" href="'+esc(p.url)+'" data-k="'+keyOf(p)+'" target="_blank" rel="noopener" style="--c:'+p.color+';animation-delay:'+(i*70)+'ms">'
-        + '<span class="rk">'+(i+1)+'</span>'
-        + '<img class="ic" src="'+esc(p.icon)+'" alt="" width="42" height="42" loading="lazy">'
-        + '<span class="tx"><span class="nm" style="display:block">'+esc(p.name)+'</span><span class="hk" style="display:block">'+esc(p.hook)+'</span></span>'
-        + '<span class="vc"><b>'+x.n.toLocaleString("tr")+'</b>ziyaret</span>'
-        + '</a></li>';
-    }).join("");
-    $("featured").hidden = false;
-    if (top.length === 3) { const k = $("kursu"); k.dataset.p = JSON.stringify(top.map(x=>({i:x.p.icon, c:x.p.color, u:x.p.url}))); k.dataset["3d"] = "podyum"; k.hidden = false; k.style.display = "block"; if (window.HG3D) HG3D.mount(); }
-  }
-
-  profil(); renderCats(); render(); renderPicks(); renderFeatured();
+  profil(); renderCats(); render(); sor();
   { const p = hashApp(); if (p) showApp(p); }
 
   /* ---------- açılış animasyonu ---------- */
   (function intro(){
     const el = $("intro");
     if (!el) return;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { el.remove(); return; }
+    let gor = false; try { gor = !!sessionStorage.getItem("hg1gir"); sessionStorage.setItem("hg1gir","1"); } catch(_){}
+    if (gor || matchMedia("(prefers-reduced-motion: reduce)").matches) { el.remove(); return; }
     const timers = [];
     const later = (f,ms) => timers.push(setTimeout(f,ms));
     let done = false;
@@ -960,11 +810,11 @@ html,body{overflow-x:hidden}
   })();
   /* ---------- 3D: sahnede kutuya dokununca projenin sayfası açılır; masaüstünde kartlar imlece doğru eğilir ---------- */
   addEventListener("hg3d:proje", e => { const p = P.find(x=>x.url===e.detail); if (!p) return; history.pushState({app:1}, "", "#app-"+keyOf(p)); showApp(p); });
-  { const u = document.querySelector(".uzay"), iv = setInterval(() => { const c = u.querySelector("canvas"); if (c && c.style.opacity === "1") { u.classList.add("hazir"); $("uzayIp").hidden = false; clearInterval(iv); } }, 200); setTimeout(() => clearInterval(iv), 15000); }
+  { const u = document.querySelector(".uzay"), iv = setInterval(() => { const c = u.querySelector("canvas"); if (c && c.style.opacity === "1") { u.classList.add("hazir"); clearInterval(iv); } }, 200); setTimeout(() => clearInterval(iv), 15000); }
   if (matchMedia("(hover:hover) and (prefers-reduced-motion:no-preference)").matches) {
     let on = null;
     document.addEventListener("pointermove", e => {
-      const k = e.target.closest && e.target.closest(".pod");
+      const k = e.target.closest && e.target.closest(".s-kart");
       if (on && on !== k) { on.style.transform = ""; on = null; }
       if (!k) return; on = k; k.classList.add("egim"); const r = k.getBoundingClientRect();
       k.style.transform = "perspective(700px) rotateX("+((.5-(e.clientY-r.top)/r.height)*9).toFixed(1)+"deg) rotateY("+(((e.clientX-r.left)/r.width-.5)*9).toFixed(1)+"deg) translateZ(8px)";

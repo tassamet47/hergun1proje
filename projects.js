@@ -20,6 +20,49 @@ window.CATEGORIES = [
   { id: "oyun",     name: "Oyunlar",         icon: "🎮" }
 ];
 
+/* karşılama sorusunun eşleşmeleri: k = ne aradığına uyar (ilki en uygun), s = süre (1: 2-3 dk, 2: 10 dk, 3: uzun). Yeni projede buraya da satır ekle.
+   k: sakin hizli akil kur dost yarat | zihin beden duygu ogren | video para liste surpriz */
+window.BUL = {
+  "tam-gaz": {k:["ogren", "zihin"], s:2},
+  "kus-oyunu": {k:["sakin", "hizli"], s:1},
+  "maden-treni": {k:["kur"], s:2},
+  "dalis-oyunu": {k:["hizli"], s:1},
+  "zombi-oyunu": {k:["hizli"], s:2},
+  "keskin-nisanci-oyunu": {k:["hizli"], s:1},
+  "merdiven-oyunu": {k:["hizli"], s:1},
+  "yilan-oyunu": {k:["sakin"], s:1},
+  "son-sefer": {k:["akil", "sakin"], s:1},
+  "dilim-dilim": {k:["kur"], s:3},
+  "kunduz-koprusu": {k:["hizli"], s:1},
+  "tamu-kapisi": {k:["kur"], s:3},
+  "dipsiz": {k:["hizli"], s:1},
+  "yil-fisim": {k:["surpriz"], s:1},
+  "susle": {k:["surpriz"], s:1},
+  "ezbere": {k:["ogren"], s:2},
+  "tikle": {k:["liste"], s:1},
+  "makas": {k:["video"], s:2},
+  "ay-sonu": {k:["para"], s:1},
+  "uykuya-dal": {k:["beden", "duygu"], s:3},
+  "kazan-kepce": {k:["hizli", "kur"], s:2},
+  "kutsal-diyar": {k:["kur", "sakin"], s:3},
+  "kose-donmece": {k:["kur"], s:3},
+  "kafa-hizasi": {k:["hizli"], s:2},
+  "acik-algi": {k:["zihin"], s:2},
+  "kup-kup": {k:["yarat"], s:2},
+  "tersten-soyle": {k:["dost"], s:1},
+  "anda-kal": {k:["duygu"], s:1},
+  "tikir-tikir": {k:["dost", "yarat"], s:1},
+  "seken-nota": {k:["yarat", "sakin"], s:1},
+  "slime-atolyesi": {k:["yarat", "sakin"], s:1},
+  "tek-cizgi-kelime": {k:["yarat", "akil"], s:1},
+  "kelime-zinciri": {k:["akil"], s:1},
+  "zaman-algisi-oyunu": {k:["dost", "akil"], s:1},
+  "formda": {k:["beden"], s:2},
+  "lokma": {k:["ogren"], s:1},
+  "sosyal-cesaret": {k:["duygu"], s:1},
+  "dijital-detoks": {k:["zihin", "duygu"], s:1}
+};
+
 window.PROJECTS = [
   {
     day: 39,
