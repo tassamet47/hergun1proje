@@ -22,6 +22,20 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
+    day: 39,
+    name: "Tam Gaz",
+    type: "site",
+    cat: "egitim",
+    url: "https://tassamet47.github.io/tam-gaz/",
+    icon: "https://tassamet47.github.io/tam-gaz/icon-192.png",
+    color: "#0A6348",
+    hook: "Dakikada kaç kelime okuyorsun?",
+    desc: "Kelimeler yol levhasında aksın, sen ortadaki sarıya bak. Tek kelime, üç kelime ya da cümle cümle oku; kendi metnini yapıştır ya da hazır yazılardan seç. Soruları bildikçe hızın artar, Edirne'den Kars'a yol alırsın.",
+    time: "Günde 5 dk",
+    tags: ["Hızlı okuma", "Odak", "Anlama"],
+    keywords: "tam gaz hızlı okuma egzersizleri hızlı okuma metinleri hızlı okuma testi hızlı okuma teknikleri dakikada kaç kelime okuyorum okuma hızı ölçme anlayarak okuma göz egzersizi schulte tablosu odaklanma kitap okuma sınav paragraf lgs yks ücretsiz"
+  },
+  {
     day: 38,
     name: "Mavi Kanat",
     type: "oyun",
