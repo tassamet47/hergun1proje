@@ -23,6 +23,7 @@ window.CATEGORIES = [
 /* karşılama sorusunun eşleşmeleri: k = ne aradığına uyar (ilki en uygun), s = süre (1: 2-3 dk, 2: 10 dk, 3: uzun). Yeni projede buraya da satır ekle.
    k: sakin hizli akil kur dost yarat | zihin beden duygu ogren | video para liste surpriz */
 window.BUL = {
+  "bukalemun": {k:["hizli", "akil"], s:1},
   "yemezler": {k:["zihin", "akil"], s:1},
   "super-xox": {k:["akil", "dost"], s:2},
   "tam-gaz": {k:["ogren", "zihin"], s:2},
@@ -66,6 +67,20 @@ window.BUL = {
 };
 
 window.PROJECTS = [
+  {
+    day: 42,
+    name: "Bukalemun",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/bukalemun/",
+    icon: "https://tassamet47.github.io/bukalemun/icon-192.png",
+    color: "#1B5BE0",
+    hook: "MAVİ yazıyor ama rengi kırmızı.",
+    desc: "Yazıyı okuma, rengine bas. Her doğruda hızlanır, bir yanlışta biter. Bukalemun seni şaşırtmak için renk değiştirir. Arkadaşına gönder, ona da aynı kelimeler gelsin.",
+    time: "1 dk",
+    tags: ["Renk oyunu", "Dikkat", "Refleks"],
+    keywords: "bukalemun renk oyunu stroop testi yazı renk oyunu dikkat oyunu refleks oyunu zeka oyunu renkleri söyle beyin oyunu hızlı oyun ücretsiz"
+  },
   {
     day: 41,
     name: "Yemezler",
