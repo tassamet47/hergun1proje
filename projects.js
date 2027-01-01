@@ -23,6 +23,7 @@ window.CATEGORIES = [
 /* karşılama sorusunun eşleşmeleri: k = ne aradığına uyar (ilki en uygun), s = süre (1: 2-3 dk, 2: 10 dk, 3: uzun). Yeni projede buraya da satır ekle.
    k: sakin hizli akil kur dost yarat | zihin beden duygu ogren | video para liste surpriz */
 window.BUL = {
+  "sarmasik": {k:["dost", "surpriz"], s:3},
   "koca-balik": {k:["kur", "sakin"], s:3},
   "eldiven": {k:["antren"], s:3},
   "bukalemun": {k:["hizli", "akil"], s:1},
@@ -69,6 +70,20 @@ window.BUL = {
 };
 
 window.PROJECTS = [
+  {
+    day: 45,
+    name: "Sarmaşık",
+    type: "oyun",
+    cat: "oyun",
+    url: "https://tassamet47.github.io/sarmasik/",
+    icon: "https://tassamet47.github.io/sarmasik/icon-192.png",
+    color: "#50652F",
+    hook: "Arkadaşlarınla kaç gün hayatta kalırsın?",
+    desc: "Şehirleri sarmaşık almış, içinde yaşayanları da. Sonsuz haritada eşya topla, üs kur, sarı kurdelelerin peşinden git. Link gönder, arkadaşların yanına gelsin. Bilgisayarda oynanır.",
+    time: "Uzun",
+    tags: ["Hayatta kalma", "Birlikte", "3D"],
+    keywords: "sarmaşık hayatta kalma oyunu co-op arkadaşlarla oynanan oyun zombi oyunu survival üs kurma açık dünya birlikte oyun online ücretsiz bilgisayar pc 3d hikaye"
+  },
   {
     day: 44,
     name: "Koca Balık",
