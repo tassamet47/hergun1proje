@@ -24,24 +24,24 @@ window.CATEGORIES = [
    k: sakin hizli akil kur dost yarat | zihin beden duygu ogren | video para liste surpriz */
 window.BUL = {
   "sarmasik": {k:["dost", "surpriz"], s:3},
-  "koca-balik": {k:["kur", "sakin"], s:3},
+  "koca-balik": {k:["kur", "sakin", "dost"], s:3},
   "eldiven": {k:["antren"], s:3},
-  "bukalemun": {k:["hizli", "akil"], s:1},
+  "bukalemun": {k:["hizli", "akil", "dost"], s:1},
   "yemezler": {k:["zihin", "akil"], s:1},
   "super-xox": {k:["akil", "dost"], s:2},
   "tam-gaz": {k:["ogren", "zihin"], s:2},
   "kus-oyunu": {k:["sakin", "hizli"], s:1},
   "maden-treni": {k:["kur"], s:2},
   "dalis-oyunu": {k:["hizli"], s:1},
-  "zombi-oyunu": {k:["hizli"], s:2},
-  "keskin-nisanci-oyunu": {k:["hizli"], s:1},
-  "merdiven-oyunu": {k:["hizli"], s:1},
-  "yilan-oyunu": {k:["sakin"], s:1},
+  "zombi-oyunu": {k:["hizli", "dost"], s:2},
+  "keskin-nisanci-oyunu": {k:["hizli", "dost"], s:1},
+  "merdiven-oyunu": {k:["hizli", "dost"], s:1},
+  "yilan-oyunu": {k:["sakin", "dost"], s:1},
   "son-sefer": {k:["akil", "sakin"], s:1},
-  "dilim-dilim": {k:["kur"], s:3},
-  "kunduz-koprusu": {k:["hizli"], s:1},
+  "dilim-dilim": {k:["kur", "dost"], s:3},
+  "kunduz-koprusu": {k:["hizli", "dost"], s:1},
   "tamu-kapisi": {k:["kur"], s:3},
-  "dipsiz": {k:["hizli"], s:1},
+  "dipsiz": {k:["hizli", "dost"], s:1},
   "yil-fisim": {k:["surpriz"], s:1},
   "susle": {k:["surpriz"], s:1},
   "ezbere": {k:["ogren"], s:2},
@@ -60,8 +60,8 @@ window.BUL = {
   "tikir-tikir": {k:["dost", "yarat"], s:1},
   "seken-nota": {k:["yarat", "sakin"], s:1},
   "slime-atolyesi": {k:["yarat", "sakin"], s:1},
-  "tek-cizgi-kelime": {k:["yarat", "akil"], s:1},
-  "kelime-zinciri": {k:["akil"], s:1},
+  "tek-cizgi-kelime": {k:["yarat", "akil", "dost"], s:1},
+  "kelime-zinciri": {k:["akil", "dost"], s:1},
   "zaman-algisi-oyunu": {k:["dost", "akil"], s:1},
   "formda": {k:["beden"], s:2},
   "lokma": {k:["ogren"], s:1},
@@ -96,7 +96,7 @@ window.PROJECTS = [
     desc: "Dev balığı halatla karaya çek, lazer doğrasın, dilimleri sırtına yığıp penguenlere sat. Vincin güçlendikçe daha irileri gelir. En dipte Koca Reis bekliyor.",
     time: "20 dk",
     tags: ["Balık", "İşletme", "3D"],
-    keywords: "koca balık balık tutma oyunu balık oyunu balık kesme oyunu balık satma oyunu işletme oyunu dükkan oyunu vinç oyunu reklamdaki oyun kutup ayısı penguen 3d oyun ücretsiz"
+    keywords: "koca balık balık tutma oyunu balık oyunu balık kesme oyunu balık satma oyunu işletme oyunu dükkan oyunu vinç oyunu reklamdaki oyun kutup ayısı penguen 3d oyun ücretsiz arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 43,
@@ -124,7 +124,7 @@ window.PROJECTS = [
     desc: "Yazıyı okuma, rengine bas. Her doğruda hızlanır, bir yanlışta biter. Bukalemun seni şaşırtmak için renk değiştirir. Arkadaşına gönder, ona da aynı kelimeler gelsin.",
     time: "1 dk",
     tags: ["Renk oyunu", "Dikkat", "Refleks"],
-    keywords: "bukalemun renk oyunu stroop testi yazı renk oyunu dikkat oyunu refleks oyunu zeka oyunu renkleri söyle beyin oyunu hızlı oyun ücretsiz"
+    keywords: "bukalemun renk oyunu stroop testi yazı renk oyunu dikkat oyunu refleks oyunu zeka oyunu renkleri söyle beyin oyunu hızlı oyun ücretsiz arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 41,
@@ -152,7 +152,7 @@ window.PROJECTS = [
     desc: "Dokuz küçük XOX tahtası, bir büyük oyun. On rakibi sırayla yen, kaybedersen maçın döndüğü yerden yeniden dene. Aynı telefonda iki kişi de oynanır, her gün yeni bir soru var.",
     time: "5-10 dk",
     tags: ["XOX", "Strateji", "2 kişilik"],
-    keywords: "süper xox oyunu büyük xox oyna 2 kişilik xox zor xox bilgisayara karşı ultimate tic tac toe dokuz tahtalı xox zeka oyunu strateji tek telefonda iki kişilik oyun ücretsiz"
+    keywords: "süper xox oyunu büyük xox oyna 2 kişilik xox zor xox bilgisayara karşı ultimate tic tac toe dokuz tahtalı xox zeka oyunu strateji tek telefonda iki kişilik oyun ücretsiz arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 39,
@@ -222,7 +222,7 @@ window.PROJECTS = [
     desc: "Canın suyun boyu: yara aldıkça boğazına çıkar, zombi devirdikçe iner. Dalgayı temizle, deniz çekilsin, dipteki üç hazineden birini kap. Onuncu dalgada patron var.",
     time: "Bölüm 4-5 dk",
     tags: ["Zombi", "3D", "Hayatta kalma"],
-    keywords: "diz boyu zombi oyunu zombi oyunu oyna zombi vurma oyunu zombi oyunları zombi silah oyunu zombi hayatta kalma oyunu dalga dalga zombi taramalı silah oyunu fps oyunu 3d zombi ücretsiz tarayıcı oyunu indirmeden reklamsız mobil"
+    keywords: "diz boyu zombi oyunu zombi oyunu oyna zombi vurma oyunu zombi oyunları zombi silah oyunu zombi hayatta kalma oyunu dalga dalga zombi taramalı silah oyunu fps oyunu 3d zombi ücretsiz tarayıcı oyunu indirmeden reklamsız mobil arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 34,
@@ -236,7 +236,7 @@ window.PROJECTS = [
     desc: "Vurursan mermi eline döner. Iskalarsan düştüğü yerde kalır: ya koşup alırsın ya da birini bıçaklarsın. 7 rakip, limandan Ay Üssü'ne altı arena var.",
     time: "Maç başına 2 dk",
     tags: ["Nişancı", "3D", "Arena"],
-    keywords: "tek mermi keskin nişancı oyunu keskin nişancı oyunu oyna nişancı oyunu sniper oyunu sniper oyunu oyna fps oyunu fps oyunu oyna silah oyunu silah oyunları vurma oyunu sniper fight küp karakter ücretsiz tarayıcı oyunu indirmeden reklamsız"
+    keywords: "tek mermi keskin nişancı oyunu keskin nişancı oyunu oyna nişancı oyunu sniper oyunu sniper oyunu oyna fps oyunu fps oyunu oyna silah oyunu silah oyunları vurma oyunu sniper fight küp karakter ücretsiz tarayıcı oyunu indirmeden reklamsız arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 33,
@@ -250,7 +250,7 @@ window.PROJECTS = [
     desc: "Koşarken kendi rengindeki basamakları topla, merdivenini uzat. Kapılarda ileride çok olan rengi seç, duvarlara tırman, trambolinle çatıdan çatıya uç, ipte kay. Her basamak yarım metre: kıyıdan başla, şehrin, dağların ve bulutların üstünden geç, 1.500 metrede Ay'dasın.",
     time: "Bölüm başına 1 dk",
     tags: ["Stickman", "3D", "Koşu"],
-    keywords: "aya merdiven merdiven oyunu merdiven oyunu oyna merdiven çıkma oyunu merdiven toplama oyunu renkli merdiven oyunu stickman oyunu çöp adam oyunu koşu oyunu tırmanma oyunu ladder master ladder run ücretsiz tarayıcı oyunu indirmeden reklamsız"
+    keywords: "aya merdiven merdiven oyunu merdiven oyunu oyna merdiven çıkma oyunu merdiven toplama oyunu renkli merdiven oyunu stickman oyunu çöp adam oyunu koşu oyunu tırmanma oyunu ladder master ladder run ücretsiz tarayıcı oyunu indirmeden reklamsız arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 32,
@@ -264,7 +264,7 @@ window.PROJECTS = [
     desc: "Gövdenle meyvelerin ve yılanların çevresine halka çiz. Başın gövdene değince içindekiler senin olur, uzadıkça daha irilerini sararsın. Süre yok. Biten her bahçe yılanına yeni bir desen açar.",
     time: "Bahçe başına 2-4 dk",
     tags: ["Sakin", "3D", "Yılan"],
-    keywords: "sakin yılan yılan oyunu yılan oyunu oyna yılan oyunu io solucan oyunu snake oyunu kobra oyunu snake clash slither rahatlatıcı oyun sakin oyunlar kafa dağıtmalık ücretsiz tarayıcı oyunu indirmeden reklamsız"
+    keywords: "sakin yılan yılan oyunu yılan oyunu oyna yılan oyunu io solucan oyunu snake oyunu kobra oyunu snake clash slither rahatlatıcı oyun sakin oyunlar kafa dağıtmalık ücretsiz tarayıcı oyunu indirmeden reklamsız arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 31,
@@ -292,7 +292,7 @@ window.PROJECTS = [
     desc: "Sıcak pizzayı fırından al, masalara dilim dilim dağıt. Pizzayı artansız bitirirsen fazladan kazanırsın. Dükkân dolunca sahilden Ay'a kadar yeni şubeler açarsın. Bilgisayarda W A S D, telefonda joystick.",
     time: "Şube başına 15-25 dk",
     tags: ["Pizzacı", "Dükkân işletme", "3D"],
-    keywords: "dilim dilim pizza oyunu pizzacı oyunu pizza yapma oyunu pizza dükkanı işletme oyunu restoran oyunu market oyunu my mini mart benzeri idle wasd 3d ücretsiz tarayıcı oyunu indirmeden reklamsız"
+    keywords: "dilim dilim pizza oyunu pizzacı oyunu pizza yapma oyunu pizza dükkanı işletme oyunu restoran oyunu market oyunu my mini mart benzeri idle wasd 3d ücretsiz tarayıcı oyunu indirmeden reklamsız arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 29,
@@ -306,7 +306,7 @@ window.PROJECTS = [
     desc: "Kendi renginden tahta topla, sırtına yığ, adalar arasına köprü kur ve üç kunduzdan önce bitişe var. Döşediğin her tahta evdeki barajını büyütür, kaybettiğin yarış bile boşa gitmez. Baraj dolunca nehrin reisini yen, kalıcı bir kart seç ve yeni nehre geç.",
     time: "Yarış başına 1 dk",
     tags: ["Köprü yarışı", "3D", "Gelişim"],
-    keywords: "kunduz köprüsü köprü yarışı oyunu köprü yapma oyunu köprü kurma oyunu blok toplama renk toplama tahta toplama merdiven koşu oyunu bridge race baraj 3d ücretsiz tarayıcı oyunu indirmeden reklamsız"
+    keywords: "kunduz köprüsü köprü yarışı oyunu köprü yapma oyunu köprü kurma oyunu blok toplama renk toplama tahta toplama merdiven koşu oyunu bridge race baraj 3d ücretsiz tarayıcı oyunu indirmeden reklamsız arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 28,
@@ -334,7 +334,7 @@ window.PROJECTS = [
     desc: "Küçücük bir delikle başla: önce çiçekleri, tavukları yut, büyüdükçe arabalara, evlere, gökdelenlere geç. Her turda altın kazan, deliğini geliştir, şehirde hiçbir şey kalmayınca sıradaki şehre yola çık. Kasabadan adaya, şeker diyarından Ay'a 10 temalı şehir, sonrasında hiç bitmeyen yeni karışımlar.",
     time: "90 sn",
     tags: ["Delik oyunu", "Büyüme", "Sonsuz şehir"],
-    keywords: "dipsiz delik oyunu kara delik şehir yutma hole io benzeri büyüme oyunu 3d oyun ücretsiz tarayıcı oyunu reklamsız çerezlik oyun yutma oyunu sonsuz bölüm şehir"
+    keywords: "dipsiz delik oyunu kara delik şehir yutma hole io benzeri büyüme oyunu 3d oyun ücretsiz tarayıcı oyunu reklamsız çerezlik oyun yutma oyunu sonsuz bölüm şehir arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 26,
@@ -530,7 +530,7 @@ window.PROJECTS = [
     desc: "Bir şey söyle, kaydın tersine dönsün. Tersini dinle, o garip sesi aynen taklit et; taklidin de ters çevrilince ilk söylediğin ortaya çıkıyor mu, dinle ve gör. Arkadaşınla oyna, komik anı video olarak paylaş.",
     time: "1-3 dk",
     tags: ["Ses", "Parti oyunu", "Komik"],
-    keywords: "tersten söyle ters ses reverse audio challenge ters konuşma ses kaydı mikrofon taklit oyun arkadaş parti eğlence komik tiktok akım tersine çevir kaset"
+    keywords: "tersten söyle ters ses reverse audio challenge ters konuşma ses kaydı mikrofon taklit oyun arkadaş parti eğlence komik tiktok akım tersine çevir kaset arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 12,
@@ -600,7 +600,7 @@ window.PROJECTS = [
     desc: "Sana ne çizeceğin söylenir: muz, ev, kuş, araba… Yazma, 30 saniyede tek bir çizgiyle çiz. Kalemi kaldırdığın an çizim biter. Çizgilerin galerine kaydolur, en iyilerini kart olarak paylaş.",
     time: "30 sn",
     tags: ["Çizim", "Yaratıcılık", "Challenge"],
-    keywords: "çizim çiz resim sanat yaratıcılık challenge oyun eğlence şekil nesne muz ev kuş araba tek çizgi karalama"
+    keywords: "çizim çiz resim sanat yaratıcılık challenge oyun eğlence şekil nesne muz ev kuş araba tek çizgi karalama arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 7,
@@ -614,7 +614,7 @@ window.PROJECTS = [
     desc: "Her gün yeni bir kelime bulmacası. Başlangıç kelimesinden hedefe tek harf değiştirerek ulaş, en az hamleyi yakala. Serini koru, sonucunu arkadaşlarına meydan okuyarak paylaş.",
     time: "3-5 dk",
     tags: ["kelime oyunu","zincir","günlük puzzle"],
-    keywords: "kelime oyunu zincir günlük puzzle"
+    keywords: "kelime oyunu zincir günlük puzzle arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 6,
@@ -628,7 +628,7 @@ window.PROJECTS = [
     desc: "BAŞLA'ya bas, istediğin an DUR de ve kaç saniye geçtiğini tahmin et. Tek başına puanını gör ya da 2-6 arkadaşınla yarış; sonucunu paylaş.",
     time: "2 dk",
     tags: ["zaman","algı","oyun","odak"],
-    keywords: "zaman algı oyun odak"
+    keywords: "zaman algı oyun odak arkadaşlarla online co-op birlikte oynanan"
   },
   {
     day: 5,
